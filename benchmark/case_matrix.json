@@ -1,0 +1,141 @@
+{
+  "$schema": "systeme-cognitif/benchmark/annotation_schema.json",
+  "title": "Relevance benchmark -- case matrix",
+  "purpose": "Decide between evidence_engine.relevance() (symmetric Jaccard, whole document) and research_engine._relevant() (Option D: per-sentence coverage of the problem statement). Both are run AT FROZEN PARAMETERS. Nothing is tuned against this benchmark.",
+
+  "frozen_parameters": {
+    "jaccard": { "MIN_RELEVANCE": 0.12, "MIN_SHARED_CONTENT_WORDS": 2 },
+    "option_d": { "MIN_PROBLEM_COVERAGE": 0.30, "MIN_SHARED_CONTENT_WORDS": 2 }
+  },
+
+  "language": "en",
+  "language_rationale": "Every real problem_statement and every collected source in this repository is English. A French benchmark would measure the documented UNASSESSABLE_NO_COMMON_VOCABULARY failure, not relevance.",
+
+  "splits": {
+    "dev": { "size": 100, "use": "measurement and, only if a later phase authorises it, tuning" },
+    "validation": { "size": 50, "use": "held out; never inspected while anything is tuned; same family proportions" }
+  },
+
+  "families": [
+    {
+      "family": "TP_SHORT",
+      "n_dev": 20,
+      "n_val": 10,
+      "expected_label": "relevant",
+      "attacks": "Option D",
+      "construction": "Real short documents (< 30 distinct content words) genuinely about the problem. Draw from memory/articles.json cluster members and real short HN/GitHub titles+bodies. Target >= 12 provenance=real_corpus.",
+      "why": "Coverage divides by the statement (13 words), so 0.30 demands 4 shared words. A genuinely on-topic 9-word document sharing 3 words is rejected. Measured on a01 and a16.",
+      "declared_prediction": { "jaccard": "high recall", "option_d": "degraded recall" }
+    },
+    {
+      "family": "TP_LONG",
+      "n_dev": 20,
+      "n_val": 10,
+      "expected_label": "relevant",
+      "attacks": "Jaccard",
+      "construction": "Real long documents (> 100 distinct content words) genuinely about the problem, carrying at least one clearly on-topic sentence. Prefer real collected pages; where the corpus lacks them, use synthetic_from_real (a real document extended with real unrelated prose, never with generated filler) and record derived_from.",
+      "why": "Jaccard's score is bounded by |statement| / |document|: past ~108 distinct words no source can reach 0.12 whatever its subject.",
+      "declared_prediction": { "jaccard": "recall collapses toward 0", "option_d": "recall preserved" }
+    },
+    {
+      "family": "TP_BURIED",
+      "n_dev": 15,
+      "n_val": 8,
+      "expected_label": "relevant",
+      "attacks": "Jaccard",
+      "construction": "One highly covering sentence embedded in >= 500 words of genuinely unrelated real prose. gold_sentence is mandatory and must be verbatim.",
+      "why": "The core claim of Option D: a single sentence should be able to establish relevance regardless of document size.",
+      "declared_prediction": { "jaccard": "rejects nearly all", "option_d": "accepts nearly all" },
+      "extra_metric": "gold_sentence_matched -- Option D must select THE annotated sentence, not merely return true."
+    },
+    {
+      "family": "TN_LEXICAL",
+      "n_dev": 20,
+      "n_val": 10,
+      "expected_label": "not_relevant",
+      "attacks": "both",
+      "construction": "Documents sharing 2-3 generic content words with the statement (financial, report, time, automat) while being about a different subject. Real examples exist in memory/collected_articles.json (payroll, Web3 tax, small-business automation).",
+      "why": "Jaccard accepted a 5-word off-topic page at 0.1250 purely because it was short. This family measures noise control for both engines.",
+      "declared_prediction": { "jaccard": "several false positives", "option_d": "few false positives" }
+    },
+    {
+      "family": "TN_KITCHEN_SINK",
+      "n_dev": 15,
+      "n_val": 7,
+      "expected_label": "not_relevant",
+      "attacks": "coverage without a window",
+      "construction": "Documents containing every content word of the statement, each in a different sentence and a different context (weekly digests, changelogs, link roundups). No single sentence is about the problem.",
+      "why": "Coverage over the whole document scored 0.77 here -- above every genuinely relevant source. This family is what justifies the per-sentence window rather than plain coverage.",
+      "declared_prediction": { "jaccard": "mixed", "option_d": "rejects" }
+    },
+    {
+      "family": "AMBIGUOUS",
+      "n_dev": 10,
+      "n_val": 5,
+      "expected_label": "ambiguous",
+      "attacks": "the annotation itself",
+      "construction": "Adjacent-domain cases where two competent annotators would reasonably disagree: 'laboratory report exports', 'invoice reconciliation', 'automated payroll reporting'.",
+      "why": "Lexical methods cannot separate 'financial report exports' from 'laboratory report exports' -- the only discriminating token is one word. Excluded from precision/recall, reported separately. If either engine is confident here, that confidence is unearned.",
+      "declared_prediction": { "jaccard": "accepts most", "option_d": "accepts most" }
+    }
+  ],
+
+  "metrics": {
+    "primary": ["precision", "recall", "f1"],
+    "ambiguous_handling": "EXCLUDED from precision/recall/F1. Reported as a separate acceptance rate per engine. Never silently folded into relevant or not_relevant.",
+    "opportunity_recall": {
+      "definition": "recall computed only over records with opportunity_relevant = true",
+      "rationale": "A document carrying a commercial, pain or need signal is worth more than one that is merely on-topic. Anchored on evidence_engine.classify_evidence_type(): COMMERCIALE / DOULEUR / BESOIN count; AUTOMATISATION / BUSINESS / ASSOCIEE do not."
+    },
+    "per_family": "precision and recall reported for every family separately, and additionally split by provenance",
+    "change_matrix": {
+      "cells": ["jaccard+ / D+", "jaccard+ / D-", "jaccard- / D+", "jaccard- / D-"],
+      "decisive_cells": ["jaccard- / D+ (signals recovered)", "jaccard+ / D- (signals lost)"],
+      "note": "Both engines see the SAME cases, so the comparison is PAIRED. Report McNemar's exact test on the two discordant cells, not two independent proportions -- the paired test is what has power at n=100."
+    },
+    "mechanism_check": "On TP_BURIED, report how often Option D's best sentence equals gold_sentence. Accepting for the wrong sentence is a latent defect, invisible to precision/recall."
+  },
+
+  "success_criteria": {
+    "note": "Criteria are directional at these sample sizes. See statistical_power.",
+    "C1_recall": "Option D recall >= 0.95 overall (TP families, ambiguous excluded)",
+    "C2_precision": "Option D precision >= 0.90",
+    "C3_long_documents": "recall(Option D, TP_LONG + TP_BURIED) - recall(Jaccard, same) >= +15 points",
+    "C4_short_documents": "recall(Option D, TP_SHORT) >= 0.90; below this, Option D is not kept alone",
+    "C5_kitchen_sink": "precision(Option D, TN_KITCHEN_SINK) >= 0.95",
+    "anti_gaming": "An engine that rejects everything scores perfect precision. C1 and C4 are what forbid buying precision with recall."
+  },
+
+  "statistical_power": {
+    "warning": "With n = 15-20 per family, an observed 95% has a Wilson 95% CI of roughly [76%, 99%]. C4 and C5 CANNOT be decided at the stated precision on these sizes.",
+    "consequences": [
+      "Report a confidence interval next to every rate. A bare percentage on n=15 is misleading.",
+      "For the Jaccard-vs-Option-D comparison, use McNemar on discordant pairs: the paired design has far more power than the per-family rates, and it is the comparison that actually decides the question.",
+      "Treat per-family rates as descriptive, and the paired test as inferential.",
+      "If C3 or C4 lands near its threshold, the honest answer is 'undecided at this sample size', not a verdict."
+    ]
+  },
+
+  "protocol": {
+    "order": [
+      "1. Author the 150 cases: text, family, provenance. NO scoring, NO algorithm run.",
+      "2. Annotate: label, relevance_type, opportunity_relevant, gold_sentence, rationale.",
+      "3. Mechanically verify every gold_sentence is verbatim in its source.",
+      "4. Write benchmark/label_commit.txt = SHA-256 per record. This freezes the ground truth.",
+      "5. ONLY THEN run both engines at frozen parameters.",
+      "6. Verify the commit hashes still match. Any mismatch invalidates the run.",
+      "7. Report. Validation split stays sealed unless a later phase explicitly opens it."
+    ],
+    "annotation_bias": {
+      "problem": "The agent authoring this benchmark has already measured both engines on real data and knows their failure modes precisely. Self-authored labels are therefore contaminated, and no hash can undo that: the hash proves labels were not edited AFTER scoring, not that they were formed independently of prior knowledge.",
+      "mitigations": [
+        "Prefer provenance = real_corpus: existing text cannot be shaped to favour an engine.",
+        "problem_statement_origin = pipeline wherever possible, rather than authored.",
+        "Record `annotator` per case and report all metrics split by annotator; user-labelled cases are the only uncontaminated evidence.",
+        "The validation split should be authored or at minimum re-labelled by the user, otherwise it is not an independent check -- it is the same bias twice.",
+        "Declared predictions are written into this file BEFORE the run: a benchmark that confirms every prediction of its own author is weak; contradicted predictions are the informative outcome."
+      ],
+      "honest_limit": "If every case and every label is produced by the same agent whose correction is on trial, the benchmark can establish INTERNAL CONSISTENCY and expose mechanism defects, but it cannot by itself justify keeping Option D. Independent labelling of at least the validation split is what would make the result load-bearing."
+    }
+  }
+}

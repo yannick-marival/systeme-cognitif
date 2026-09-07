@@ -1,0 +1,558 @@
+{
+  "opp_cluster_0001": {
+    "opportunity_id": "opp_cluster_0001",
+    "status": "MORE_EVIDENCE_REQUIRED",
+    "problem_statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+    "critical_unknowns": [
+      {
+        "id": "U001",
+        "label": "disposition a payer",
+        "criterion_id": "WILLINGNESS_TO_PAY",
+        "coverage": "PARTIAL",
+        "priority": "HIGH",
+        "why": "Une solution techniquement faisable mais sans disposition a payer ne constitue pas une opportunite commerciale.",
+        "partial_evidence": "signal commercial observe : depense reelle constatee (sources a15, a16)"
+      },
+      {
+        "id": "U002",
+        "label": "taille du marche",
+        "criterion_id": "MARKET_SIZE",
+        "coverage": "NOT_ESTABLISHED",
+        "priority": "HIGH",
+        "why": "Sans ordre de grandeur, l'ampleur de l'opportunite ne peut pas etre situee.",
+        "partial_evidence": null
+      },
+      {
+        "id": "U003",
+        "label": "frequence reelle du probleme",
+        "criterion_id": "PROBLEM_FREQUENCY",
+        "coverage": "PARTIAL",
+        "priority": "MEDIUM",
+        "why": "Quelques temoignages ne mesurent pas une frequence : un probleme rare peut etre tres visible.",
+        "partial_evidence": "8 temoignages independants decrivent le probleme"
+      },
+      {
+        "id": "U004",
+        "label": "niveau de concurrence",
+        "criterion_id": "COMPETITION",
+        "coverage": "PARTIAL",
+        "priority": "HIGH",
+        "why": "Un probleme reel deja bien servi par des acteurs etablis n'est pas necessairement exploitable.",
+        "partial_evidence": "2 solution(s) existante(s) constatee(s)"
+      },
+      {
+        "id": "U005",
+        "label": "acces a la cible",
+        "criterion_id": "AUDIENCE_ACCESS",
+        "coverage": "PARTIAL",
+        "priority": "MEDIUM",
+        "why": "Une cible identifiee mais inatteignable rend l'opportunite inexploitable en pratique.",
+        "partial_evidence": "audience identifiee : PME / petite entreprise, equipe finance"
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q001",
+        "question": "Existe-t-il des entreprises qui paient actuellement pour resoudre ce probleme, et combien ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "disposition a payer",
+        "related_hypothesis": null,
+        "priority": "HIGH",
+        "evidence_required": [
+          "PRICING",
+          "CUSTOMER_SIGNAL",
+          "COMPETITOR"
+        ],
+        "reason": "Une solution techniquement faisable mais sans disposition a payer ne constitue pas une opportunite commerciale. Element partiel deja observe : signal commercial observe : depense reelle constatee (sources a15, a16)",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q002",
+        "question": "Existe-t-il des donnees publiques permettant d'estimer le nombre d'entreprises concernees ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "taille du marche",
+        "related_hypothesis": null,
+        "priority": "HIGH",
+        "evidence_required": [
+          "MARKET_DATA",
+          "PUBLIC_DATA"
+        ],
+        "reason": "Sans ordre de grandeur, l'ampleur de l'opportunite ne peut pas etre situee.",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q003",
+        "question": "Existe-t-il des enquetes, sondages ou volumes de discussions montrant a quelle frequence ce probleme survient ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "frequence reelle du probleme",
+        "related_hypothesis": null,
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "SURVEY",
+          "COMMUNITY",
+          "PUBLIC_DATA"
+        ],
+        "reason": "Quelques temoignages ne mesurent pas une frequence : un probleme rare peut etre tres visible. Element partiel deja observe : 8 temoignages independants decrivent le probleme",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q004",
+        "question": "Combien de solutions concurrentes existent deja, et sur quels segments sont-elles positionnees ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "niveau de concurrence",
+        "related_hypothesis": null,
+        "priority": "HIGH",
+        "evidence_required": [
+          "COMPETITOR",
+          "PRICING"
+        ],
+        "reason": "Un probleme reel deja bien servi par des acteurs etablis n'est pas necessairement exploitable. Element partiel deja observe : 2 solution(s) existante(s) constatee(s)",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q005",
+        "question": "Par quels canaux cette audience peut-elle etre atteinte, et a quel cout ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "acces a la cible",
+        "related_hypothesis": null,
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "USER_BEHAVIOR",
+          "COMMUNITY",
+          "MARKET_DATA"
+        ],
+        "reason": "Une cible identifiee mais inatteignable rend l'opportunite inexploitable en pratique. Element partiel deja observe : audience identifiee : PME / petite entreprise, equipe finance",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q006",
+        "question": "Quel effort de developpement et de maintenance une solution comparable demande-t-elle ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "cout de resolution",
+        "related_hypothesis": null,
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "TECHNICAL",
+          "COMPETITOR"
+        ],
+        "reason": "Le cout de resolution conditionne la viabilite mais se precise surtout apres experimentation.",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q007",
+        "question": "Quelles contraintes techniques ou d'integration les solutions existantes rencontrent-elles ?",
+        "source_type": "DECISION_CRITERION",
+        "related_unknown": "faisabilite technique",
+        "related_hypothesis": null,
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "TECHNICAL"
+        ],
+        "reason": "Apporte du contexte d'execution, rarement determinant a ce stade. Element partiel deja observe : une solution comparable existe deja (automated tool)",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      },
+      {
+        "id": "Q008",
+        "question": "Existe-t-il des solutions comparables vendues par abonnement, et a quels prix ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "SaaS par abonnement",
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "COMPETITOR",
+          "PRICING"
+        ],
+        "reason": "Hypothese de monetisation issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a16",
+          "a03"
+        ]
+      },
+      {
+        "id": "Q009",
+        "question": "Existe-t-il des prestataires factures pour ce probleme, et a quel tarif ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "prestation de service",
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "PRICING",
+          "COMPETITOR"
+        ],
+        "reason": "Hypothese de monetisation issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a15"
+        ]
+      },
+      {
+        "id": "Q010",
+        "question": "Existe-t-il des mesures ou temoignages quantifiant le temps consacre a cette tache ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "Une solution pourrait apporter : gain de temps",
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "USER_BEHAVIOR",
+          "SURVEY"
+        ],
+        "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a01"
+        ]
+      },
+      {
+        "id": "Q011",
+        "question": "Existe-t-il des retours d'entreprises ayant automatise cette tache, et avec quel resultat ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "USER_BEHAVIOR",
+          "COMMUNITY"
+        ],
+        "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a01"
+        ]
+      },
+      {
+        "id": "Q012",
+        "question": "Existe-t-il des donnees sur le cout ou la frequence des erreurs liees a cette tache ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "Une solution pourrait apporter : reduction des erreurs",
+        "priority": "LOW",
+        "evidence_required": [
+          "USER_BEHAVIOR",
+          "PUBLIC_DATA"
+        ],
+        "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a01"
+        ]
+      },
+      {
+        "id": "Q013",
+        "question": "Existe-t-il des elements chiffrant le cout actuel de ce probleme pour les entreprises ?",
+        "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+        "related_unknown": null,
+        "related_hypothesis": "Une solution pourrait apporter : reduction des couts",
+        "priority": "MEDIUM",
+        "evidence_required": [
+          "MARKET_DATA",
+          "PRICING"
+        ],
+        "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+        "status": "UNVERIFIED",
+        "source_articles": [
+          "a15"
+        ]
+      },
+      {
+        "id": "Q014",
+        "question": "Quelles donnees publiques permettraient d'etablir : cout d'acquisition client ?",
+        "source_type": "BUSINESS_ANALYSIS_UNKNOWN",
+        "related_unknown": "cout d'acquisition client",
+        "related_hypothesis": null,
+        "priority": "LOW",
+        "evidence_required": [
+          "PUBLIC_DATA",
+          "OTHER"
+        ],
+        "reason": "Inconnue declaree par l'analyse business, sans critere de decision dedie.",
+        "status": "UNVERIFIED",
+        "source_articles": []
+      }
+    ],
+    "what_we_know": [
+      {
+        "claim": "Le probleme est actuellement traite avec : travail manuel",
+        "type": "FACT",
+        "source": "a01, a02, a04, a05, a06, a15, a16, a03",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Le probleme est actuellement traite avec : Excel / tableur",
+        "type": "FACT",
+        "source": "a01, a02, a04, a05, a06, a15",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Le probleme est actuellement traite avec : prestataire externe paye",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Le probleme est actuellement traite avec : saisie manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Heavy manual data entry required."
+      },
+      {
+        "claim": "Une solution existante a ete constatee : automated tool",
+        "type": "FACT",
+        "source": "a16",
+        "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+      },
+      {
+        "claim": "Une solution existante a ete constatee : automation tool",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+      },
+      {
+        "claim": "Audience confrontee au probleme : PME / petite entreprise",
+        "type": "FACT",
+        "source": "a01, a03",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Audience confrontee au probleme : equipe finance",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : depense reelle constatee",
+        "type": "FACT",
+        "source": "a15, a16",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : prix affiche",
+        "type": "FACT",
+        "source": "a16, a03",
+        "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : abonnement",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : clients existants",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : pre-commandes",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+      },
+      {
+        "claim": "Activite economique observee autour du probleme : recrutement lie au probleme",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "It's incredibly frustrating and error-prone."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "Excel reporting takes forever every month."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Heavy manual data entry required."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a05",
+        "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a05",
+        "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a06",
+        "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Looking for a cheaper automated alternative."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a16",
+        "evidence": "Review: FinReport Auto saved us 10 hours a month."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a16",
+        "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+      }
+    ],
+    "what_we_assume": [
+      {
+        "claim": "Une solution pourrait apporter : gain de temps",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Une solution pourrait apporter : reduction des erreurs",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "It's incredibly frustrating and error-prone."
+      },
+      {
+        "claim": "Une solution pourrait apporter : reduction des couts",
+        "type": "HYPOTHESIS",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "model": "SaaS par abonnement",
+        "type": "HYPOTHESIS",
+        "justification": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+        "sources": [
+          "a16",
+          "a03"
+        ]
+      },
+      {
+        "model": "prestation de service",
+        "type": "HYPOTHESIS",
+        "justification": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+        "sources": [
+          "a15"
+        ]
+      }
+    ],
+    "what_we_dont_know": [
+      "taille du marche",
+      "disposition a payer au-dela des cas anecdotiques",
+      "cout d'acquisition client",
+      "faisabilite technique reelle"
+    ],
+    "notes": [],
+    "reasons": [
+      "3 question(s) de validation ouverte(s) de priorite HIGH."
+    ]
+  }
+}

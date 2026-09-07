@@ -1,0 +1,604 @@
+{
+  "opp_cluster_0001": {
+    "opportunity_id": "opp_cluster_0001",
+    "status": "ANALYSABLE",
+    "problem": {
+      "statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+      "source": "a05",
+      "confidence": "high",
+      "origin": "opportunity_validation"
+    },
+    "audience": {
+      "identified": [
+        {
+          "audience": "PME / petite entreprise",
+          "role": "AFFECTED_USER",
+          "sources": [
+            "a01",
+            "a03"
+          ],
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "audience": "equipe finance",
+          "role": "AFFECTED_USER",
+          "sources": [
+            "a02"
+          ],
+          "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+        }
+      ],
+      "unknown": [],
+      "confidence": "medium"
+    },
+    "current_workarounds": [
+      {
+        "workaround": "travail manuel",
+        "type": "CURRENT_WORKAROUND",
+        "sources": [
+          "a01",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a15",
+          "a16",
+          "a03"
+        ],
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "workaround": "Excel / tableur",
+        "type": "CURRENT_WORKAROUND",
+        "sources": [
+          "a01",
+          "a02",
+          "a04",
+          "a05",
+          "a06",
+          "a15"
+        ],
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "workaround": "prestataire externe paye",
+        "type": "CURRENT_WORKAROUND",
+        "sources": [
+          "a15"
+        ],
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "workaround": "saisie manuelle",
+        "type": "CURRENT_WORKAROUND",
+        "sources": [
+          "a04"
+        ],
+        "evidence": "Heavy manual data entry required."
+      }
+    ],
+    "value": {
+      "facts": [
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Excel reporting takes forever every month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Heavy manual data entry required."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a06",
+          "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Looking for a cheaper automated alternative."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "Review: FinReport Auto saved us 10 hours a month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+        }
+      ],
+      "hypotheses": [
+        {
+          "claim": "Une solution pourrait apporter : gain de temps",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des erreurs",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des couts",
+          "type": "HYPOTHESIS",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        }
+      ],
+      "quantified_value": "unknown"
+    },
+    "commercial_signals": [
+      {
+        "signal": "depense reelle constatee",
+        "type": "FACT",
+        "sources": [
+          "a15",
+          "a16"
+        ],
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+        "classified_commercial_by_evidence_engine": true
+      },
+      {
+        "signal": "prix affiche",
+        "type": "FACT",
+        "sources": [
+          "a16",
+          "a03"
+        ],
+        "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+        "classified_commercial_by_evidence_engine": true
+      },
+      {
+        "signal": "abonnement",
+        "type": "FACT",
+        "sources": [
+          "a03"
+        ],
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+        "classified_commercial_by_evidence_engine": true
+      },
+      {
+        "signal": "clients existants",
+        "type": "FACT",
+        "sources": [
+          "a03"
+        ],
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+        "classified_commercial_by_evidence_engine": true
+      },
+      {
+        "signal": "pre-commandes",
+        "type": "FACT",
+        "sources": [
+          "a03"
+        ],
+        "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+        "classified_commercial_by_evidence_engine": true
+      },
+      {
+        "signal": "recrutement lie au probleme",
+        "type": "FACT",
+        "sources": [
+          "a04"
+        ],
+        "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+      }
+    ],
+    "existing_solutions": [
+      {
+        "solution": "automated tool",
+        "type": "FACT",
+        "detected_by": "explicit_build_or_switch_statement",
+        "sources": [
+          "a16"
+        ],
+        "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+      },
+      {
+        "solution": "automation tool",
+        "type": "FACT",
+        "detected_by": "explicit_build_or_switch_statement",
+        "sources": [
+          "a03"
+        ],
+        "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+      },
+      {
+        "solution": "FinReport Auto",
+        "type": "HYPOTHESIS",
+        "detected_by": "capitalised_name_guess",
+        "sources": [
+          "a16"
+        ],
+        "evidence": "Review: FinReport Auto saved us 10 hours a month."
+      }
+    ],
+    "monetization": {
+      "hypotheses": [
+        {
+          "model": "SaaS par abonnement",
+          "type": "HYPOTHESIS",
+          "justification": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+          "sources": [
+            "a16",
+            "a03"
+          ]
+        },
+        {
+          "model": "prestation de service",
+          "type": "HYPOTHESIS",
+          "justification": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+          "sources": [
+            "a15"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "model": "SaaS par abonnement",
+          "sources": [
+            "a16",
+            "a03"
+          ]
+        },
+        {
+          "model": "prestation de service",
+          "sources": [
+            "a15"
+          ]
+        }
+      ],
+      "confidence": "low"
+    },
+    "facts": [
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+        "type": "FACT",
+        "source": "a01",
+        "evidence": "It's incredibly frustrating and error-prone."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "Excel reporting takes forever every month."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a02",
+        "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a04",
+        "evidence": "Heavy manual data entry required."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a05",
+        "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a05",
+        "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a06",
+        "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+        "type": "FACT",
+        "source": "a15",
+        "evidence": "Looking for a cheaper automated alternative."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+        "type": "FACT",
+        "source": "a16",
+        "evidence": "Review: FinReport Auto saved us 10 hours a month."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a16",
+        "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+      },
+      {
+        "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+        "type": "FACT",
+        "source": "a03",
+        "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+      }
+    ],
+    "hypotheses": [
+      {
+        "claim": "Une solution pourrait apporter : gain de temps",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "I waste 5 hours every week compiling financial reports manually."
+      },
+      {
+        "claim": "Une solution pourrait apporter : reduction des erreurs",
+        "type": "HYPOTHESIS",
+        "source": "a01",
+        "evidence": "It's incredibly frustrating and error-prone."
+      },
+      {
+        "claim": "Une solution pourrait apporter : reduction des couts",
+        "type": "HYPOTHESIS",
+        "source": "a15",
+        "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+      }
+    ],
+    "unknowns": [
+      "taille du marche",
+      "disposition a payer au-dela des cas anecdotiques",
+      "cout d'acquisition client",
+      "faisabilite technique reelle"
+    ],
+    "limitations": [
+      "La presence d'un produit ou d'une entreprise ne prouve pas qu'un marche soit rentable.",
+      "Aucun montant, taille de marche ou prix n'est deduit : seules les valeurs citees dans les preuves apparaissent.",
+      "Les preuves proviennent du web public et ne constituent pas une etude de marche."
+    ],
+    "sources": [
+      {
+        "article_id": "a01",
+        "platform": "reddit",
+        "title": "I waste 5 hours every week compiling financial reports manually",
+        "url": "https://reddit.com/r/smallbusiness/comments/a01"
+      },
+      {
+        "article_id": "a02",
+        "platform": "forum",
+        "title": "Excel reporting takes forever every month",
+        "url": "https://smallbizforum.example.com/t/a02"
+      },
+      {
+        "article_id": "a04",
+        "platform": "job_posting",
+        "title": "Hiring: Financial Reporting Analyst (manual Excel processes)",
+        "url": "https://jobs.example.com/postings/a04"
+      },
+      {
+        "article_id": "a05",
+        "platform": "github",
+        "title": "Issue: Need CSV export for automated financial report generation",
+        "url": "https://github.com/example/reports/issues/5"
+      },
+      {
+        "article_id": "a06",
+        "platform": "stackoverflow",
+        "title": "How to automate monthly financial report generation from Excel data?",
+        "url": "https://stackoverflow.com/questions/a06"
+      },
+      {
+        "article_id": "a15",
+        "platform": "reddit",
+        "title": "Anyone know a good alternative to manually building reports in Excel every week?",
+        "url": "https://reddit.com/r/smallbusiness/comments/a15"
+      },
+      {
+        "article_id": "a16",
+        "platform": "customer_review",
+        "title": "Review: FinReport Auto saved us 10 hours a month",
+        "url": "https://reviews.example.com/finreportauto/a16"
+      },
+      {
+        "article_id": "a03",
+        "platform": "hackernews",
+        "title": "Show HN: I built a tool to auto-generate financial reports for SMBs",
+        "url": "https://news.ycombinator.com/item?id=a03"
+      }
+    ],
+    "confidence": "medium",
+    "reasons": [
+      "Opportunite coherente : analyse business conduite sur 8 source(s)."
+    ]
+  }
+}

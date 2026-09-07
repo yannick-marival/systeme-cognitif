@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.log
+.env
+
+# Raw, uncurated scrapes of external content (GitHub issues, HN posts, video
+# descriptions) used as scratch input for benchmark phases. Never versioned:
+# they are third-party text we don't control, and one of them was found to
+# contain a real API key someone had pasted into a public GitHub issue.
+benchmark/_harvest_raw.json
+benchmark/_p22_harvest.json
+benchmark/_p22_status.json
+benchmark/_p23_harvest.json

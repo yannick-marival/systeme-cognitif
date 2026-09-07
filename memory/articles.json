@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a01",
+    "source": "reddit",
+    "platform": "reddit",
+    "title": "I waste 5 hours every week compiling financial reports manually",
+    "url": "https://reddit.com/r/smallbusiness/comments/a01",
+    "date": "2026-08-01",
+    "text": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel. It's incredibly frustrating and error-prone. Is there a tool that automates this?"
+  },
+  {
+    "id": "a02",
+    "source": "forum",
+    "platform": "forum",
+    "title": "Excel reporting takes forever every month",
+    "url": "https://smallbizforum.example.com/t/a02",
+    "date": "2026-08-03",
+    "text": "Our finance team spends hours each month pulling numbers into Excel for reporting. It's a slow, manual, repetitive process and mistakes happen constantly."
+  },
+  {
+    "id": "a03",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "Show HN: I built a tool to auto-generate financial reports for SMBs",
+    "url": "https://news.ycombinator.com/item?id=a03",
+    "date": "2026-08-05",
+    "text": "After struggling with manual financial reporting at my last job, I built an automation tool. Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+  },
+  {
+    "id": "a04",
+    "source": "job_posting",
+    "platform": "job_posting",
+    "title": "Hiring: Financial Reporting Analyst (manual Excel processes)",
+    "url": "https://jobs.example.com/postings/a04",
+    "date": "2026-07-20",
+    "text": "We need someone to manually compile our monthly financial reports in Excel. Heavy manual data entry required. Looking to eventually automate this process."
+  },
+  {
+    "id": "a05",
+    "source": "github",
+    "platform": "github",
+    "title": "Issue: Need CSV export for automated financial report generation",
+    "url": "https://github.com/example/reports/issues/5",
+    "date": "2026-08-10",
+    "text": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+  },
+  {
+    "id": "a06",
+    "source": "stackoverflow",
+    "platform": "stackoverflow",
+    "title": "How to automate monthly financial report generation from Excel data?",
+    "url": "https://stackoverflow.com/questions/a06",
+    "date": "2026-08-12",
+    "text": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+  },
+  {
+    "id": "a07",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "Seed: a new database for embedded systems",
+    "url": "https://news.ycombinator.com/item?id=a07",
+    "date": "2026-08-02",
+    "text": "Seed is an AI-assisted embedded database designed for agents and IoT business automation using a lightweight API."
+  },
+  {
+    "id": "a08",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "DeepSeek releases new open-source AI model",
+    "url": "https://news.ycombinator.com/item?id=a08",
+    "date": "2026-08-04",
+    "text": "DeepSeek's new large language model is available via API for developers building AI agents and business software."
+  },
+  {
+    "id": "a09",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "Vomit: a tiny AI agent framework",
+    "url": "https://news.ycombinator.com/item?id=a09",
+    "date": "2026-08-06",
+    "text": "Vomit is a minimal framework for building AI agents, useful for automating business software workflows via a simple API."
+  },
+  {
+    "id": "a10",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "Huzzah - a new AI-powered API gateway for agent businesses",
+    "url": "https://news.ycombinator.com/item?id=a10",
+    "date": "2026-08-07",
+    "text": "Huzzah helps companies automate their API infrastructure using AI agents for modern software businesses."
+  },
+  {
+    "id": "a11",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "TigerBeetle: financial transaction database, now with AI agent integrations",
+    "url": "https://news.ycombinator.com/item?id=a11",
+    "date": "2026-08-08",
+    "text": "TigerBeetle adds AI agent hooks and a new automation API for business software teams."
+  },
+  {
+    "id": "a12",
+    "source": "press_release",
+    "platform": "press_release",
+    "title": "Acme Corp announces new AI reporting platform",
+    "url": "https://acmecorp.example.com/press/a12",
+    "date": "2026-08-09",
+    "text": "Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market."
+  },
+  {
+    "id": "a13",
+    "source": "blog",
+    "platform": "blog",
+    "title": "Acme Corp launches AI reporting platform",
+    "url": "https://techblog.example.com/posts/a13",
+    "date": "2026-08-09",
+    "text": "According to a press release, Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market."
+  },
+  {
+    "id": "a14",
+    "source": "newsletter",
+    "platform": "newsletter",
+    "title": "Weekly roundup: Acme Corp's AI reporting platform announcement",
+    "url": "https://newsletter.example.com/issues/a14",
+    "date": "2026-08-10",
+    "text": "In other news, Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market."
+  },
+  {
+    "id": "a15",
+    "source": "reddit",
+    "platform": "reddit",
+    "title": "Anyone know a good alternative to manually building reports in Excel every week?",
+    "url": "https://reddit.com/r/smallbusiness/comments/a15",
+    "date": "2026-08-14",
+    "text": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming. Looking for a cheaper automated alternative."
+  },
+  {
+    "id": "a16",
+    "source": "customer_review",
+    "platform": "customer_review",
+    "title": "Review: FinReport Auto saved us 10 hours a month",
+    "url": "https://reviews.example.com/finreportauto/a16",
+    "date": "2026-08-15",
+    "text": "We used to compile financial reports manually every week, extremely frustrating. Switched to an automated tool and now pay $99 a month, worth every penny."
+  },
+  {
+    "id": "a17",
+    "source": "article",
+    "platform": "article",
+    "title": "The rise of AI in business",
+    "url": "https://techmedia.example.com/articles/a17",
+    "date": "2026-08-11",
+    "text": "AI is transforming how businesses operate, from customer service to software development, agents are everywhere in modern companies."
+  },
+  {
+    "id": "a18",
+    "source": "blog",
+    "platform": "blog",
+    "title": "5 productivity tips for remote teams",
+    "url": "https://productivityblog.example.com/posts/a18",
+    "date": "2026-08-13",
+    "text": "Working remotely can be hard. Here are 5 tips to stay productive and manage your team's workflow better."
+  },
+  {
+    "id": "a19",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "",
+    "url": "https://news.ycombinator.com/item?id=a19",
+    "date": "2026-08-16",
+    "text": ""
+  },
+  {
+    "id": "a20",
+    "source": "forum",
+    "platform": "forum",
+    "title": "Manually reconciling invoices takes our AP team 3 full days each month",
+    "url": "https://apforum.example.com/t/a20",
+    "date": "2026-08-17",
+    "text": "Our accounts payable team manually reconciles invoices every month, it is a painful, slow, repetitive process. We would pay for software that automates invoice reconciliation."
+  }
+]

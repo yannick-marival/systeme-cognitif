@@ -1,0 +1,78 @@
+{
+  "hackernews_5c1cff3e515f": {
+    "id": "hackernews_5c1cff3e515f",
+    "source": "hackernews",
+    "platform": "hackernews",
+    "title": "Ask HN: Maintenance/support heavy teams?",
+    "url": "https://news.ycombinator.com/item?id=8119792",
+    "date": "2014-08-01",
+    "text": "I manage a development team comprised of the following: 1 data arch/dev, 2 biz/front-end .NET devs, and two BAs. We use VSO for our SCM, product backlog, work items, etc. We have segregated environments that follow our SDLC: Dev, Test, UAT (staging), and Prod. An understandable reaction might be that the team composition I describe is a bit atypical/not ideal. I'm working towards building the team to have clearer separation of concerns as well as bringing on a full-time Software Test Analyst. Team responsibilities:\n- Supporting over 200 customers: this ranges from various levels of data ETL complexity, to customized development change requests to our internal systems and/or integration projects between our systems and theirs. In many cases, we become an adopted dev team since a given customer may be so small that they have no dev resources. Or, some larger customers say they'll have to wait years to get X project done through their internal IT, so they turn to us to get it done in weeks or months.\n- Supporting our internal departments: This is Help Desk tickets, internal Change Requests,CAPA responses, etc. 30% of my team's time is dedicated to this internal support on a weekly basis.\n- New development: we have a large product backlog. Shiny object syndrome is real and something I continue to reduce through education, metrics, etc. Dev efforts that need to be dedicated to our internal operations department are neglected for months on end because of some new customer project, partner alliance, etc.\nIt's this last bit I struggle with finding ways to improve upon (deadlines, higher quality, clearer requirements). In Oct 2013 we moved away from a waterfall dev methodology to Agile. In a nutshell, I learned that Agile really doesn't fit well on teams that have a lot of maintenance/support. I've looked into Lean, Kanban, etc but am hesitant to switch to something else without hearing from the community about similar challenges and approaches.",
+    "origin": "hn_author:Silo18"
+  },
+  "youtube_7c8018bb44a1": {
+    "id": "youtube_7c8018bb44a1",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "Customer Support Works Automatically (n8n Tutorial – No Code Needed)",
+    "url": "https://www.youtube.com/watch?v=7GjgDm9S8lI",
+    "date": "2025-05-29",
+    "text": "👥 Join our Skool community for templates & tips:\n \nPlease fill out this form for any custom request:\n \n\nTired of manually answering support emails? Discover how top companies like Airbnb automate their entire customer support process — and how you can do it too, using n8n and AI tools like OpenAI.\n\nIn this step-by-step tutorial, you’ll learn how to:\n✅ Monitor support emails in real time using Gmail\n✅ Automatically classify emails with AI\n✅ Generate smart, human-like replies using OpenAI\n✅ Auto-label and organize conversations\n✅ Send instant replies — no manual work required\n\nBest part? No coding needed.\n\nWhether you're a startup, freelancer, or growing business — this automation saves you time, reduces human error, and gives customers the fast support they expect.\n\n📩 Subscribe for more no-code automation tutorials every week!",
+    "origin": "youtube:Ai Automation Network",
+    "content_status": "FULL"
+  },
+  "youtube_07d71009d9df": {
+    "id": "youtube_07d71009d9df",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "How to Automate Customer Support with AI Agents (10x Faster Query Handling)",
+    "url": "https://www.youtube.com/watch?v=2pHxBp9S6V4",
+    "date": "2025-09-09",
+    "text": "Handling the same customer queries over and over is exhausting for support teams. What if you could automate it with AI? In this video, we’ll show you how an AI Agent with Pinecone vector search can instantly respond to FAQs on any platform, making customer support 10x faster and smarter.\n \n Here’s what you’ll learn:\n\n- How AI automation reduces repetitive support work\n- How AI delivers instant, accurate responses on any channel\n- Why your business should start automating customer support today\n\nWant to implement this in your business?\n\nBook your free AI Consulting call and we’ll walk you through everything.\n\n#ai #customersupport #automation #aiforbusiness #customerservice #aiagent #businessautomation",
+    "origin": "youtube:Msquare Automation Solutions",
+    "content_status": "FULL"
+  },
+  "youtube_d297b45d9f03": {
+    "id": "youtube_d297b45d9f03",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "How To Build An AI Customer Support Agent with n8n (free template)",
+    "url": "https://www.youtube.com/watch?v=cEpbSVkt_Qc",
+    "date": "2025-05-06",
+    "text": "Hey guys, in this video I show you an n8n automation that will respond to tickets & also generate FAQs off of solved tickets. This is a full build ready to deploy for your Zendesk, Gorgias, or Freshdesk CRM. Hope you enjoy :) \n\n👉 Join my community: \n👉 Sign up to n8n: \n👉 Gumroad Template: \n🛠️ Hire me: bart@supportlaunchpad.com",
+    "origin": "youtube:Bart Slodyczka",
+    "content_status": "FULL"
+  },
+  "youtube_7d8a4ff3444e": {
+    "id": "youtube_7d8a4ff3444e",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "Introduction to Workflows in Intercom",
+    "url": "https://www.youtube.com/watch?v=vpzp09O6QsM",
+    "date": "2023-10-05",
+    "text": "Use Workflows in Intercom to easily automate tasks with assignment rules, SLAs, and more, maximizing efficiency and creating an amazing customer support experience.\n\nLearn more about Workflows in Intercom: \n\nThe new age of customer service is AI-first. Learn more at \n\n#intercom",
+    "origin": "youtube:Fin",
+    "content_status": "FULL"
+  },
+  "youtube_feb4415de9e3": {
+    "id": "youtube_feb4415de9e3",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "Zendesk Tutorial For Customer Service 2026: How To Use Zendesk",
+    "url": "https://www.youtube.com/watch?v=DsMv-K44_64",
+    "date": "2023-01-18",
+    "text": "Zendesk Tutorial For Customer Service 2026: How To Use Zendesk\n\nIn this video we show you Zendesk Tutorial For Customer Service. It is really easy to use, and you can learn how to use it in just a few minutes by following this super helpful step-by-step tutorial to get a better understanding of everything.\n\n🔥 Need a tool for Funnels, CRM, Email Marketing, Courses, and more?\n\nCheck out GoHighLevel here 👉\n \n\nCheck out our favorite tools here:\n \n\nClick here for our favorite books and more:\n \n\nIf this tutorial helped you out, please like & comment down below if this works!\n\nSubscribe for more daily videos! See you in the next video!\n\n🤗 SUBSCRIBE FOR NEW VIDEOS EVERY WEEK\n\nWHO ARE WE: We’re Manizha & Ryan, two content creation experts. We create easy-to-follow tutorials around dropshipping, e-commerce, digital marketing, and much more!\n\nFor business inquiries, feel free to mail me at:\n📧 Justin@spodmedia.com\n\n➖➖➖➖➖➖➖➖➖➖\nSome links above include affiliate links; I may earn a commission if you use them.\n\n#TutorialsbyManizhaandRyan #Tutorials #Zendesk #CustomerService #Ecommerce",
+    "origin": "youtube:Tutorials by Manizha & Ryan",
+    "content_status": "FULL"
+  },
+  "youtube_c48636722764": {
+    "id": "youtube_c48636722764",
+    "source": "youtube",
+    "platform": "youtube",
+    "title": "Putting AI to work for Customer Service",
+    "url": "https://www.youtube.com/watch?v=_3-ZOKKo7II",
+    "date": "2023-11-30",
+    "text": "AI Academy has moved to a new channel! Head over to @IBM to catch all the latest episodes and don't forget to subscribe so you never miss out! See you there!\n\nDownload the AI for customer service guidebook. → \nGet more AI academy content. → \n\nThe contact center—the hub of most customer service operations—has come a long way in the past couple of decades. Tools such as interactive voice response (IVR), agent assist, robotic process automation, and chatbots have already made customer service agents more productive. However, the use of these technologies in most enterprises is fragmented. See how generative AI can delight customers with a more seamless experience and increase productivity for the organization in these three key areas: self-service, human agents, and contact center operations.\n\n00:00 Putting AI to work in customer service\n00:43 Chapter 1 - The AI-powered contact center\n06:40 Chapter 2 - Changing the ROI equation\n08:23 Chapter 3 - Practical steps to transform customer service\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM. →",
+    "origin": "youtube:IBM Technology",
+    "content_status": "FULL"
+  }
+}

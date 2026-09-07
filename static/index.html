@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Systeme Cognitif — Opportunities</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --panel-2: #1f232c;
+    --border: #2a2f3a;
+    --text: #e6e8ec;
+    --muted: #8b93a3;
+    --accent: #5b8cff;
+    --green: #37c26a;
+    --yellow: #e0b34d;
+    --gray: #6b7280;
+    --red: #e05a5a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.5 -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  }
+  header {
+    padding: 20px 28px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: 0.02em; }
+  header .stats { color: var(--muted); font-size: 12.5px; }
+  .layout { display: flex; height: calc(100vh - 65px); }
+  .list-pane {
+    width: 420px;
+    min-width: 320px;
+    border-right: 1px solid var(--border);
+    overflow-y: auto;
+  }
+  .toolbar {
+    padding: 10px 14px;
+    display: flex;
+    gap: 6px;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+  }
+  .toolbar button {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .toolbar button.active { color: var(--text); border-color: var(--accent); }
+  .card {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+  }
+  .card:hover { background: var(--panel); }
+  .card.selected { background: var(--panel-2); border-left: 3px solid var(--accent); }
+  .card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .badge {
+    font-weight: 600;
+    font-size: 13px;
+    min-width: 34px;
+  }
+  .card-title { font-size: 13.5px; font-weight: 500; }
+  .card-meta { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .status-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 6px;
+  }
+  .detail-pane { flex: 1; overflow-y: auto; padding: 28px 36px; }
+  .empty-state { color: var(--muted); padding: 60px; text-align: center; }
+  .detail-block { margin-bottom: 22px; }
+  .detail-block h3 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 8px 0;
+  }
+  .detail-title { font-size: 20px; font-weight: 600; margin-bottom: 4px; }
+  .score-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+  }
+  .score-tile {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .score-tile .v { font-size: 18px; font-weight: 700; }
+  .score-tile .k { font-size: 11px; color: var(--muted); text-transform: uppercase; }
+  .score-tile.total { border-color: var(--accent); }
+  .source-item {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+  }
+  .source-item a { color: var(--accent); text-decoration: none; }
+  .source-item .platform-tag {
+    display: inline-block;
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 10.5px;
+    color: var(--muted);
+    margin-right: 6px;
+  }
+  .actions { display: flex; gap: 8px; margin-top: 8px; }
+  .actions button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .actions button.validate:hover { border-color: var(--green); color: var(--green); }
+  .actions button.reject:hover { border-color: var(--red); color: var(--red); }
+  .actions button.investigate:hover { border-color: var(--accent); color: var(--accent); }
+  .decision-note {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 13px;
+  }
+  .conclusion { white-space: pre-wrap; line-height: 1.6; }
+
+  #modal { position: fixed; inset: 0; z-index: 50; }
+  #modal[hidden] { display: none; }
+  .modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.55); }
+  .modal-box {
+    position: relative;
+    max-width: 420px;
+    margin: 12vh auto 0;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .modal-box h3 { margin: 0 0 6px 0; font-size: 15px; }
+  .modal-box textarea {
+    width: 100%;
+    margin-top: 10px;
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    padding: 8px;
+    font: inherit;
+    resize: vertical;
+  }
+  .modal-error { color: var(--red); font-size: 12px; margin: 8px 0 0 0; }
+  .modal-box.wide { max-width: 640px; }
+  table.reputation { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12.5px; }
+  table.reputation th, table.reputation td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  table.reputation th { color: var(--muted); font-weight: 500; text-transform: uppercase; font-size: 10.5px; }
+  table.reputation td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .delta-up { color: var(--green); }
+  .delta-down { color: var(--red); }
+</style>
+</head>
+<body>
+<header>
+  <h1>OPPORTUNITIES</h1>
+  <div style="display:flex; align-items:baseline; gap:16px;">
+    <div class="stats" id="stats">chargement...</div>
+    <button id="reputation-link" style="background:none;border:1px solid var(--border);color:var(--muted);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;">Reputation des sources</button>
+  </div>
+</header>
+<div class="layout">
+  <div class="list-pane">
+    <div class="toolbar" id="toolbar">
+      <button data-filter="all" class="active">Toutes</button>
+      <button data-filter="strong">Corroborees+</button>
+      <button data-filter="watch">A surveiller</button>
+    </div>
+    <div id="list"></div>
+  </div>
+  <div class="detail-pane" id="detail">
+    <div class="empty-state">Selectionne une opportunite a gauche.</div>
+  </div>
+</div>
+
+<div id="modal" hidden></div>
+
+<script>
+const STATUS_COLOR = {
+  OPPORTUNITE_FORTE: "var(--green)",
+  CORROBOREE: "var(--green)",
+  INTERESSANTE: "var(--yellow)",
+  A_SURVEILLER: "var(--gray)",
+  A_INVESTIGUER: "var(--accent)",
+  VALIDEE: "var(--green)",
+  REJETEE: "var(--red)",
+  BRUIT: "var(--gray)",
+};
+
+function badgeEmoji(score) {
+  if (score >= 75) return "\u{1F525}";
+  if (score >= 50) return "\u{1F7E1}";
+  return "⚪";
+}
+
+let currentFilter = "all";
+let opportunities = [];
+let selectedId = null;
+
+async function fetchJSON(url, options) {
+  const res = await fetch(url, options);
+  if (!res.ok) {
+    const body = await res.json().catch(() => ({}));
+    throw new Error(body.detail || res.statusText);
+  }
+  return res.json();
+}
+
+function applyFilter(list) {
+  if (currentFilter === "strong") {
+    return list.filter(o => ["OPPORTUNITE_FORTE", "CORROBOREE"].includes(o.effective_status));
+  }
+  if (currentFilter === "watch") {
+    return list.filter(o => o.effective_status === "A_SURVEILLER");
+  }
+  return list;
+}
+
+function renderList() {
+  const listEl = document.getElementById("list");
+  const filtered = applyFilter(opportunities);
+  listEl.innerHTML = "";
+  if (filtered.length === 0) {
+    listEl.innerHTML = '<div class="empty-state">Aucune opportunite dans ce filtre.</div>';
+    return;
+  }
+  for (const opp of filtered) {
+    const div = document.createElement("div");
+    div.className = "card" + (opp.id === selectedId ? " selected" : "");
+    const score = opp.scores.OPPORTUNITY;
+    const color = STATUS_COLOR[opp.effective_status] || "var(--muted)";
+    div.innerHTML = `
+      <div class="card-top">
+        <span class="badge">${badgeEmoji(score)} ${score.toFixed(0)}</span>
+        <span class="card-title">${escapeHtml(opp.problem.statement)}</span>
+      </div>
+      <div class="card-meta">${opp.cluster.size} article(s) &middot; ${opp.evidence.independent_count} source(s) independante(s)</div>
+      <span class="status-pill" style="color:${color}; border:1px solid ${color}">${opp.effective_status}</span>
+    `;
+    div.onclick = () => selectOpportunity(opp.id);
+    listEl.appendChild(div);
+  }
+}
+
+function escapeHtml(s) {
+  const d = document.createElement("div");
+  d.innerText = s;
+  return d.innerHTML;
+}
+
+async function selectOpportunity(id) {
+  selectedId = id;
+  renderList();
+  const detailEl = document.getElementById("detail");
+  detailEl.innerHTML = '<div class="empty-state">chargement...</div>';
+
+  const [opp, evidence] = await Promise.all([
+    fetchJSON(`/opportunities/${id}`),
+    fetchJSON(`/evidence/${id}`).catch(() => []),
+  ]);
+
+  const s = opp.scores;
+  const decision = opp.human_decision;
+
+  detailEl.innerHTML = `
+    <div class="detail-block">
+      <h3>Probleme</h3>
+      <div class="detail-title">${escapeHtml(opp.problem.statement)}</div>
+      <div class="card-meta">${opp.cluster.size} article(s) regroupe(s) &middot; categorie(s): ${escapeHtml(opp.problem.category || "-")}</div>
+    </div>
+
+    <div class="detail-block">
+      <h3>Scores</h3>
+      <div class="score-grid">
+        ${Object.entries(s).map(([k, v]) => `
+          <div class="score-tile ${k === "EPISTEMIC_STRENGTH" ? "total" : ""}">
+            <div class="v">${v}</div>
+            <div class="k">${k === "OPPORTUNITY" ? "OPPORTUNITY (legacy)" : k}</div>
+          </div>`).join("")}
+      </div>
+    </div>
+
+    <div class="detail-block">
+      <h3>Pourquoi cette opportunite</h3>
+      <div class="conclusion">${escapeHtml(opp.explanation)}</div>
+    </div>
+
+    <div class="detail-block">
+      <h3>Sources (${evidence.length})</h3>
+      ${evidence.map(e => `
+        <div class="source-item">
+          <span class="platform-tag">${escapeHtml(e.platform)}</span>
+          <a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title || e.source_article_id)}</a>
+          <span class="card-meta">${escapeHtml(e.date || "")} &middot; ${escapeHtml(e.evidence_type)} &middot; ${e.source_type}</span>
+        </div>
+      `).join("") || '<div class="card-meta">Aucune preuve.</div>'}
+    </div>
+
+    <div class="detail-block">
+      <h3>Decision</h3>
+      ${decision
+        ? `<div class="decision-note"><b>${decision.status}</b> le ${decision.decided_at}${decision.reason ? " — " + escapeHtml(decision.reason) : ""}</div>`
+        : `<div class="actions">
+             <button class="validate" onclick="decide('${id}','validate')">VALIDER</button>
+             <button class="reject" onclick="decide('${id}','reject')">REJETER</button>
+             <button class="investigate" onclick="decide('${id}','investigate')">INVESTIGUER</button>
+           </div>`
+      }
+    </div>
+  `;
+}
+
+const ACTION_LABEL = { validate: "Valider", reject: "Rejeter", investigate: "Investiguer" };
+
+function decide(id, action) {
+  openDecisionModal(id, action);
+}
+
+function openDecisionModal(id, action) {
+  const required = action === "reject";
+  const modal = document.getElementById("modal");
+  modal.innerHTML = `
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <h3>${ACTION_LABEL[action]}</h3>
+      <p class="card-meta">${required ? "Une raison est obligatoire pour rejeter une opportunite." : "Note optionnelle."}</p>
+      <textarea id="modal-reason" rows="3" placeholder="${required ? "Raison du rejet..." : "Note (optionnelle)..."}"></textarea>
+      <p id="modal-error" class="modal-error" hidden>Une raison est requise.</p>
+      <div class="actions">
+        <button class="investigate" id="modal-confirm">Confirmer</button>
+        <button id="modal-cancel">Annuler</button>
+      </div>
+    </div>
+  `;
+  modal.hidden = false;
+  document.getElementById("modal-reason").focus();
+
+  document.getElementById("modal-cancel").onclick = closeModal;
+  modal.querySelector(".modal-backdrop").addEventListener("click", closeModal);
+  document.getElementById("modal-confirm").onclick = () => submitDecision(id, action, required);
+}
+
+function closeModal() {
+  document.getElementById("modal").hidden = true;
+}
+
+async function submitDecision(id, action, required) {
+  const reason = document.getElementById("modal-reason").value.trim() || null;
+  if (required && !reason) {
+    document.getElementById("modal-error").hidden = false;
+    return;
+  }
+  try {
+    await fetchJSON(`/opportunities/${id}/${action}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ reason }),
+    });
+    closeModal();
+    await loadAll();
+    await selectOpportunity(id);
+  } catch (err) {
+    document.getElementById("modal-error").hidden = false;
+    document.getElementById("modal-error").innerText = "Erreur: " + err.message;
+  }
+}
+
+async function loadAll() {
+  const [list, stats] = await Promise.all([
+    fetchJSON("/opportunities"),
+    fetchJSON("/stats"),
+  ]);
+  opportunities = list;
+  document.getElementById("stats").innerText =
+    `${stats.total_opportunities} opportunite(s) · ${stats.decisions_recorded} decision(s) humaine(s)`;
+  renderList();
+}
+
+async function openReputationPanel() {
+  const modal = document.getElementById("modal");
+  modal.innerHTML = `
+    <div class="modal-backdrop"></div>
+    <div class="modal-box wide">
+      <h3>Reputation des sources</h3>
+      <p class="card-meta">Ce que le systeme a appris des decisions humaines : poids de base, ajustement appris (borne), poids effectif.</p>
+      <div id="reputation-body">chargement...</div>
+      <div class="actions"><button id="modal-cancel">Fermer</button></div>
+    </div>
+  `;
+  modal.hidden = false;
+  modal.querySelector(".modal-backdrop").addEventListener("click", closeModal);
+  document.getElementById("modal-cancel").onclick = closeModal;
+
+  const reputation = await fetchJSON("/source-reputation");
+  const platforms = Object.keys(reputation).sort();
+  const body = document.getElementById("reputation-body");
+  if (platforms.length === 0) {
+    body.innerHTML = '<p class="card-meta">Aucune decision humaine enregistree pour le moment.</p>';
+    return;
+  }
+  body.innerHTML = `
+    <table class="reputation">
+      <thead><tr>
+        <th>Plateforme</th><th class="num">Validees</th><th class="num">Rejetees</th>
+        <th class="num">A investiguer</th><th class="num">Poids de base</th>
+        <th class="num">Ajustement</th><th class="num">Poids effectif</th>
+      </tr></thead>
+      <tbody>
+        ${platforms.map(p => {
+          const e = reputation[p];
+          const deltaClass = e.adjustment > 0 ? "delta-up" : e.adjustment < 0 ? "delta-down" : "";
+          const sign = e.adjustment > 0 ? "+" : "";
+          return `<tr>
+            <td>${escapeHtml(p)}</td>
+            <td class="num">${e.validated}</td>
+            <td class="num">${e.rejected}</td>
+            <td class="num">${e.investigated}</td>
+            <td class="num">${e.base_quality.toFixed(2)}</td>
+            <td class="num ${deltaClass}">${sign}${e.adjustment.toFixed(3)}</td>
+            <td class="num"><b>${e.effective_quality.toFixed(2)}</b></td>
+          </tr>`;
+        }).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+document.getElementById("reputation-link").addEventListener("click", openReputationPanel);
+
+document.getElementById("toolbar").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-filter]");
+  if (!btn) return;
+  currentFilter = btn.dataset.filter;
+  document.querySelectorAll("#toolbar button").forEach(b => b.classList.toggle("active", b === btn));
+  renderList();
+});
+
+loadAll();
+</script>
+</body>
+</html>

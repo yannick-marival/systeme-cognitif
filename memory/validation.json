@@ -1,0 +1,381 @@
+{
+  "cluster_0001": {
+    "cluster_id": "cluster_0001",
+    "verdict": "COHERENT",
+    "coherence": {
+      "core_terms": [
+        "automat",
+        "excel",
+        "financial",
+        "report"
+      ],
+      "mean_coverage": 0.75,
+      "coverage_by_article": {
+        "a01": 1.0,
+        "a02": 0.5,
+        "a04": 0.75,
+        "a05": 0.75,
+        "a06": 0.75,
+        "a15": 1.0,
+        "a16": 0.75,
+        "a03": 0.5
+      },
+      "outliers": [],
+      "pair_density": 0.536
+    },
+    "problem": {
+      "statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+      "statement_source_article_id": "a05",
+      "extraction_method": "extractive",
+      "confidence": "high"
+    },
+    "audience": {
+      "terms": [
+        "finance team",
+        "small business",
+        "smbs"
+      ],
+      "confidence": "low"
+    },
+    "unknowns": [
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Tous les elements partagent le noyau (automat, excel, financial, report), couverture moyenne 75%."
+    ]
+  },
+  "cluster_0002": {
+    "cluster_id": "cluster_0002",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a07": 0.0
+      },
+      "outliers": [
+        "a07"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0003": {
+    "cluster_id": "cluster_0003",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a08": 0.0
+      },
+      "outliers": [
+        "a08"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0004": {
+    "cluster_id": "cluster_0004",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a09": 0.0
+      },
+      "outliers": [
+        "a09"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0005": {
+    "cluster_id": "cluster_0005",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a10": 0.0
+      },
+      "outliers": [
+        "a10"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0006": {
+    "cluster_id": "cluster_0006",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a11": 0.0
+      },
+      "outliers": [
+        "a11"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0007": {
+    "cluster_id": "cluster_0007",
+    "verdict": "COHERENT",
+    "coherence": {
+      "core_terms": [
+        "acme",
+        "aim",
+        "announc",
+        "corp",
+        "disrupt",
+        "enterprise",
+        "intelligence",
+        "launch",
+        "platform",
+        "power",
+        "report",
+        "today"
+      ],
+      "mean_coverage": 1.0,
+      "coverage_by_article": {
+        "a12": 1.0,
+        "a13": 1.0,
+        "a14": 1.0
+      },
+      "outliers": [],
+      "pair_density": 1.0
+    },
+    "problem": {
+      "statement": "According to a press release, Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market.",
+      "statement_source_article_id": "a13",
+      "extraction_method": "extractive",
+      "confidence": "high"
+    },
+    "audience": {
+      "terms": [
+        "enterprise"
+      ],
+      "confidence": "medium"
+    },
+    "unknowns": [
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Tous les elements partagent le noyau (acme, aim, announc, corp, disrupt, enterprise, intelligence, launch, platform, power, report, today), couverture moyenne 100%."
+    ]
+  },
+  "cluster_0008": {
+    "cluster_id": "cluster_0008",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a17": 0.0
+      },
+      "outliers": [
+        "a17"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0009": {
+    "cluster_id": "cluster_0009",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a18": 0.0
+      },
+      "outliers": [
+        "a18"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [],
+      "confidence": "unknown"
+    },
+    "unknowns": [
+      "audience concernee",
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  },
+  "cluster_0010": {
+    "cluster_id": "cluster_0010",
+    "verdict": "INDETERMINABLE",
+    "coherence": {
+      "core_terms": [],
+      "mean_coverage": 0.0,
+      "coverage_by_article": {
+        "a20": 0.0
+      },
+      "outliers": [
+        "a20"
+      ],
+      "pair_density": 0.0
+    },
+    "problem": {
+      "statement": null,
+      "statement_source_article_id": null,
+      "extraction_method": "extractive",
+      "confidence": "low"
+    },
+    "audience": {
+      "terms": [
+        "accounts payable team",
+        "ap team"
+      ],
+      "confidence": "low"
+    },
+    "unknowns": [
+      "taille du marche",
+      "modele economique",
+      "concurrence existante",
+      "disposition a payer"
+    ],
+    "reasons": [
+      "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+    ]
+  }
+}

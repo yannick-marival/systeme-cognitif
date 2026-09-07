@@ -1,0 +1,449 @@
+{
+  "opp_cluster_0001:Q001": {
+    "opportunity_id": "opp_cluster_0001",
+    "question_id": "Q001",
+    "state": "UNKNOWN",
+    "confidence": "LOW",
+    "history": [
+      {
+        "question_id": "Q001",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q001",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 10,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/markgoodbody-bit/COM/issues/76",
+            "title": "ACTIVE COORDINATION — frontier / actuator / differentiated research — 2026-08-31 late",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/superserve-ai/sandbox/pull/457",
+            "title": "feat: align billing to subscription anniversaries",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Thunderhorse891/XBAR/pull/202",
+            "title": "Phase 1: billing, entitlements, the anon RPC surface, and ranch reporting",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/ibettison/laymatched-install/issues/3",
+            "title": "PAD — LayMatched Project Assistant Documentation",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/aemsites/intuit-erp/issues/687",
+            "title": "Content mismatch: blog article pages with heavy loss — 56 of 235 pages",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=40659236",
+            "title": "Launch HN: Overwatch (YC S22): OSINT platform for cyber and fraud risk",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/drrius/household-os/pull/66",
+            "title": "Connect household workflows and bring plans and deadlines into Today",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T17:23:16.586572+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      },
+      {
+        "question_id": "Q001",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q001",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 16,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/markgoodbody-bit/COM/issues/76",
+            "title": "ACTIVE COORDINATION — frontier / actuator / differentiated research — 2026-08-31 late",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/superserve-ai/sandbox/pull/457",
+            "title": "feat: align billing to subscription anniversaries",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Endsi3g/Minerva-Flow/pull/50",
+            "title": "Session audit: fix broken signup trigger + 16 real bugs across Library, Horaire, Campaigns, Integrations, and loyalty/report features",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/dwenderf/membership-system/issues/275",
+            "title": "Admin accounting Q&A assistant (Xero + Supabase, LLM-powered)",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Thunderhorse891/XBAR/pull/202",
+            "title": "Phase 1: billing, entitlements, the anon RPC surface, and ranch reporting",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/ibettison/laymatched-install/issues/3",
+            "title": "PAD — LayMatched Project Assistant Documentation",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/aemsites/intuit-erp/issues/687",
+            "title": "Content mismatch: blog article pages with heavy loss — 56 of 235 pages",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/aemsites/intuit-erp/issues/168",
+            "title": "Content validation: 147 migrated pages do not match the original (+3 originals with no migrated page)",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Bonobo791/Advanced-Digital-Marketing-LTDA/pull/1",
+            "title": "Add localized services pages and Mercado Pago subscription checkout",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=40659236",
+            "title": "Launch HN: Overwatch (YC S22): OSINT platform for cyber and fraud risk",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/vinayaksonthalia/untangle/pull/74",
+            "title": "feat(integration): final multi-tenant integration, background worker, S3 storage, and submission handoff",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/AlexFC0810/alex-amaro-portfolio/issues/7",
+            "title": "Polish canonical portfolio around BI + strategy + AI-native execution + Meta depth",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/MetaMask/metamask-mobile/pull/35713",
+            "title": "release: 8.11.0",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T20:43:30.202564+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      }
+    ],
+    "updated_at": "2026-09-05T20:43:30.202564+00:00"
+  },
+  "opp_cluster_0001:Q002": {
+    "opportunity_id": "opp_cluster_0001",
+    "question_id": "Q002",
+    "state": "UNKNOWN",
+    "confidence": "LOW",
+    "history": [
+      {
+        "question_id": "Q002",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q002",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 6,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/MetaMask/metamask-mobile/pull/35713",
+            "title": "release: 8.11.0",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mininglamp-OSS/octo-mail/pull/85",
+            "title": "feat(junk): bundle default shared model",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T17:23:16.586572+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q002",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 10,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/AlexFC0810/alex-amaro-portfolio/issues/7",
+            "title": "Polish canonical portfolio around BI + strategy + AI-native execution + Meta depth",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/MetaMask/metamask-mobile/pull/35713",
+            "title": "release: 8.11.0",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/o2-exchange/sdks/pull/76",
+            "title": "feat(typescript): Turbo (margin) trading",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mininglamp-OSS/octo-mail/pull/85",
+            "title": "feat(junk): bundle default shared model",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Razzleberrytt/hippie-scientist-site/issues/4441",
+            "title": "research: durable enrichment intake queue",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/langwatch/langwatch/pull/7550",
+            "title": "feat(experiments): the workbench copilot measures before it edits",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T20:43:30.202564+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      }
+    ],
+    "updated_at": "2026-09-05T20:43:30.202564+00:00"
+  },
+  "opp_cluster_0001:Q004": {
+    "opportunity_id": "opp_cluster_0001",
+    "question_id": "Q004",
+    "state": "UNKNOWN",
+    "confidence": "LOW",
+    "history": [
+      {
+        "question_id": "Q004",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q004",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 7,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://news.ycombinator.com/item?id=40659236",
+            "title": "Launch HN: Overwatch (YC S22): OSINT platform for cyber and fraud risk",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/drrius/household-os/pull/66",
+            "title": "Connect household workflows and bring plans and deadlines into Today",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/markgoodbody-bit/COM/issues/76",
+            "title": "ACTIVE COORDINATION — frontier / actuator / differentiated research — 2026-08-31 late",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/superserve-ai/sandbox/pull/457",
+            "title": "feat: align billing to subscription anniversaries",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T17:23:16.586572+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "opportunity_id": "opp_cluster_0001",
+        "state_key": "opp_cluster_0001:Q004",
+        "previous_state": "UNKNOWN",
+        "new_state": "UNKNOWN",
+        "decision": "NO_UPDATE",
+        "reason": "no_admissible_evidence",
+        "confidence": "LOW",
+        "findings_considered": 11,
+        "admitted_findings": [],
+        "rejected_findings": [
+          {
+            "url": "https://news.ycombinator.com/item?id=40659236",
+            "title": "Launch HN: Overwatch (YC S22): OSINT platform for cyber and fraud risk",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/vinayaksonthalia/untangle/pull/74",
+            "title": "feat(integration): final multi-tenant integration, background worker, S3 storage, and submission handoff",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/soldoutbudokan/beating-the-opener/issues/1",
+            "title": "Comprehensive audit: model correctness, live execution, research validity, and website improvements",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/bsaffel/moneybin/pull/531",
+            "title": "Design source-neutral investment event matching",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/AlexFC0810/alex-amaro-portfolio/issues/7",
+            "title": "Polish canonical portfolio around BI + strategy + AI-native execution + Meta depth",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/MetaMask/metamask-mobile/pull/35713",
+            "title": "release: 8.11.0",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Mingla-LLC/mingla-main/issues/3002",
+            "title": "Build Mingla evidence-backed editorial and earned authority engine",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/markgoodbody-bit/COM/issues/76",
+            "title": "ACTIVE COORDINATION — frontier / actuator / differentiated research — 2026-08-31 late",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/superserve-ai/sandbox/pull/457",
+            "title": "feat: align billing to subscription anniversaries",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/Endsi3g/Minerva-Flow/pull/50",
+            "title": "Session audit: fix broken signup trigger + 16 real bugs across Library, Horaire, Campaigns, Integrations, and loyalty/report features",
+            "reason": "finding_does_not_support_or_refute"
+          },
+          {
+            "url": "https://github.com/dwenderf/membership-system/issues/275",
+            "title": "Admin accounting Q&A assistant (Xero + Supabase, LLM-powered)",
+            "reason": "finding_does_not_support_or_refute"
+          }
+        ],
+        "independent_supporting_sources": 0,
+        "independent_refuting_sources": 0,
+        "updated_at": "2026-09-05T20:43:30.202564+00:00",
+        "notes": [
+          "Des sources ont ete examinees, aucune n'est admissible comme preuve. L'etat reste inchange : ne rien trouver ne prouve pas le contraire."
+        ]
+      }
+    ],
+    "updated_at": "2026-09-05T20:43:30.202564+00:00"
+  }
+}

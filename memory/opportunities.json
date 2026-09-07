@@ -1,0 +1,2539 @@
+[
+  {
+    "id": "opp_cluster_0001",
+    "problem": {
+      "statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+      "statement_source_article_id": "a05",
+      "category": "AUTOMATION/BUSINESS/NEED/PAIN/PURCHASE",
+      "severity": 100.0
+    },
+    "market": {
+      "audience": [
+        "finance team",
+        "small business",
+        "smbs"
+      ],
+      "audience_confidence": "low",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0001",
+      "verdict": "COHERENT",
+      "coherence": {
+        "core_terms": [
+          "automat",
+          "excel",
+          "financial",
+          "report"
+        ],
+        "mean_coverage": 0.75,
+        "coverage_by_article": {
+          "a01": 1.0,
+          "a02": 0.5,
+          "a04": 0.75,
+          "a05": 0.75,
+          "a06": 0.75,
+          "a15": 1.0,
+          "a16": 0.75,
+          "a03": 0.5
+        },
+        "outliers": [],
+        "pair_density": 0.536
+      },
+      "problem": {
+        "statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+        "statement_source_article_id": "a05",
+        "extraction_method": "extractive",
+        "confidence": "high"
+      },
+      "audience": {
+        "terms": [
+          "finance team",
+          "small business",
+          "smbs"
+        ],
+        "confidence": "low"
+      },
+      "unknowns": [
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Tous les elements partagent le noyau (automat, excel, financial, report), couverture moyenne 75%."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0001",
+      "member_article_ids": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a06",
+        "a15",
+        "a16"
+      ],
+      "size": 8
+    },
+    "evidence": {
+      "count": 8,
+      "independent_count": 8,
+      "platform_count": 7,
+      "commercial_count": 3
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 100.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 100.0,
+      "EVIDENCE": 96.0,
+      "INDEPENDENCE": 100.0,
+      "SOURCE_QUALITY": 81.2,
+      "FRESHNESS": 87.8,
+      "EPISTEMIC_STRENGTH": 91.2,
+      "OPPORTUNITY": 96.9
+    },
+    "status": "OPPORTUNITE_FORTE",
+    "reasons": [
+      "Preuves corroborées, indépendantes, multi-plateformes, avec signal commercial."
+    ],
+    "sources": [
+      {
+        "platform": "reddit",
+        "title": "I waste 5 hours every week compiling financial reports manually",
+        "url": "https://reddit.com/r/smallbusiness/comments/a01",
+        "date": "2026-08-01"
+      },
+      {
+        "platform": "forum",
+        "title": "Excel reporting takes forever every month",
+        "url": "https://smallbizforum.example.com/t/a02",
+        "date": "2026-08-03"
+      },
+      {
+        "platform": "job_posting",
+        "title": "Hiring: Financial Reporting Analyst (manual Excel processes)",
+        "url": "https://jobs.example.com/postings/a04",
+        "date": "2026-07-20"
+      },
+      {
+        "platform": "github",
+        "title": "Issue: Need CSV export for automated financial report generation",
+        "url": "https://github.com/example/reports/issues/5",
+        "date": "2026-08-10"
+      },
+      {
+        "platform": "stackoverflow",
+        "title": "How to automate monthly financial report generation from Excel data?",
+        "url": "https://stackoverflow.com/questions/a06",
+        "date": "2026-08-12"
+      },
+      {
+        "platform": "reddit",
+        "title": "Anyone know a good alternative to manually building reports in Excel every week?",
+        "url": "https://reddit.com/r/smallbusiness/comments/a15",
+        "date": "2026-08-14"
+      },
+      {
+        "platform": "customer_review",
+        "title": "Review: FinReport Auto saved us 10 hours a month",
+        "url": "https://reviews.example.com/finreportauto/a16",
+        "date": "2026-08-15"
+      },
+      {
+        "platform": "hackernews",
+        "title": "Show HN: I built a tool to auto-generate financial reports for SMBs",
+        "url": "https://news.ycombinator.com/item?id=a03",
+        "date": "2026-08-05"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.794281+00:00",
+    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "business_analysis": {
+      "opportunity_id": "opp_cluster_0001",
+      "status": "ANALYSABLE",
+      "problem": {
+        "statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+        "source": "a05",
+        "confidence": "high",
+        "origin": "opportunity_validation"
+      },
+      "audience": {
+        "identified": [
+          {
+            "audience": "PME / petite entreprise",
+            "role": "AFFECTED_USER",
+            "sources": [
+              "a01",
+              "a03"
+            ],
+            "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+          },
+          {
+            "audience": "equipe finance",
+            "role": "AFFECTED_USER",
+            "sources": [
+              "a02"
+            ],
+            "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+          }
+        ],
+        "unknown": [],
+        "confidence": "medium"
+      },
+      "current_workarounds": [
+        {
+          "workaround": "travail manuel",
+          "type": "CURRENT_WORKAROUND",
+          "sources": [
+            "a01",
+            "a02",
+            "a04",
+            "a05",
+            "a06",
+            "a15",
+            "a16",
+            "a03"
+          ],
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "workaround": "Excel / tableur",
+          "type": "CURRENT_WORKAROUND",
+          "sources": [
+            "a01",
+            "a02",
+            "a04",
+            "a05",
+            "a06",
+            "a15"
+          ],
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "workaround": "prestataire externe paye",
+          "type": "CURRENT_WORKAROUND",
+          "sources": [
+            "a15"
+          ],
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "workaround": "saisie manuelle",
+          "type": "CURRENT_WORKAROUND",
+          "sources": [
+            "a04"
+          ],
+          "evidence": "Heavy manual data entry required."
+        }
+      ],
+      "value": {
+        "facts": [
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a01",
+            "evidence": "I waste 5 hours every week compiling financial reports manually."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a01",
+            "evidence": "I waste 5 hours every week compiling financial reports manually."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a01",
+            "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a01",
+            "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+            "type": "FACT",
+            "source": "a01",
+            "evidence": "It's incredibly frustrating and error-prone."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a02",
+            "evidence": "Excel reporting takes forever every month."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a02",
+            "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+            "type": "FACT",
+            "source": "a02",
+            "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a02",
+            "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a04",
+            "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a04",
+            "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a04",
+            "evidence": "Heavy manual data entry required."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a05",
+            "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a05",
+            "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a06",
+            "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a15",
+            "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a15",
+            "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+            "type": "FACT",
+            "source": "a15",
+            "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a15",
+            "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+            "type": "FACT",
+            "source": "a15",
+            "evidence": "Looking for a cheaper automated alternative."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+            "type": "FACT",
+            "source": "a16",
+            "evidence": "Review: FinReport Auto saved us 10 hours a month."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a16",
+            "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+          },
+          {
+            "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+            "type": "FACT",
+            "source": "a03",
+            "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+          }
+        ],
+        "hypotheses": [
+          {
+            "claim": "Une solution pourrait apporter : gain de temps",
+            "type": "HYPOTHESIS",
+            "source": "a01",
+            "evidence": "I waste 5 hours every week compiling financial reports manually."
+          },
+          {
+            "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+            "type": "HYPOTHESIS",
+            "source": "a01",
+            "evidence": "I waste 5 hours every week compiling financial reports manually."
+          },
+          {
+            "claim": "Une solution pourrait apporter : reduction des erreurs",
+            "type": "HYPOTHESIS",
+            "source": "a01",
+            "evidence": "It's incredibly frustrating and error-prone."
+          },
+          {
+            "claim": "Une solution pourrait apporter : reduction des couts",
+            "type": "HYPOTHESIS",
+            "source": "a15",
+            "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+          }
+        ],
+        "quantified_value": "unknown"
+      },
+      "commercial_signals": [
+        {
+          "signal": "depense reelle constatee",
+          "type": "FACT",
+          "sources": [
+            "a15",
+            "a16"
+          ],
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+          "classified_commercial_by_evidence_engine": true
+        },
+        {
+          "signal": "prix affiche",
+          "type": "FACT",
+          "sources": [
+            "a16",
+            "a03"
+          ],
+          "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+          "classified_commercial_by_evidence_engine": true
+        },
+        {
+          "signal": "abonnement",
+          "type": "FACT",
+          "sources": [
+            "a03"
+          ],
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+          "classified_commercial_by_evidence_engine": true
+        },
+        {
+          "signal": "clients existants",
+          "type": "FACT",
+          "sources": [
+            "a03"
+          ],
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+          "classified_commercial_by_evidence_engine": true
+        },
+        {
+          "signal": "pre-commandes",
+          "type": "FACT",
+          "sources": [
+            "a03"
+          ],
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up.",
+          "classified_commercial_by_evidence_engine": true
+        },
+        {
+          "signal": "recrutement lie au probleme",
+          "type": "FACT",
+          "sources": [
+            "a04"
+          ],
+          "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+        }
+      ],
+      "existing_solutions": [
+        {
+          "solution": "automated tool",
+          "type": "FACT",
+          "detected_by": "explicit_build_or_switch_statement",
+          "sources": [
+            "a16"
+          ],
+          "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+        },
+        {
+          "solution": "automation tool",
+          "type": "FACT",
+          "detected_by": "explicit_build_or_switch_statement",
+          "sources": [
+            "a03"
+          ],
+          "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+        },
+        {
+          "solution": "FinReport Auto",
+          "type": "HYPOTHESIS",
+          "detected_by": "capitalised_name_guess",
+          "sources": [
+            "a16"
+          ],
+          "evidence": "Review: FinReport Auto saved us 10 hours a month."
+        }
+      ],
+      "monetization": {
+        "hypotheses": [
+          {
+            "model": "SaaS par abonnement",
+            "type": "HYPOTHESIS",
+            "justification": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+            "sources": [
+              "a16",
+              "a03"
+            ]
+          },
+          {
+            "model": "prestation de service",
+            "type": "HYPOTHESIS",
+            "justification": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+            "sources": [
+              "a15"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "model": "SaaS par abonnement",
+            "sources": [
+              "a16",
+              "a03"
+            ]
+          },
+          {
+            "model": "prestation de service",
+            "sources": [
+              "a15"
+            ]
+          }
+        ],
+        "confidence": "low"
+      },
+      "facts": [
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Excel reporting takes forever every month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Heavy manual data entry required."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a06",
+          "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Looking for a cheaper automated alternative."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "Review: FinReport Auto saved us 10 hours a month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+        }
+      ],
+      "hypotheses": [
+        {
+          "claim": "Une solution pourrait apporter : gain de temps",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des erreurs",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des couts",
+          "type": "HYPOTHESIS",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        }
+      ],
+      "unknowns": [
+        "taille du marche",
+        "disposition a payer au-dela des cas anecdotiques",
+        "cout d'acquisition client",
+        "faisabilite technique reelle"
+      ],
+      "limitations": [
+        "La presence d'un produit ou d'une entreprise ne prouve pas qu'un marche soit rentable.",
+        "Aucun montant, taille de marche ou prix n'est deduit : seules les valeurs citees dans les preuves apparaissent.",
+        "Les preuves proviennent du web public et ne constituent pas une etude de marche."
+      ],
+      "sources": [
+        {
+          "article_id": "a01",
+          "platform": "reddit",
+          "title": "I waste 5 hours every week compiling financial reports manually",
+          "url": "https://reddit.com/r/smallbusiness/comments/a01"
+        },
+        {
+          "article_id": "a02",
+          "platform": "forum",
+          "title": "Excel reporting takes forever every month",
+          "url": "https://smallbizforum.example.com/t/a02"
+        },
+        {
+          "article_id": "a04",
+          "platform": "job_posting",
+          "title": "Hiring: Financial Reporting Analyst (manual Excel processes)",
+          "url": "https://jobs.example.com/postings/a04"
+        },
+        {
+          "article_id": "a05",
+          "platform": "github",
+          "title": "Issue: Need CSV export for automated financial report generation",
+          "url": "https://github.com/example/reports/issues/5"
+        },
+        {
+          "article_id": "a06",
+          "platform": "stackoverflow",
+          "title": "How to automate monthly financial report generation from Excel data?",
+          "url": "https://stackoverflow.com/questions/a06"
+        },
+        {
+          "article_id": "a15",
+          "platform": "reddit",
+          "title": "Anyone know a good alternative to manually building reports in Excel every week?",
+          "url": "https://reddit.com/r/smallbusiness/comments/a15"
+        },
+        {
+          "article_id": "a16",
+          "platform": "customer_review",
+          "title": "Review: FinReport Auto saved us 10 hours a month",
+          "url": "https://reviews.example.com/finreportauto/a16"
+        },
+        {
+          "article_id": "a03",
+          "platform": "hackernews",
+          "title": "Show HN: I built a tool to auto-generate financial reports for SMBs",
+          "url": "https://news.ycombinator.com/item?id=a03"
+        }
+      ],
+      "confidence": "medium",
+      "reasons": [
+        "Opportunite coherente : analyse business conduite sur 8 source(s)."
+      ]
+    },
+    "investigation_plan": {
+      "opportunity_id": "opp_cluster_0001",
+      "status": "MORE_EVIDENCE_REQUIRED",
+      "problem_statement": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming.",
+      "critical_unknowns": [
+        {
+          "id": "U001",
+          "label": "disposition a payer",
+          "criterion_id": "WILLINGNESS_TO_PAY",
+          "coverage": "PARTIAL",
+          "priority": "HIGH",
+          "why": "Une solution techniquement faisable mais sans disposition a payer ne constitue pas une opportunite commerciale.",
+          "partial_evidence": "signal commercial observe : depense reelle constatee (sources a15, a16)"
+        },
+        {
+          "id": "U002",
+          "label": "taille du marche",
+          "criterion_id": "MARKET_SIZE",
+          "coverage": "NOT_ESTABLISHED",
+          "priority": "HIGH",
+          "why": "Sans ordre de grandeur, l'ampleur de l'opportunite ne peut pas etre situee.",
+          "partial_evidence": null
+        },
+        {
+          "id": "U003",
+          "label": "frequence reelle du probleme",
+          "criterion_id": "PROBLEM_FREQUENCY",
+          "coverage": "PARTIAL",
+          "priority": "MEDIUM",
+          "why": "Quelques temoignages ne mesurent pas une frequence : un probleme rare peut etre tres visible.",
+          "partial_evidence": "8 temoignages independants decrivent le probleme"
+        },
+        {
+          "id": "U004",
+          "label": "niveau de concurrence",
+          "criterion_id": "COMPETITION",
+          "coverage": "PARTIAL",
+          "priority": "HIGH",
+          "why": "Un probleme reel deja bien servi par des acteurs etablis n'est pas necessairement exploitable.",
+          "partial_evidence": "2 solution(s) existante(s) constatee(s)"
+        },
+        {
+          "id": "U005",
+          "label": "acces a la cible",
+          "criterion_id": "AUDIENCE_ACCESS",
+          "coverage": "PARTIAL",
+          "priority": "MEDIUM",
+          "why": "Une cible identifiee mais inatteignable rend l'opportunite inexploitable en pratique.",
+          "partial_evidence": "audience identifiee : PME / petite entreprise, equipe finance"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q001",
+          "question": "Existe-t-il des entreprises qui paient actuellement pour resoudre ce probleme, et combien ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "disposition a payer",
+          "related_hypothesis": null,
+          "priority": "HIGH",
+          "evidence_required": [
+            "PRICING",
+            "CUSTOMER_SIGNAL",
+            "COMPETITOR"
+          ],
+          "reason": "Une solution techniquement faisable mais sans disposition a payer ne constitue pas une opportunite commerciale. Element partiel deja observe : signal commercial observe : depense reelle constatee (sources a15, a16)",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q002",
+          "question": "Existe-t-il des donnees publiques permettant d'estimer le nombre d'entreprises concernees ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "taille du marche",
+          "related_hypothesis": null,
+          "priority": "HIGH",
+          "evidence_required": [
+            "MARKET_DATA",
+            "PUBLIC_DATA"
+          ],
+          "reason": "Sans ordre de grandeur, l'ampleur de l'opportunite ne peut pas etre situee.",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q003",
+          "question": "Existe-t-il des enquetes, sondages ou volumes de discussions montrant a quelle frequence ce probleme survient ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "frequence reelle du probleme",
+          "related_hypothesis": null,
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "SURVEY",
+            "COMMUNITY",
+            "PUBLIC_DATA"
+          ],
+          "reason": "Quelques temoignages ne mesurent pas une frequence : un probleme rare peut etre tres visible. Element partiel deja observe : 8 temoignages independants decrivent le probleme",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q004",
+          "question": "Combien de solutions concurrentes existent deja, et sur quels segments sont-elles positionnees ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "niveau de concurrence",
+          "related_hypothesis": null,
+          "priority": "HIGH",
+          "evidence_required": [
+            "COMPETITOR",
+            "PRICING"
+          ],
+          "reason": "Un probleme reel deja bien servi par des acteurs etablis n'est pas necessairement exploitable. Element partiel deja observe : 2 solution(s) existante(s) constatee(s)",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q005",
+          "question": "Par quels canaux cette audience peut-elle etre atteinte, et a quel cout ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "acces a la cible",
+          "related_hypothesis": null,
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "USER_BEHAVIOR",
+            "COMMUNITY",
+            "MARKET_DATA"
+          ],
+          "reason": "Une cible identifiee mais inatteignable rend l'opportunite inexploitable en pratique. Element partiel deja observe : audience identifiee : PME / petite entreprise, equipe finance",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q006",
+          "question": "Quel effort de developpement et de maintenance une solution comparable demande-t-elle ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "cout de resolution",
+          "related_hypothesis": null,
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "TECHNICAL",
+            "COMPETITOR"
+          ],
+          "reason": "Le cout de resolution conditionne la viabilite mais se precise surtout apres experimentation.",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q007",
+          "question": "Quelles contraintes techniques ou d'integration les solutions existantes rencontrent-elles ?",
+          "source_type": "DECISION_CRITERION",
+          "related_unknown": "faisabilite technique",
+          "related_hypothesis": null,
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "TECHNICAL"
+          ],
+          "reason": "Apporte du contexte d'execution, rarement determinant a ce stade. Element partiel deja observe : une solution comparable existe deja (automated tool)",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        },
+        {
+          "id": "Q008",
+          "question": "Existe-t-il des solutions comparables vendues par abonnement, et a quels prix ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "SaaS par abonnement",
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "COMPETITOR",
+            "PRICING"
+          ],
+          "reason": "Hypothese de monetisation issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a16",
+            "a03"
+          ]
+        },
+        {
+          "id": "Q009",
+          "question": "Existe-t-il des prestataires factures pour ce probleme, et a quel tarif ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "prestation de service",
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "PRICING",
+            "COMPETITOR"
+          ],
+          "reason": "Hypothese de monetisation issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a15"
+          ]
+        },
+        {
+          "id": "Q010",
+          "question": "Existe-t-il des mesures ou temoignages quantifiant le temps consacre a cette tache ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "Une solution pourrait apporter : gain de temps",
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "USER_BEHAVIOR",
+            "SURVEY"
+          ],
+          "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a01"
+          ]
+        },
+        {
+          "id": "Q011",
+          "question": "Existe-t-il des retours d'entreprises ayant automatise cette tache, et avec quel resultat ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "USER_BEHAVIOR",
+            "COMMUNITY"
+          ],
+          "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a01"
+          ]
+        },
+        {
+          "id": "Q012",
+          "question": "Existe-t-il des donnees sur le cout ou la frequence des erreurs liees a cette tache ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "Une solution pourrait apporter : reduction des erreurs",
+          "priority": "LOW",
+          "evidence_required": [
+            "USER_BEHAVIOR",
+            "PUBLIC_DATA"
+          ],
+          "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a01"
+          ]
+        },
+        {
+          "id": "Q013",
+          "question": "Existe-t-il des elements chiffrant le cout actuel de ce probleme pour les entreprises ?",
+          "source_type": "BUSINESS_ANALYSIS_HYPOTHESIS",
+          "related_unknown": null,
+          "related_hypothesis": "Une solution pourrait apporter : reduction des couts",
+          "priority": "MEDIUM",
+          "evidence_required": [
+            "MARKET_DATA",
+            "PRICING"
+          ],
+          "reason": "Hypothese de valeur issue du dossier, non verifiee.",
+          "status": "UNVERIFIED",
+          "source_articles": [
+            "a15"
+          ]
+        },
+        {
+          "id": "Q014",
+          "question": "Quelles donnees publiques permettraient d'etablir : cout d'acquisition client ?",
+          "source_type": "BUSINESS_ANALYSIS_UNKNOWN",
+          "related_unknown": "cout d'acquisition client",
+          "related_hypothesis": null,
+          "priority": "LOW",
+          "evidence_required": [
+            "PUBLIC_DATA",
+            "OTHER"
+          ],
+          "reason": "Inconnue declaree par l'analyse business, sans critere de decision dedie.",
+          "status": "UNVERIFIED",
+          "source_articles": []
+        }
+      ],
+      "what_we_know": [
+        {
+          "claim": "Le probleme est actuellement traite avec : travail manuel",
+          "type": "FACT",
+          "source": "a01, a02, a04, a05, a06, a15, a16, a03",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Le probleme est actuellement traite avec : Excel / tableur",
+          "type": "FACT",
+          "source": "a01, a02, a04, a05, a06, a15",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Le probleme est actuellement traite avec : prestataire externe paye",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Le probleme est actuellement traite avec : saisie manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Heavy manual data entry required."
+        },
+        {
+          "claim": "Une solution existante a ete constatee : automated tool",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+        },
+        {
+          "claim": "Une solution existante a ete constatee : automation tool",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+        },
+        {
+          "claim": "Audience confrontee au probleme : PME / petite entreprise",
+          "type": "FACT",
+          "source": "a01, a03",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Audience confrontee au probleme : equipe finance",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : depense reelle constatee",
+          "type": "FACT",
+          "source": "a15, a16",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : prix affiche",
+          "type": "FACT",
+          "source": "a16, a03",
+          "evidence": "Switched to an automated tool and now pay $99 a month, worth every penny."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : abonnement",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : clients existants",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : pre-commandes",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "Now taking pre-orders, $49/month subscription, first 20 customers signed up."
+        },
+        {
+          "claim": "Activite economique observee autour du probleme : recrutement lie au probleme",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "Every Monday I spend half my day manually compiling financial reports for our small business in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Excel reporting takes forever every month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "Our finance team spends hours each month pulling numbers into Excel for reporting."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des erreurs",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a02",
+          "evidence": "It's a slow, manual, repetitive process and mistakes happen constantly."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Hiring: Financial Reporting Analyst (manual Excel processes)."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "We need someone to manually compile our monthly financial reports in Excel."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a04",
+          "evidence": "Heavy manual data entry required."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a05",
+          "evidence": "Users keep asking for automated financial report exports because manually compiling reports in spreadsheets is too time-consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a06",
+          "evidence": "I need to automate generating financial reports every month, currently doing everything manually and it is extremely tedious."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Anyone know a good alternative to manually building reports in Excel every week?."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : reduction des couts",
+          "type": "FACT",
+          "source": "a15",
+          "evidence": "Looking for a cheaper automated alternative."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : gain de temps",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "Review: FinReport Auto saved us 10 hours a month."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a16",
+          "evidence": "We used to compile financial reports manually every week, extremely frustrating."
+        },
+        {
+          "claim": "Les preuves decrivent ce type de penibilite : automatisation d'une tache manuelle",
+          "type": "FACT",
+          "source": "a03",
+          "evidence": "After struggling with manual financial reporting at my last job, I built an automation tool."
+        }
+      ],
+      "what_we_assume": [
+        {
+          "claim": "Une solution pourrait apporter : gain de temps",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : automatisation d'une tache manuelle",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "I waste 5 hours every week compiling financial reports manually."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des erreurs",
+          "type": "HYPOTHESIS",
+          "source": "a01",
+          "evidence": "It's incredibly frustrating and error-prone."
+        },
+        {
+          "claim": "Une solution pourrait apporter : reduction des couts",
+          "type": "HYPOTHESIS",
+          "source": "a15",
+          "evidence": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming."
+        },
+        {
+          "model": "SaaS par abonnement",
+          "type": "HYPOTHESIS",
+          "justification": "Switched to an automated tool and now pay $99 a month, worth every penny.",
+          "sources": [
+            "a16",
+            "a03"
+          ]
+        },
+        {
+          "model": "prestation de service",
+          "type": "HYPOTHESIS",
+          "justification": "Our team pays a reporting consultant right now because doing financial reports manually is too expensive and time consuming.",
+          "sources": [
+            "a15"
+          ]
+        }
+      ],
+      "what_we_dont_know": [
+        "taille du marche",
+        "disposition a payer au-dela des cas anecdotiques",
+        "cout d'acquisition client",
+        "faisabilite technique reelle"
+      ],
+      "notes": [],
+      "reasons": [
+        "3 question(s) de validation ouverte(s) de priorite HIGH."
+      ]
+    },
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 14,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [
+        "NO_RESEARCH_PERFORMED"
+      ],
+      "operational_status": "A_INVESTIGUER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 95.5,
+      "business_dimensions": {
+        "PAIN": 100.0,
+        "DEMAND": 100.0,
+        "COMMERCIAL": 100.0,
+        "AUDIENCE_CLARITY": 75.0,
+        "MONETIZATION_CLARITY": 80.0
+      },
+      "unknown_dimensions": [],
+      "qualification": "EXCEPTIONAL",
+      "epistemic_confidence": 60.0,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "A_INVESTIGUER",
+    "rank_within_band": 1,
+    "ranking_reasons": [
+      "business_fort_mais_connaissance_incomplete",
+      "jamais_recherche"
+    ]
+  },
+  {
+    "id": "opp_cluster_0009",
+    "problem": {
+      "statement": "5 productivity tips for remote teams",
+      "statement_source_article_id": "a18",
+      "category": "AUTOMATION/PAIN",
+      "severity": 100.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0009",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a18": 0.0
+        },
+        "outliers": [
+          "a18"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0009",
+      "member_article_ids": [
+        "a18"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 100.0,
+      "DEMAND": 50.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 55.0,
+      "FRESHNESS": 86.7,
+      "EPISTEMIC_STRENGTH": 45.9,
+      "OPPORTUNITY": 45.1
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "blog",
+        "title": "5 productivity tips for remote teams",
+        "url": "https://productivityblog.example.com/posts/a18",
+        "date": "2026-08-13"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.799280+00:00",
+    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 53.1,
+      "business_dimensions": {
+        "PAIN": 100.0,
+        "DEMAND": 50.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "INTERESTING",
+      "epistemic_confidence": 45.9,
+      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "A_SURVEILLER",
+    "rank_within_band": 1,
+    "ranking_reasons": [
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0007",
+    "problem": {
+      "statement": "According to a press release, Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market.",
+      "statement_source_article_id": "a13",
+      "category": "AI/BUSINESS/PURCHASE",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [
+        "enterprise"
+      ],
+      "audience_confidence": "medium",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0007",
+      "verdict": "COHERENT",
+      "coherence": {
+        "core_terms": [
+          "acme",
+          "aim",
+          "announc",
+          "corp",
+          "disrupt",
+          "enterprise",
+          "intelligence",
+          "launch",
+          "platform",
+          "power",
+          "report",
+          "today"
+        ],
+        "mean_coverage": 1.0,
+        "coverage_by_article": {
+          "a12": 1.0,
+          "a13": 1.0,
+          "a14": 1.0
+        },
+        "outliers": [],
+        "pair_density": 1.0
+      },
+      "problem": {
+        "statement": "According to a press release, Acme Corp today announced the launch of its new AI-powered reporting platform for enterprise customers, aiming to disrupt the business intelligence market.",
+        "statement_source_article_id": "a13",
+        "extraction_method": "extractive",
+        "confidence": "high"
+      },
+      "audience": {
+        "terms": [
+          "enterprise"
+        ],
+        "confidence": "medium"
+      },
+      "unknowns": [
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Tous les elements partagent le noyau (acme, aim, announc, corp, disrupt, enterprise, intelligence, launch, platform, power, report, today), couverture moyenne 100%."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0007",
+      "member_article_ids": [
+        "a12",
+        "a13",
+        "a14"
+      ],
+      "size": 3
+    },
+    "evidence": {
+      "count": 3,
+      "independent_count": 1,
+      "platform_count": 3,
+      "commercial_count": 3
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 100.0,
+      "EVIDENCE": 36.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 43.3,
+      "FRESHNESS": 85.0,
+      "EPISTEMIC_STRENGTH": 48.6,
+      "OPPORTUNITY": 35.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 source(s) indépendante(s) (minimum 2) -- les autres preuves appartiennent à la même famille (doublons / reprises)."
+    ],
+    "sources": [
+      {
+        "platform": "press_release",
+        "title": "Acme Corp announces new AI reporting platform",
+        "url": "https://acmecorp.example.com/press/a12",
+        "date": "2026-08-09"
+      },
+      {
+        "platform": "blog",
+        "title": "Acme Corp launches AI reporting platform",
+        "url": "https://techblog.example.com/posts/a13",
+        "date": "2026-08-09"
+      },
+      {
+        "platform": "newsletter",
+        "title": "Weekly roundup: Acme Corp's AI reporting platform announcement",
+        "url": "https://newsletter.example.com/issues/a14",
+        "date": "2026-08-10"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.799280+00:00",
+    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 31.2,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 0.0,
+        "COMMERCIAL": 100.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "WEAK",
+      "epistemic_confidence": 48.6,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 1,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0006",
+    "problem": {
+      "statement": "TigerBeetle: financial transaction database, now with AI agent integrations",
+      "statement_source_article_id": "a11",
+      "category": "AI/AUTOMATION/BUSINESS/NEED",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0006",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a11": 0.0
+        },
+        "outliers": [
+          "a11"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0006",
+      "member_article_ids": [
+        "a11"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 83.9,
+      "EPISTEMIC_STRENGTH": 41.5,
+      "OPPORTUNITY": 31.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "hackernews",
+        "title": "TigerBeetle: financial transaction database, now with AI agent integrations",
+        "url": "https://news.ycombinator.com/item?id=a11",
+        "date": "2026-08-08"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.795283+00:00",
+    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 31.2,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 100.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "WEAK",
+      "epistemic_confidence": 41.5,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 2,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0005",
+    "problem": {
+      "statement": "Huzzah - a new AI-powered API gateway for agent businesses",
+      "statement_source_article_id": "a10",
+      "category": "AI/AUTOMATION/BUSINESS/NEED",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0005",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a10": 0.0
+        },
+        "outliers": [
+          "a10"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0005",
+      "member_article_ids": [
+        "a10"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 83.3,
+      "EPISTEMIC_STRENGTH": 41.3,
+      "OPPORTUNITY": 31.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "hackernews",
+        "title": "Huzzah - a new AI-powered API gateway for agent businesses",
+        "url": "https://news.ycombinator.com/item?id=a10",
+        "date": "2026-08-07"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.795283+00:00",
+    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 31.2,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 100.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "WEAK",
+      "epistemic_confidence": 41.3,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 3,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0004",
+    "problem": {
+      "statement": "Vomit: a tiny AI agent framework",
+      "statement_source_article_id": "a09",
+      "category": "AI/AUTOMATION/BUSINESS/NEED",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0004",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a09": 0.0
+        },
+        "outliers": [
+          "a09"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0004",
+      "member_article_ids": [
+        "a09"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 82.8,
+      "EPISTEMIC_STRENGTH": 41.2,
+      "OPPORTUNITY": 30.9
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "hackernews",
+        "title": "Vomit: a tiny AI agent framework",
+        "url": "https://news.ycombinator.com/item?id=a09",
+        "date": "2026-08-06"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.795283+00:00",
+    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 31.2,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 100.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "WEAK",
+      "epistemic_confidence": 41.2,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 4,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0003",
+    "problem": {
+      "statement": "DeepSeek releases new open-source AI model",
+      "statement_source_article_id": "a08",
+      "category": "AI/AUTOMATION/BUSINESS/NEED",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0003",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a08": 0.0
+        },
+        "outliers": [
+          "a08"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0003",
+      "member_article_ids": [
+        "a08"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 81.7,
+      "EPISTEMIC_STRENGTH": 40.9,
+      "OPPORTUNITY": 30.9
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "hackernews",
+        "title": "DeepSeek releases new open-source AI model",
+        "url": "https://news.ycombinator.com/item?id=a08",
+        "date": "2026-08-04"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.794281+00:00",
+    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 31.2,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 100.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "WEAK",
+      "epistemic_confidence": 40.9,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 5,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0010",
+    "problem": {
+      "statement": "Manually reconciling invoices takes our AP team 3 full days each month",
+      "statement_source_article_id": "a20",
+      "category": "AI/AUTOMATION/NEED/PAIN/PURCHASE",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [
+        "accounts payable team",
+        "ap team"
+      ],
+      "audience_confidence": "low",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0010",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a20": 0.0
+        },
+        "outliers": [
+          "a20"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [
+          "accounts payable team",
+          "ap team"
+        ],
+        "confidence": "low"
+      },
+      "unknowns": [
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0010",
+      "member_article_ids": [
+        "a20"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 1
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 35.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 85.0,
+      "FRESHNESS": 88.9,
+      "EPISTEMIC_STRENGTH": 54.0,
+      "OPPORTUNITY": 26.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "forum",
+        "title": "Manually reconciling invoices takes our AP team 3 full days each month",
+        "url": "https://apforum.example.com/t/a20",
+        "date": "2026-08-17"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.800306+00:00",
+    "updated_at": "2026-09-06T19:34:32.800306+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 10.9,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 0.0,
+        "COMMERCIAL": 35.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "LOW",
+      "epistemic_confidence": 54.0,
+      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 6,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0008",
+    "problem": {
+      "statement": "The rise of AI in business",
+      "statement_source_article_id": "a17",
+      "category": "AI/AUTOMATION/BUSINESS/NEED/PURCHASE",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0008",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a17": 0.0
+        },
+        "outliers": [
+          "a17"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0008",
+      "member_article_ids": [
+        "a17"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 1
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 35.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 50.0,
+      "FRESHNESS": 85.6,
+      "EPISTEMIC_STRENGTH": 44.4,
+      "OPPORTUNITY": 22.3
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "article",
+        "title": "The rise of AI in business",
+        "url": "https://techmedia.example.com/articles/a17",
+        "date": "2026-08-11"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.799280+00:00",
+    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 10.9,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 0.0,
+        "COMMERCIAL": 35.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "LOW",
+      "epistemic_confidence": 44.4,
+      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 7,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  },
+  {
+    "id": "opp_cluster_0002",
+    "problem": {
+      "statement": "Seed: a new database for embedded systems",
+      "statement_source_article_id": "a07",
+      "category": "AI/AUTOMATION/BUSINESS",
+      "severity": 0.0
+    },
+    "market": {
+      "audience": [],
+      "audience_confidence": "unknown",
+      "industry": null,
+      "geography": null
+    },
+    "validation": {
+      "cluster_id": "cluster_0002",
+      "verdict": "INDETERMINABLE",
+      "coherence": {
+        "core_terms": [],
+        "mean_coverage": 0.0,
+        "coverage_by_article": {
+          "a07": 0.0
+        },
+        "outliers": [
+          "a07"
+        ],
+        "pair_density": 0.0
+      },
+      "problem": {
+        "statement": null,
+        "statement_source_article_id": null,
+        "extraction_method": "extractive",
+        "confidence": "low"
+      },
+      "audience": {
+        "terms": [],
+        "confidence": "unknown"
+      },
+      "unknowns": [
+        "audience concernee",
+        "taille du marche",
+        "modele economique",
+        "concurrence existante",
+        "disposition a payer"
+      ],
+      "reasons": [
+        "Seulement 1 element(s) : en dessous de 3, la mesure de coherence n'est pas fiable. Le systeme ne tranche pas."
+      ]
+    },
+    "cluster": {
+      "cluster_id": "cluster_0002",
+      "member_article_ids": [
+        "a07"
+      ],
+      "size": 1
+    },
+    "evidence": {
+      "count": 1,
+      "independent_count": 1,
+      "platform_count": 1,
+      "commercial_count": 0
+    },
+    "competition": {
+      "existing_solutions": [],
+      "saturation": null
+    },
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 80.6,
+      "EPISTEMIC_STRENGTH": 40.6,
+      "OPPORTUNITY": 15.8
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ],
+    "sources": [
+      {
+        "platform": "hackernews",
+        "title": "Seed: a new database for embedded systems",
+        "url": "https://news.ycombinator.com/item?id=a07",
+        "date": "2026-08-02"
+      }
+    ],
+    "created_at": "2026-09-06T19:34:32.794281+00:00",
+    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "epistemic": {
+      "state": "UNKNOWN",
+      "knowledge_summary": {
+        "UNKNOWN": 0,
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "diagnostics": [],
+      "operational_status": "A_SURVEILLER",
+      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "opportunity_consolidation"
+    },
+    "business": {
+      "business_value": 0.0,
+      "business_dimensions": {
+        "PAIN": 0.0,
+        "DEMAND": 0.0,
+        "COMMERCIAL": 0.0,
+        "AUDIENCE_CLARITY": "UNKNOWN",
+        "MONETIZATION_CLARITY": "UNKNOWN"
+      },
+      "unknown_dimensions": [
+        "AUDIENCE_CLARITY",
+        "MONETIZATION_CLARITY"
+      ],
+      "qualification": "LOW",
+      "epistemic_confidence": 40.6,
+      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "source": "business_qualification"
+    },
+    "priority_band": "TROP_INCERTAIN",
+    "rank_within_band": 8,
+    "ranking_reasons": [
+      "valeur_business_faible_et_connaissance_absente",
+      "aucune_question_de_validation_ouverte"
+    ]
+  }
+]

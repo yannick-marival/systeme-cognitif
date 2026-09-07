@@ -1,0 +1,242 @@
+{
+  "cluster_0001": {
+    "candidate_article_id": "cluster_0001",
+    "relevant_evidence_count": 8,
+    "independent_evidence_count": 8,
+    "platform_count": 7,
+    "commercial_signal_count": 3,
+    "pain_signal_present": true,
+    "need_signal_present": true,
+    "scores": {
+      "PAIN": 100.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 100.0,
+      "EVIDENCE": 96.0,
+      "INDEPENDENCE": 100.0,
+      "SOURCE_QUALITY": 81.2,
+      "FRESHNESS": 87.8,
+      "EPISTEMIC_STRENGTH": 91.2,
+      "OPPORTUNITY": 96.9
+    },
+    "status": "OPPORTUNITE_FORTE",
+    "reasons": [
+      "Preuves corroborées, indépendantes, multi-plateformes, avec signal commercial."
+    ]
+  },
+  "cluster_0002": {
+    "candidate_article_id": "cluster_0002",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": false,
+    "need_signal_present": false,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 80.6,
+      "EPISTEMIC_STRENGTH": 40.6,
+      "OPPORTUNITY": 15.8
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0003": {
+    "candidate_article_id": "cluster_0003",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": false,
+    "need_signal_present": true,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 81.7,
+      "EPISTEMIC_STRENGTH": 40.9,
+      "OPPORTUNITY": 30.9
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0004": {
+    "candidate_article_id": "cluster_0004",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": false,
+    "need_signal_present": true,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 82.8,
+      "EPISTEMIC_STRENGTH": 41.2,
+      "OPPORTUNITY": 30.9
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0005": {
+    "candidate_article_id": "cluster_0005",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": false,
+    "need_signal_present": true,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 83.3,
+      "EPISTEMIC_STRENGTH": 41.3,
+      "OPPORTUNITY": 31.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0006": {
+    "candidate_article_id": "cluster_0006",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": false,
+    "need_signal_present": true,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 100.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 40.0,
+      "FRESHNESS": 83.9,
+      "EPISTEMIC_STRENGTH": 41.5,
+      "OPPORTUNITY": 31.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0007": {
+    "candidate_article_id": "cluster_0007",
+    "relevant_evidence_count": 3,
+    "independent_evidence_count": 1,
+    "platform_count": 3,
+    "commercial_signal_count": 3,
+    "pain_signal_present": false,
+    "need_signal_present": false,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 100.0,
+      "EVIDENCE": 36.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 43.3,
+      "FRESHNESS": 85.0,
+      "EPISTEMIC_STRENGTH": 48.6,
+      "OPPORTUNITY": 35.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 source(s) indépendante(s) (minimum 2) -- les autres preuves appartiennent à la même famille (doublons / reprises)."
+    ]
+  },
+  "cluster_0008": {
+    "candidate_article_id": "cluster_0008",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 1,
+    "pain_signal_present": false,
+    "need_signal_present": false,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 35.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 50.0,
+      "FRESHNESS": 85.6,
+      "EPISTEMIC_STRENGTH": 44.4,
+      "OPPORTUNITY": 22.3
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0009": {
+    "candidate_article_id": "cluster_0009",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 0,
+    "pain_signal_present": true,
+    "need_signal_present": false,
+    "scores": {
+      "PAIN": 100.0,
+      "DEMAND": 50.0,
+      "COMMERCIAL": 0.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 55.0,
+      "FRESHNESS": 86.7,
+      "EPISTEMIC_STRENGTH": 45.9,
+      "OPPORTUNITY": 45.1
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  },
+  "cluster_0010": {
+    "candidate_article_id": "cluster_0010",
+    "relevant_evidence_count": 1,
+    "independent_evidence_count": 1,
+    "platform_count": 1,
+    "commercial_signal_count": 1,
+    "pain_signal_present": false,
+    "need_signal_present": false,
+    "scores": {
+      "PAIN": 0.0,
+      "DEMAND": 0.0,
+      "COMMERCIAL": 35.0,
+      "EVIDENCE": 12.0,
+      "INDEPENDENCE": 30.0,
+      "SOURCE_QUALITY": 85.0,
+      "FRESHNESS": 88.9,
+      "EPISTEMIC_STRENGTH": 54.0,
+      "OPPORTUNITY": 26.0
+    },
+    "status": "A_SURVEILLER",
+    "reasons": [
+      "Seulement 1 preuve(s) pertinente(s) (minimum 3)."
+    ]
+  }
+}
