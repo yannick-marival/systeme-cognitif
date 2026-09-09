@@ -1,0 +1,329 @@
+[
+ {
+  "family_id": "H3F-01",
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "n": 6,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.415094,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-02",
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "n": 3,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.25641,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-03",
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.4,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-04",
+  "intent_id": "INT-CUSTOMER-FEEDBACK",
+  "n": 7,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.453608,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-05",
+  "intent_id": "INT-DATA-BACKUP",
+  "n": 6,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.545455,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-06",
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "n": 6,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.460317,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-07",
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "n": 3,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.386364,
+  "H3_selected": true,
+  "GOLD": "UNCERTAIN"
+ },
+ {
+  "family_id": "H3F-08",
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "n": 3,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.264463,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-09",
+  "intent_id": "INT-INVENTORY-TRACKING",
+  "n": 6,
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "max_O_agg": 0.507937,
+  "H3_selected": true,
+  "GOLD": "UNCERTAIN"
+ },
+ {
+  "family_id": "H3F-10",
+  "intent_id": "INT-INVENTORY-TRACKING",
+  "n": 3,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.355556,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-11",
+  "intent_id": "INT-INVOICE-CHASING",
+  "n": 3,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.25,
+  "H3_selected": false,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-12",
+  "intent_id": "INT-MEETING-NOTES",
+  "n": 7,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.416667,
+  "H3_selected": true,
+  "GOLD": "UNCERTAIN"
+ },
+ {
+  "family_id": "H3F-13",
+  "intent_id": "INT-MEETING-NOTES",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.392857,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-14",
+  "intent_id": "INT-ONBOARDING-DOCS",
+  "n": 9,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.456522,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-15",
+  "intent_id": "INT-ONBOARDING-DOCS",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.27957,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-16",
+  "intent_id": "INT-PASSWORD-SHARING",
+  "n": 4,
+  "platforms": [
+   "hackernews",
+   "youtube"
+  ],
+  "max_O_agg": 0.336842,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-17",
+  "intent_id": "INT-RESUME-SCREENING",
+  "n": 8,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.521008,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-18",
+  "intent_id": "INT-RESUME-SCREENING",
+  "n": 5,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.459459,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-19",
+  "intent_id": "INT-RETURNS-PROCESSING",
+  "n": 10,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.547368,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-20",
+  "intent_id": "INT-RETURNS-PROCESSING",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.222222,
+  "H3_selected": false,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-21",
+  "intent_id": "INT-SHIFT-SCHEDULING",
+  "n": 6,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.552632,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-22",
+  "intent_id": "INT-SHIFT-SCHEDULING",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.358974,
+  "H3_selected": true,
+  "GOLD": "UNCERTAIN"
+ },
+ {
+  "family_id": "H3F-23",
+  "intent_id": "INT-SOCIAL-SCHEDULING",
+  "n": 6,
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "max_O_agg": 0.424,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-24",
+  "intent_id": "INT-SOCIAL-SCHEDULING",
+  "n": 3,
+  "platforms": [
+   "hackernews",
+   "youtube"
+  ],
+  "max_O_agg": 0.34375,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-25",
+  "intent_id": "INT-SUPPORT-TICKETS",
+  "n": 9,
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "max_O_agg": 0.555556,
+  "H3_selected": true,
+  "GOLD": "FALSE_FAMILY"
+ },
+ {
+  "family_id": "H3F-26",
+  "intent_id": "INT-VENDOR-COMPARISON",
+  "n": 4,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.363636,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ },
+ {
+  "family_id": "H3F-27",
+  "intent_id": "INT-VENDOR-COMPARISON",
+  "n": 5,
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "max_O_agg": 0.315789,
+  "H3_selected": true,
+  "GOLD": "TRUE_FAMILY"
+ }
+]

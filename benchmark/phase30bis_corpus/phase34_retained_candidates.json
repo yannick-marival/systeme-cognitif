@@ -1,0 +1,356 @@
+{
+  "method": "Phase 34 Partie A -- documents courts independants + partenaires identifies mecaniquement (>=4 mots de contenu partages) puis verifies par lecture du titre (PAS une annotation GOLD formelle : aucune determination meme-probleme/probleme-different, aucun niveau de confiance, aucune exclusion de cas ambigus -- uniquement un controle de plausibilite thematique servant a ecarter le bruit lexical deja identifie dans les phases precedentes, ex. digests/rapports d'annuaire).",
+  "excluded_noise_examples_documented_for_transparency": true,
+  "families": {
+    "A_code_review": {
+      "pivot": {
+        "id": "hackernews_a4ad35cd09f7",
+        "source": "hackernews",
+        "platform": "hackernews",
+        "title": "Ask HN: What's your team's code review process?",
+        "url": "https://news.ycombinator.com/item?id=19808436",
+        "date": "2019-05-02",
+        "text": "One sign-off from a teammate? Small list of \"approved\" reviewers? Domain/platform-specific reviewers? No code review at all?",
+        "origin": "hn_author:ceslami"
+      },
+      "partners": [
+        {
+          "id": "youtube_a0d774f57867",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Better Code Reviews in 6 SIMPLE STEPS",
+          "url": "https://www.youtube.com/watch?v=d9_fweNDjKw",
+          "date": "2024-12-20",
+          "text": "Do you find the code review process painful? In this video, Trisha Gee gives her 6 tips for better code reviews to help software developers produce better software.\n\n-\n\n🎓 TRISHA'S ONLINE COURSE:\n\nWorking With Code in IntelliJ IDEA: looking at how IntelliJ IDEA helps you write and read code because this is a large part of what you do daily as a developer ➡️ \n\n-\n\nCHANNEL SPONSORS:\n\nEqual Experts is a product software development consultancy with a network of over 1,000 experienced technology consultants globally. They increase the pace of innovation by using modern software engineering practices that embrace Continuous Delivery, Security, and Operability from the outset ➡️ \n\nTransFICC provides low-latency connectivity, automated trading workflows and e-trading systems for Fixed Income and Derivatives. TransFICC resolves the issue of market fragmentation by providing banks and asset managers with a unified low-latency, robust and scalable API, which provides connectivity to multiple trading venues while supporting numerous complex workflows across asset classes such as Rates and Credit Bonds, Repos, Mortgage-Backed Securities and Interest Rate Swaps ➡️ \n\nTuple is a remote ensemble and pair programming app for macOS and Windows, designed to make you feel like you're collaborating in person. It’s got loads of developer-specific touches you just don’t see with generic screen-sharing tools. Check out Tuple HERE ➡️ \n\nHoneycomb is the observability platform that enables engineering teams to find and solve problems they couldn’t before. Query everything at once, fast enough to keep your train of thought, and connect your whole system and your teams ➡️ \n\nVisual Assist is a productivity extension for Visual Studio development work. It provides a set of intelligent refactoring, navigation, code highlighting and generation features for C, C++, and C# development. With its highly-efficient memory management, minimal UI and reliable performance, Visual Assist gives developers uninterrupted access to advanced features without slowing down the IDE. Find out more ➡️ \n\n-\n\n👕 T-SHIRTS:\n\nA fan of the T-shirts I wear in my videos? Grab your own, at reduced prices EXCLUSIVE TO CONTINUOUS DELIVERY FOLLOWERS! Get money off the already reasonably priced t-shirts!\n\n🔗 Check out their collection HERE: ➡️ \n🚨 DON'T FORGET TO USE THIS DISCOUNT CODE: ContinuousDelivery\n\n-\n\nBOOKS:\n\n📖 Links To ALL of Trisha's Books ➡️ \n\n📖 97 Things Every Java Programmer Should Know - Trisha Gee & Kevlin Henney ➡️ \n\nNOTE: If you click on one of the Amazon Affiliate links and buy the book, Continuous Delivery Ltd. will get a small fee for the recommendation with NO increase in cost to you.\n\n-\n\n🔗 LINKS:\n\nPresentation on Code Review best practices ➡️ \n\n\"who reviews code\" blog post ➡️ \n\ncode_review_best_practices - blog post ➡️ \n\nCode review book (FREE) ➡️ \n\nCode reviews anti-patterns ➡️ \n\nLink to Code review series for JetBrains ➡️ \n\n#code #programming",
+          "origin": "youtube:Modern Software Engineering",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_7c7b52197377",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Mastering the Code Review Process - Boosting C++ Code Quality in your Organization - Peter Muldoon",
+          "url": "https://www.youtube.com/watch?v=buWtKvShi0U",
+          "date": "2025-10-18",
+          "text": "---\n\nMastering the Code Review Process - Boosting C++ Code Quality in your Organization - Peter Muldoon - C++Now 2025\n---\n\nIn software development, significant attention is given to writing clean, maintainable code. Yet, despite the best of intentions, many codebases drift from structured practices due to inconsistent or ineffective code reviews. This is a real problem as it is the last line of defense before merging and deploying changes to production.\n\nEngineers spend far more time reading code than writing it. Even small changes demand a thorough understanding of the surrounding code to prevent errors and unintended consequences. An effective code review process significantly amplifies good coding practices, structured problem-solving, and overall code quality.\n\nThis talk outlines core principles for conducting impactful code reviews emphasizing methodologies that balance consistent evaluation with the flexibility for handling the inevitable unusual situations.\n\nWe will also explore practical ways to measure code review effectiveness, enabling teams to continuously improve their code review process. What would a code review checklist look like? What are the consequences and friction points of a poor code review process?\n\nAs the code review process matures within an organization, it can also be shown to act as an effective instructional tool and drive positive organizational change, enhancing both the quality of the codebase and the capability of individual teams.\n---\n\nSlides: \n\nthink-cell develops one of the world’s leading PowerPoint applications, with C++ at the core of everything we build, from layout algorithms to deep integration with Microsoft Office. Interested in working on challenging C++ problems with real-world impact? Explore our open roles: \n\nPeter Muldoon\n\nPete Muldoon has been using C++ since 1991. Pete has worked in Ireland, England and the USA and is currently employed by Bloomberg as a senior Engineering Lead. A consultant for over 20 years prior to joining Bloomberg, Peter has worked on a broad range of projects and code bases in a large number of companies both tech and finance. Such broad exposure has, over time, shown what works and what doesn't for large scale engineering projects. He's a proponent of applied engineering principles, elegant solutions and expressive code.\n\n\n---\n\nC++Now 2026 - 4th May - 8th May\nC++Now is an annual onsite international C++ programming and coding conference held in Aspen, Colarado. For all C++ developers, C++ software engineers and those involved with the C++ language, CppNow provides an indepth and technical content provided by the best and brightest C++ experts of the C++ world.\nAnnual CppNow Conference - \n \n \n \n \n \nVideo Sponsors: think-cell and Bloomberg\n---\n\nVideos Filmed & Edited By Bash Films: \nYouTube Channel Managed & Optimized By Digital Medium Ltd: \n---\n\n#codereview #codequality #boost #cpp #cplusplus #programming #coding #softwareengineering #softwaredeveloper #code #cplusplusprogramming #cplusplustutorial #cplus #softwaredevelopment",
+          "origin": "youtube:CppNow",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_547742b206af",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How to Review a Pull Request in GitHub the RIGHT Way",
+          "url": "https://www.youtube.com/watch?v=lSnbOtw4izI",
+          "date": "2021-02-25",
+          "text": "In this video I will teach you how to review a pull request in GitHub the right way. \n\nIn this GitHub pull request tutorial, we will discuss GitHub start a review vs add single comment, and how to code review on GitHub. If you want to know how to do a pull request review, this is the video for you!\n\n🆘 NEED HELP? 🆘\nBook a 1:1 Consultation with CoderDave: \nWe can talk about GitHub, Azure DevOps, or any other DevOps tool or project you need help with!\n\n🙏🏻SUPPORT THE CHANNEL🙏🏻\nBuy me a coffee: \nPayPal me donation: \n\n💬JOIN THE COMMUNITY\n► Website: \n► Discord: \n► Newsletter: \n► Blog: \n► GitHub: \n► Twitter: \n► Facebook: \n\n🎥VIDEOS\n► Use GitHub like a PRO: \n► Hot to use GitHub with VSCode: \n► GitHub Deployment Keys explained: \n\n⏲TIMESTAMPS\n0:00 Intro\n0:41 PR done wrong\n2:13 PR done right\n3:55 Conclusions\n\n🎤PODCAST: \n\n❓QUESTIONS?\nHave a question about DevOps, Cloud, Coding, or Anything Else? Post in comments section of this video!\n\n🔴SUBSCRIBE to CoderDave here: \n_______________\n\n👕GET MY MERCH: \n\n🔮TOOLS I USE\n► Twingate - Connect to your Private Resources SECURELY: \n► TubeBuddy - #1 YouTube channel Management tool (FREE): \n► Moosend - Free Newsletter and Automation Platform: \n\n📸🖥️GEAR AND SOFTWARE\n► Music - Epidemic Sound (Get 30 days free): \n► Editing - Adobe Premiere Pro: \n► Gear I Use for YouTube: \n► Gear I Use for Streaming: \n► My Computer Setup: \n► Full office setup: \n\nDisclaimer:\nSome product links are affiliate links which means if you buy something I'll receive a small commission at no additional cost to you.\nAs an Amazon Associate, I earn from qualifying purchases.",
+          "origin": "youtube:CoderDave",
+          "content_status": "FULL"
+        },
+        {
+          "id": "hackernews_1a1aa6c7cc68",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: What does code review look like in your team?",
+          "url": "https://news.ycombinator.com/item?id=27894093",
+          "date": "2021-07-20",
+          "text": "I lead a small team building web apps, but we currently have very little structure around code review. I want to get the right balance of process and tooling, but it would be interesting to learn what a healthy code review process looks like in other teams/orgs. So, what works well for your team? (And what doesn't?) Do you run the code that you are reviewing? Is it deployed somewhere automatically (if relevant)? For change requests or bug reports, do you share repro steps? What does this look like? Screenshots, videos, something else? Is there any sort of acceptance testing before code is merged? I'm wondering how much process is helpful and ensures quality before it becomes onerous.",
+          "origin": "hn_author:gary_chambers"
+        },
+        {
+          "id": "hackernews_9589e73f8898",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: What code review tool do you use?",
+          "url": "https://news.ycombinator.com/item?id=3020328",
+          "date": "2011-09-21",
+          "text": "We're still a small 2-3 person team but would like to start using a structured code review process. What code review tools with web UIs do you use? Would you recommend it? Are there any cloud-based ones?",
+          "origin": "hn_author:prassarkar"
+        },
+        {
+          "id": "hackernews_28cbc455cfd3",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: I'm tired of intense code review cycles",
+          "url": "https://news.ycombinator.com/item?id=29600228",
+          "date": "2021-12-18",
+          "text": "I work on a small software team that develops code for scientific instruments. Our team runs very efficiently, and the focus on code quality is a big part of our culture. However, lately, I have noticed that I'm unhappy with the intense code review cycles. The features work, have test coverage, and good git history, but we end up with a lot of back and forth until everything is precisely how our architect wants it to be. My perception is that I reached a point where I spend 50% of the time developing a solution (since I have enough architectural and domain knowledge) and the other 50% figuring out what will fly on review and merging back. I do have some conflicting points in mind:\n- My skills have evolved a lot in this process, and I take pride in delivering good-quality code. But now that the learning curve is flattening, I feel the weight of not having enough creative freedom to write something up quickly or try different designs.\n- I see a lot of value in the shared ownership from the lengthy reviews, and we usually end up with better code/design as the suggestions are technically sound.\n- I'm starting to feel like code is implementation detail since our high code standard does not necessarily add more value to users.\n- The focus of reviews is not on correctness but stuff like naming, docstrings, and design. Whenever a colleague makes a suggestion that helps the code improve, I'm happy to oblige. But lately, I wish I could slip a docstring that explains what is done instead of the why.\n- In essence, we follow open-source library development standards while making a closed source application.\n- The nature of our projects requires big additions to the software, so it is very common to have chained PRs. Have you ever found yourself in such a position? What do you think about code review? Can too much of it be wrong?",
+          "origin": "hn_author:krimbus"
+        },
+        {
+          "id": "hackernews_eee9772a80a8",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: Does a human still review your code?",
+          "url": "https://news.ycombinator.com/item?id=49298901",
+          "date": "2026-08-14",
+          "text": "Most of the code I work on is for internal company use at a small company and for personal projects. After experiencing painful code review processes where code was rewritten several times for what many times felt like arbitrary reasons to fit someone’s idea of a best practice, I am now on a team where code review is largely automated. I find Claude’s /review and /code-review are invaluable and do a more thorough code review than any human . For those of you who use AI to write the majority of your code, do you still have a human in the loop to do more than spot checks ?",
+          "origin": "hn_author:stikit"
+        },
+        {
+          "id": "hackernews_c95ff4a1ef78",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: How to encourage code review?",
+          "url": "https://news.ycombinator.com/item?id=15652382",
+          "date": "2017-11-08",
+          "text": "I work in a small development team where each developer is considered a specialist: we develop and maintain code based on our field of expertise, in the programming language of our preference. However, the resulting bus factor is usually exactly one. It is currently not desirable to enforce code review as a formal part of the process because the company is still in a phase of product validation and time to market is the primary concern. However, software quality is growing in importance. How do I gradually implement a culture of collaboration through code review without hurting time to market and agility too much?",
+          "origin": "hn_author:tomrijntjes"
+        },
+        {
+          "id": "hackernews_6e9c0f88ca7f",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: Are We Approaching Code Reviews Wrong?",
+          "url": "https://news.ycombinator.com/item?id=42115890",
+          "date": "2024-11-12",
+          "text": "As a tech lead, I recently tracked my team's time and found we spent an average of 12.5 hours per developer per week on PR reviews(include discussion of PR review results) - more than half of our coding time! This led me to question our approach to code reviews. Key challenges we usually face: - Are we wasting senior developers' time? How do we balance thorough reviews with efficient use of expertise? - Ensuring consistent review quality across large teams and time zones - Conducting comprehensive reviews in small teams without slowing development - Focusing on the right aspects: architecture, logic, or style - Using PR reviews for knowledge sharing and mentorship effectively -------------------------------- I've been experimenting with AI-assisted PR reviews using Graph RAG for context understanding. The idea was to build a knowledge graph of our codebase that could make LLM understand Code relationships and dependencies. Early results show promise in reducing initial review time and catching consistent patterns, but it raises new questions about the balance between AI assistance and human expertise. I'd love to hear your thoughts: 1. What's your team's current review process? What works well, and what doesn't?\n\n 2. How do you measure the effectiveness of your review process?\n\n 3. What kind of support do you think an ideal AI PR review tool should provide? Comprehensive analysis, focused insights, or specialized in certain aspects?\n \nIf you're curious about AI-Powered PR review tool, I've published one called LlamaPReview that we've been using. It's still in beta, but feel free to check it out: Let's discuss how we can make code reviews more effective, efficient, and valuable for our teams!",
+          "origin": "hn_author:Jet_Xu"
+        },
+        {
+          "id": "hackernews_cd15764d40d2",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Ask HN: What happens to code review process when using LLMs?",
+          "url": "https://news.ycombinator.com/item?id=49461811",
+          "date": "2026-08-27",
+          "text": "I'm looking for some advice for small tech teams (~3 devs) developing quickly with LLMs. As most people are, we are leaning more and more on LLMs to generate code. We use Cursor in the side-panel to maintain strict control and engineering quality standards of our application. However, we are finding more and more that the code review is a tighter bottleneck in development, with PRs stacking up quickly. The balance of how long it takes to generate vs review code has skewed in the last year. Code review now takes proportionally more time. We have tried integrating tools like CodeRabbitAI, but have not found it to be a silver bullet. It is useful for reporting basic bugs and missing test cases, but usually misses critical issues in the context of the wider application. Additionally, AI code review misses the important code review goal of sharing the context and understanding and ownership with the rest of the team. I'm concerned that we're ultimately looking at a bleak contradiction. We want both to generate new features quicker than can be traditionally code reviewed (i.e. - understood), and still want to personally understand the architecture and code that is being generated. And so I'm looking for advice. What have you tried and found to be effective? What needs to be sacrificed in a professional engineering team generating code faster than ever before?",
+          "origin": "hn_author:ethanr2000"
+        }
+      ],
+      "excluded_noise": [
+        "[Roadmap] DesignForge v0.1",
+        "Tips Discovery: 2026-09-07",
+        "Pre-submission inquiry: biotrace2csv"
+      ]
+    },
+    "B_timezone_scheduling": {
+      "pivot": {
+        "id": "hackernews_f0de4f781c72",
+        "source": "hackernews",
+        "platform": "hackernews",
+        "title": "Show HN: Simple time zone converter and world clock for everyone",
+        "url": "https://www.usetizo.com/",
+        "date": "2026-01-14",
+        "text": "Hi HN! I’m excited to share Tizo, a lightweight web tool that makes time zone conversions and global time tracking friction-free. I built Tizo to help anyone who deals with multiple time zones — whether you’re scheduling meetings across continents, planning travel, or coordinating with teammates around the world. Too often time zone tools are clunky or overloaded with features; Tizo strips everything down to the essentials: Instant time zone conversions between any two regions Current time display for any selected zone Multiple date & time formats supported Responsive and easy to use on desktop or mobile Whether you’re a remote worker, traveler, or just juggling international friends, Tizo helps eliminate confusion and saves you a bunch of mental math. It’s free and web-based — no install, no signup. I’d love to hear how you use it and what else would make it even more useful. — Elston (Maker of Tizo)",
+        "origin": "domain:usetizo.com"
+      },
+      "partners": [
+        {
+          "id": "hackernews_336411619cb6",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Launch HN: PingPong (YC W21) – Video messaging for remote teams",
+          "url": "https://news.ycombinator.com/item?id=26377761",
+          "date": "2021-03-07",
+          "text": "Hi HN, I'm Jeff, co-founder and CEO of PingPong ( ), where we help remote teams collaborate and stay connected by exchanging video, voice, and screen recordings asynchronously. Think of it as Marco Polo or Snapchat (sans ephemerality) for globally-distributed product teams. We got the idea from our own experience on a different startup. Murphy, the co-founder and CTO, lives in Nigeria, and I live in the US (Utah). We had five other team members spread across three countries and four time zones. The problem for me as a team leader was how to share my ideas, feelings, and updates in a way that felt authentic and conveyed energy. I felt like I was spending my entire life either typing in Slack or scheduling Zoom calls at terrible hours. I had been kicking around the idea for our product in my head for months. At some point, I began thinking more about how to improve communication for distributed teams than what I was working on. In February 2020, after my second child was born, Murphy and I planned to slowly build a solution to these problems on the side. Then, the COVID situation exploded, and we knew it was time to go all-in. We pivoted our focus entirely. When we first started, our name was Girbil. The first version of the site is laughable: . In synchronous work cultures, people expect contextual understanding in their interactions because it's assumed that everyone absorbs that context by osmosis in meetings, informal chats, and channels. Workers are used to having large portions of their day plugged into a flow of just-in-time information like a network. With asynchronous cultures, it's better to assume little or no prior contextual knowledge in every communication. Context is given by referring to documentation or by laying it out specifically. Workers are used to having large swaths of uninterrupted time to work deeply. Because we lived across continents, most of our work and communication had to be asynchronous. We felt that current chat tools (e.g., Slack, Teams) are built for synchronous teams. You can see this in many of these products’ design decisions. For example, pressing enter sends a message instead of line-breaking, encouraging short-form messages that provide minimal context. Furthermore, the lack of a message workflow encourages a constant stream of low-value messages. By default, instant notifications are sent for every short message—even when the recipient is in do-not-disturb, the sender has the power to override. All these design decisions promote a constant flow of shallow, quickly-scanned information demanding immediate responses. We want to build a communication product that better meets the needs of distributed product teams like ours—designed first for asynchronous teams across multiple time zones where it can be hard to get face time. We decided to start with video. We felt the medium itself, though not perfect, addresses a lot of the issues we experienced. With video, you tend to record only when you have something important to say. Most creators want to \"sound good,\" so they put thought into what they're saying. Additionally, the listener can't \"skim\" the messages, and they receive a richer message in terms of intent, tone, and energy. Sharing an asset while screen recording adds another layer of depth and efficiency. But we're still trying to figure out how to maximize the above strengths of async video while mitigating its downsides (e.g., its linear nature). For example, we've limited face and voice recordings to two minutes to encourage succinctness (though screen-share recordings can be 10 minutes). We'd love to hear your ideas here. We've also made some design decisions to help teams focus. For example, instead of channels, we've built conversations. These are designed to be started with a specific goal and are very easy to leave, close, and end. Users can have multiple workspaces, but they’re hidden instead of ever-present. We hope to ultimately build a Slack/Teams alternative designed for rich, asynchronous human interactions that encourages deep work. We still have a lot to build before we achieve this goal, and we'll need to incorporate text and file attachments at some point. Today, we use PingPong for 50-75% of our team communication. When we have to send a file or structured text, we use Slack. We love using our own product to collaborate as we work on it together. We'd love to hear your thoughts, feedback, and ideas—particularly if you'd like to share any limitations or frustrations you experience with Slack or Teams as we did. Thanks for reading!",
+          "origin": "hn_author:jeffwhitlock"
+        },
+        {
+          "id": "youtube_0e559c3d8da9",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Best Free Timezone Converter Tool - Schedule International Meetings in Seconds",
+          "url": "https://www.youtube.com/watch?v=YB0BUbWj_zI",
+          "date": "2025-12-04",
+          "text": "Stop wasting time on timezone confusion! SimpleTool's FREE Timezone Converter makes international scheduling effortless.\n\n 🔗 Try it now: \n\n ✨ KEY FEATURES:\n ✅ Visual Timeline - Compare multiple time zones at a glance\n ✅ 400+ Global Cities - New York, London, Tokyo, Mumbai & more\n ✅ Business Hours Highlighted - Green for work hours, red for weekends\n ✅ One-Click Meeting Options - Export professional proposals instantly\n ✅ Works Offline - No internet needed once loaded\n ✅ 100% Free & Private - No signup, no credit card, your data stays local\n\n ⏱️ PERFECT FOR:\n • Remote teams coordinating across continents\n • International business meetings\n • Freelancers working with global clients\n • HR scheduling interviews worldwide\n • Event planners managing global attendees\n\n 🎯 HOW IT WORKS:\n 1. Search and add your cities\n 2. View all timezones side-by-side with color-coded business hours\n 3. Click time slots to create meeting options\n 4. Export formatted proposals (text or HTML table)\n 5. Share with your team!\n\n 💼 PROFESSIONAL FEATURES:\n • Copy as formatted text or HTML tables for emails\n • Custom meeting durations\n • Multiple time slot options\n • Clean, professional output\n\n 🔐 PRIVACY FIRST:\n No account required. No tracking. Your data never leaves your device.\n\n 📱 Works on desktop, tablet, and mobile.\n\n ---\n\n 🔗 LINKS:\n Website: \n Timezone Converter: \n\n ---\n\n #timezoneconverter #remotework #globalteams #productivity #freetool #meetingscheduling #internationalbusiness #workfromhome\n #timezones #simpletool",
+          "origin": "youtube:QuickQuick",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_a4f7718ce06d",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Easily Add Multiple Time Zones to Your Teams & Outlook Calendar",
+          "url": "https://www.youtube.com/watch?v=Ov0sfQaWzTo",
+          "date": "2025-08-15",
+          "text": "Working with people across different time zones? Stop guessing the time difference! 🌍 In this quick tutorial, I’ll show you how to add extra time zones to your Microsoft Teams or Outlook calendar so you can instantly see what time it is for your colleagues or clients around the world.\n\nWhether it’s Australia, Texas, or anywhere else, this simple settings change will save you confusion when scheduling meetings.\n\n📌 What you’ll learn:\n\n How to access your Teams/Outlook calendar settings\n\n How to add and label additional time zones\n\n How to use them when scheduling meetings\n\nPerfect for remote teams, global clients, and anyone tired of doing time zone math!\n\n#MicrosoftTeams #OutlookCalendar #ProductivityTips",
+          "origin": "youtube:365 Training Consultants",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_9418c1e2ce98",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "🌍 Built with Dualite Alpha – Team Time Board | Effortless Remote Team Scheduling Across Time Zones",
+          "url": "https://www.youtube.com/watch?v=lQQdzHyXjWc",
+          "date": "2025-07-29",
+          "text": "Team Time Board — a smart, intuitive scheduling tool built to simplify global team collaboration. Whether you're working across IST, EST, BRT, or anywhere in between, Team Time Board helps remote teams find the best overlapping time slots without the usual timezone headaches.\n\n🔧 What It Does:\nAdd team members with name, time zone & working hours\n\nInstantly calculate overlapping time slots across multiple time zones\n\nGet a visual timeline with the top 3 suggested meeting times\n\nSuggestions optimized for maximum overlap and minimal disruption\n\nExport events to Google Calendar or download as .ics files\n\nBuilt-in voting feature for flexible team scheduling\n\nToggle between dark/light mode and access via mobile-ready UI\n\n💡 Why You'll Love It:\nDesigned for remote teams juggling global time zones\n\nSave and manage multiple boards effortlessly\n\nSupports up to 20 members per board\n\nClean, minimal dashboard with tooltip alerts for off-hour conflicts\n\nBuilt with clarity, speed, and precision using Dualite Alpha’s frontend power\n\nSay goodbye to timezone confusion — and hello to seamless scheduling with Team Time Board.\n\n0:00 - Introduction\n0:36 - Signing in\n1:10 - Exploring the Dashboard\n1:43 - Adding a Team\n2:00 - Adding a Team Members\n4:00 - Time Suggestions",
+          "origin": "youtube:Dualite",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_25b4179375df",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How to Schedule a Google Calendar Event in Multiple Time Zones [2026] | Step-by-Step",
+          "url": "https://www.youtube.com/watch?v=djCmhKkOKrg",
+          "date": "2026-08-24",
+          "text": "Learn how to schedule a Google Calendar event in multiple time zones without confusion or double-booking. This tutorial walks you through the exact steps to add a second time zone to your calendar view, set event times that work across regions, and make sure every attendee sees the correct local time. Whether you're coordinating with remote teams, international clients, or global meetings, this updated method works with the current Google Calendar interface. No third-party tools needed — everything is built directly into Google Calendar. By the end of this video, you'll be able to confidently set up cross-timezone events in minutes. If this helped, subscribe for more productivity and tool tutorials every week.",
+          "origin": "youtube:ECOM KNTRL",
+          "content_status": "FULL"
+        },
+        {
+          "id": "hackernews_59219c1f8359",
+          "source": "hackernews",
+          "platform": "hackernews",
+          "title": "Launch HN: Zynq (YC W20) – Book meetings instantly with your team",
+          "url": "https://news.ycombinator.com/item?id=22879771",
+          "date": "2020-04-15",
+          "text": "Zerzar & David here from Zynq - we built a calendar extension for Google Calendar to help you easily book meetings with your colleagues, even if they are spread across timezones. You can check it out here: Both of us worked on G Suite and quit last year because we felt enterprise calendars really needed an upgrade and they weren’t a strategic priority for Google/Microsoft. As a product manager, I spent a bunch of time organizing meetings and moving them around which was probably the least valuable thing I could have been doing. David, as an engineer, would frequently get interrupted by meetings people would schedule in the middle of his day when he was trying to get work done. We built Zynq to make scheduling intuitive: just tell us who you want to meet & how long you want your meeting to be and we’ll find the best time that works for everyone. Our algorithm looks for open slots during work hours where everyone is free in their timezone & not out for lunch. We rank these slots via a scoring algorithm which prioritizes focus time for everyone invited & picks the top slot. We then create the meeting and automatically add a Zoom/Hangouts link so you never need to set that up manually again. We are launching this for free given the current WFH situation to help teams move faster, but we also have a separate paid product that optimizes for meeting room utilization and that’s how we make money. We don’t plan to charge for this version, but may release paid features on top in the future geared toward larger enterprises. Our goal is to build a complete end-to-end meeting solution for smart offices including meeting room tablet software, guest check-in experience, and an analytics back-end which helps plan future office space. Our long term vision is to automate away the many boring tasks you do at work so you can focus on the creative aspects of your job. We hope this is a step in that direction - please let us know your honest feedback and how we can improve!",
+          "origin": "hn_author:zerzar"
+        },
+        {
+          "id": "youtube_5933d01df3fc",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How to Manage Remote Teams Across Time Zones: Effective Strategies for Seamless Communication",
+          "url": "https://www.youtube.com/watch?v=hNGV6HrkAr0",
+          "date": "2024-11-27",
+          "text": "Are you managing a remote team spread across different time zones? In this video, we’ll show you how to overcome the challenges of time zone differences and ensure seamless communication in your remote team. From leveraging asynchronous tools to fostering team culture, discover actionable strategies to keep your team connected and productive—no matter where they are in the world.\n\nWhat you’ll learn in this video:\n\nThe power of asynchronous communication and how to use tools like Slack, Microsoft Teams, and email effectively.\nTips for setting overlapping work hours for real-time collaboration and efficient scheduling using tools like World Time Buddy and Calendly.\nWhy documentation is critical and how to use Google Drive, SharePoint, or Notion for shared knowledge bases.\nHow to use technology like Zoom and Slack to strengthen team connections and culture.\nActionable steps to foster team bonding and celebrate milestones in remote settings.\nWho is this video for?\n\nRemote team managers\nBusiness leaders managing distributed teams\nHR professionals building remote work policies\nEntrepreneurs and freelancers working with global teams\nKey Takeaways:\n\nHow to create a balance between flexibility and structure in remote teams\nTools and techniques to streamline workflows and collaboration\nBuilding trust and camaraderie in a remote-first environment\n💡 Your input matters! Share your favorite strategies for managing remote teams in the comments below. Let’s learn from each other and grow together.\n\nChapters: 0:00 - Introduction: Managing Remote Teams\n1:20 - Strategy #1: Asynchronous Communication\n2:45 - Strategy #2: Overlapping Work Hours\n4:10 - Strategy #3: Document Everything\n5:30 - Strategy #4: Leveraging Technology\n6:50 - Closing: Building a Thriving Remote Team\n\n🔔 Don’t forget to subscribe for more actionable tips on remote work, team management, and productivity. Stay tuned for weekly updates!\"\n\nRemote team communication\nManaging remote teams\nTime zone challenges\nAsynchronous communication\nVirtual team collaboration\nRemote work strategies\nTeam management tools\nGlobal teams communication\nSlack tips for remote teams\nBuilding remote team culture\n\n#RemoteWork, #TeamManagement, #WorkFromHome, #AsynchronousCommunication, #ProductivityTips, #GlobalTeams, #VirtualCollaboration, #RemoteTeamCulture, #TimeZoneManagement, #LeadershipTips,",
+          "origin": "youtube:The Corporate Errand Boy",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_d93d3fefd9d9",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Introducing HoverTime | The Best Time Zone Converter for Remote Teams & Global Scheduling",
+          "url": "https://www.youtube.com/watch?v=phnru12YXDs",
+          "date": "2026-07-17",
+          "text": "Managing meetings across different time zones shouldn't be difficult.\n\nHoverTime is a browser extension that helps remote teams instantly understand time anywhere on the web.\n\nIn this demo video, you'll see:\nInstant Time Conversion\nUnknown Timezone Detection\nMulti-Timezone Display\nWorld Clock \nSmart Timezone Search\nQuick Timezone Swap\nTooltip Pin\nLive Time Difference \n\nProduct Links & Resources :-\n\nHoverTime - seconds.ae/hovertime\n\nSeconds - seconds.ae\n\nConnect with Seconds Labs - \nYouTube - \nFacebook - \nLinkedIn - \nInstagram - \nTikTok - \nTwitter - \n\n\n#Seconds_Labs #Seconds #Smart_business_automation",
+          "origin": "youtube:Seconds",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_dd1f769cc4e5",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "4 Rules to Manage Remote Teams in Different Time Zones [GIVEAWAY FINISHED]",
+          "url": "https://www.youtube.com/watch?v=Yr1pOCvcfW4",
+          "date": "2022-08-17",
+          "text": "When your team members work in several different time zones coordination becomes a nightmare! There is no magic solution to solve this problem, but I have a few recommendation that can help you!\n\nWatch the video to find out what you can do to improve your team communication and relationships when they are distributed across the world.\n\nIn this video I talked about:\n\n0:00 Start\n02:27 - ✅ The BEST solution to solve your time zone problem\n04:25 - ✅ Why working agreements are essential\n07:36 - ✅ How to improve team communication\n10:38 - ✅ What you can do to create better team dynamics with games\n\nand more!\n\n◾◾◾◾◾\n\n[GIVEAWAY FINISHED]\n✨✨✨ TO ENTER THE GIVEAWAY ✨✨✨\n\n1. Subscribe to this YouTube channel\n2. Like and comment on this video here on YouTube\n3. Sign up to my newsletter here: to increase your chances (sign up even if you are already signed up to the newsletter)\n\nI will announce the winners by the end of August 28th, 2022 📆\n\n🎉 THE PRIZE: One of the Essential Guides from my store \n\n◾◾◾◾◾\n\nRESOURCES I MENTIONED:\n\n📕 Team Agreements Workshop Guide: \n\n🎥 5 Easy Icebreakers: \n\n🎥 My video on transparency: \n\n🕹 **Keep talking and nobody explodes:** \n\n🕹 The **Jackbox Party Pack:** \n\n🕹 ****Drawful 2:**** \n\n🕹 ****Quiplash:**** \n\n🕹 **Among Us:** \n\n🕹 ****Use Your Words:**** \n\n\n◾ ◾ ◾ ◾ ◾\n\n📩 Subscribe to my newsletter to get updates on new stuff and special offers: \n\n📚 BUY the essential Scrum Master tools: \n\n◾ ◾ ◾ ◾ ◾ \n\n✨ MY FAVORITE TOOLS ✨ \nUse my referral links to get some sweet bonuses\n\n⚪ My digital notepad --- Get $40 off \n⚪ Try Figma for free 👉 --- \n⚪ My electric standing desk --- Get $30 off : \n⚪ My office chair --- \n⚪ My business pen --- \n⚪ Loom --- \n\n◾ ◾ ◾ ◾ ◾\n\n☕ Support me - buy me a coffee: \n\n👋 Follow me and ScrumMastered on social media: \nLinkedIn: \nLinkedIn Company: \nQuora: \nInstagram: \nFacebook: \nTwitter: \n\n📖 Check out MORE COOL THINGS at \n\n✅ SUBSCRIBE to this YouTube channel: \n\n❗ DISCLAIMER\nIf you are using my affiliate links I will make a small commission on the sales made. This has no additional cost to you.",
+          "origin": "youtube:ScrumMastered",
+          "content_status": "FULL"
+        }
+      ],
+      "excluded_noise": [
+        "Feed diff: 2026-09-07 (repertoire de serveurs, sans rapport)"
+      ]
+    },
+    "C_expense_reports": {
+      "pivot": {
+        "id": "hackernews_f986cbf2cbaa",
+        "source": "hackernews",
+        "platform": "hackernews",
+        "title": "Ask HN: Best expense reporting app for small business (~50 employees)?",
+        "url": "https://news.ycombinator.com/item?id=29477394",
+        "date": "2021-12-07",
+        "text": "Our small business has about ~50 employees, all with varying degrees of technological understanding (blue collar to white collar). I'm looking for an app that allows us to report expenses - company credit card - personal credit card for reimbursement. - mileage reimbursement Any suggestions/recommendations?",
+        "origin": "hn_author:dhruvkar"
+      },
+      "partners": [
+        {
+          "id": "youtube_fb701ec16211",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "What Is An Expense Report? - Ask Your Bank Teller",
+          "url": "https://www.youtube.com/watch?v=pVIlKK_YqNo",
+          "date": "2025-09-10",
+          "text": "What Is An Expense Report? Are you curious about how organizations manage their spending and keep financial records organized? In this video, we explain the purpose and process of expense reports, which are essential tools for tracking business-related costs. We’ll cover what an expense report is, why it’s important for companies, and how it helps ensure proper use of funds. You’ll learn about the types of expenses typically included, such as travel, meals, supplies, and mileage, as well as how receipts and proof of purchase play a role in documenting these costs. \n\nWe also discuss how organizations, including banks and credit unions, use expense reports for internal control and budgeting purposes. Additionally, expense reports are valuable for tax deductions, especially for self-employed individuals and small business owners. We’ll share tips on how digital tools and mobile apps can simplify the process of tracking expenses and submitting reports. Whether you’re an employee, business owner, or just interested in financial management, understanding expense reports is key to maintaining accurate records and ensuring reimbursements. \n\nJoin us to learn everything you need to know about expense reports and how they support responsible financial practices. Don’t forget to subscribe for more helpful videos on personal and business finance! \n\n🔗H\n\n⬇️ Subscribe to our channel for more valuable insights.\n\n🔗Subscribe: \n\n#ExpenseReport #BusinessFinance #Reimbursement #FinancialManagement #BudgetingTips #TaxDeductions #ExpenseTracking #SmallBusiness #BusinessExpenses #FinanceTips #Banking #CreditUnion #MoneyManagement #Receipts #FinancialRecords \n\nAbout Us: Welcome to Ask Your Bank Teller, your go-to resource for all things banking! Whether you're trying to understand the differences between credit unions and banks, comparing savings and checking accounts, or exploring loan options and mortgage lending, we’ve got you covered. Our channel is dedicated to breaking down banking services and providing clarity on topics like interest rates, online banking trends, and bank fees, empowering you to make informed financial decisions. The information provided is for educational purposes only and may not be accurate or up to date. It should not be considered professional financial or business advice. Use it at your own discretion and risk.",
+          "origin": "youtube:Ask Your Bank Teller",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_fb0b981efcba",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How Does Expense Management Software Simplify Employee Expense Reimbursements?",
+          "url": "https://www.youtube.com/watch?v=_HSg8YTVO28",
+          "date": "2025-08-18",
+          "text": "How Does Expense Management Software Simplify Employee Expense Reimbursements? Managing employee expenses can be a daunting task for many businesses, but technology is here to help. In this video, we will discuss how expense management software can transform the way organizations handle employee expense reimbursements. We will cover various features that streamline the process, making it easier for both employees and finance teams. From automated receipt capture to real-time expense categorization, this software offers a range of tools designed to enhance efficiency and accuracy.\n\nLearn about custom approval workflows that adapt to your organization’s structure, enabling faster processing times. We will also touch on the importance of mobile-friendly interfaces, which allow employees to submit and track expenses conveniently. The integration of credit card reconciliation and mileage tracking further simplifies the process, ensuring that your records are always accurate.\n\nAdditionally, we will highlight enhanced spend controls and audit trails that provide finance teams with better visibility and control over expenses. As businesses continue to evolve, having the right tools in place is essential for effective expense management. Join us to discover how these solutions can benefit your organization and improve employee satisfaction.\n\n⬇️ Subscribe to our channel for more valuable insights.\n\n🔗Subscribe: \n\n#ExpenseManagement #ExpenseReimbursement #FinanceSoftware #ExpenseTracking #ExpenseReporting #BusinessFinance #FinancialManagement #ExpenseAutomation #EmployeeExpenses #FinanceTeams #FinancialTechnology #ExpenseSolutions #CorporateFinance #ExpensePolicies #ExpenseControl \n\nAbout Us: Welcome to All About SaaS Finance, your go-to channel for everything related to finance software solutions. We simplify the world of Finance SaaS by answering your burning questions around accounting software, bookkeeping SaaS, payroll tools, tax automation platforms, invoicing SaaS, and much more. Whether you're looking for insights on QuickBooks alternatives, Xero, financial planning SaaS, or expense tracking tools, we've got you covered. Join us as we navigate through the latest trends in small business accounting and tax filing software to help you choose the right tools for your needs.",
+          "origin": "youtube:All About SaaS Finance",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_cc693ba2baf9",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Intro to Expensify: Expense Reimbursement made Easy",
+          "url": "https://www.youtube.com/watch?v=qX0kn3ZfyqI",
+          "date": "2022-02-01",
+          "text": "Do more, faster with an expense tracker like Expensify! Track business expenses, submit expense reports easily and expedite fast expense reimbursement. \n\nSmall business owners know that menial tasks are a waste of time, but do not always have the time to investigate how to eliminate , automate, or outsource these critical but repetitive functions. To make the problem worse, enterprise tools exist for effectively every single operation that a business performs. There are so many tools for each operation in a business that it can be difficult to choose between the different options, especially when the functionality and costs are difficult to understand until after they have been deployed. To cut through some of the opacity surrounding these tools, this series will present tools that really can impact a small businesses trajectory by presenting their function, cost, and potential return having experienced them first-hand. When it comes to tracking my spending, this is the best tool for real time tracking and accurate budgeting. This series will focus on tools useful for small enterprise, and will directly address the up-front implementation costs, and costs of operating them to provide the reader with a concise view of the utility of the tools presented.\n\n0:00 Intro\n1:00 Expense Management\n1:20 Why its important\n2:10 Opportunity/ ROI\n2:50 Problem with Spreadsheets\n3:15 Expensify features\n4:15 Administration and Integration\n5:15 Similar Services\n5:40 Cost\n5:45 Closing\n\nReferences:\n\n(1) 9 Expense Management Strategies for CFO’s – Control and Reduce Expenses. ProcureDesk, 2019.\n\n(2) Calculate Cost of Using Spreadsheet Expense Reports – SAP Concur (accessed Dec 11, 2020).\n\n(3) Expensify – Pricing (accessed Dec 11, 2020).\n\n(4) All Integrations (accessed Dec 11, 2020).\n\n\nRelated Keyword:\n\ngrow business,how to grow business,how to grow business tips,how to grow business on instagram,how to grow business online,how to grow business credit,ways to grow business,grow business network,how to grow business on facebook,how to grow business in usa,how to grow business on social media,startup,lean startup,startup jobs,startup,business loans,startup show,startup company,a startup company,a series startup,startup business grants,startup business ideas,startup business,startup business plan template,business startup ideas,business podcasts,best business podcast,masters in business podcast,small business podcast,business podcasts 2022,starting a business podcast,mind your business podcast,any other business podcast,business podcast best,\n\n\nHashtags:\n\n#entrepreneur #smallbusiness #businessgrow #earningmoney #entrepreneur #business #motivation #success #entrepreneurship #love #inspiration #mindset #smallbusiness #smallbusiness #supportsmallbusiness #handmade #shopsmall #shoplocal #smallbusinessowner #entrepreneur #business #supportlocal #localbusiness #etsy #explorepage #marketing #art #etsyshop #businessowner #blackownedbusiness #homedecor #instagood #smallbusinesssupport #design #onlineshopping #womeninbusiness #startup #instagram #explore #giftideas",
+          "origin": "youtube:OPSQC INC",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_ae7b3a30001b",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "What Is Expense Reporting? - Tax and Accounting Coach",
+          "url": "https://www.youtube.com/watch?v=hJm98rUbuW4",
+          "date": "2025-05-17",
+          "text": "What Is Expense Reporting? In this informative video, we’ll cover everything you need to know about expense reporting and its importance in the business world. We’ll start by explaining what expense reporting is and how it functions within an organization. You’ll learn about the process employees follow to document their business-related expenses and how these reports are submitted for reimbursement. \n\nWe’ll also discuss the verification and approval process that ensures expenses are legitimate and comply with company policies. Understanding this process is essential for both employees seeking reimbursement and organizations looking to maintain financial control. \n\nAdditionally, we’ll touch on the significance of accurate expense reporting from a tax perspective, highlighting how proper documentation can aid in tax deductions and compliance with regulations. \n\nWhether you’re an employee wanting to get reimbursed or a manager overseeing expense reports, this video will provide you with the knowledge to navigate the financial aspects of your organization effectively. Join us for this informative discussion, and subscribe to our channel for more helpful content on tax and accounting practices.\n\n⬇️ Subscribe to our channel for more valuable insights.\n\n🔗Subscribe: \n\n#ExpenseReporting #BusinessExpenses #Reimbursement #AccountingTips #FinancialControl #ExpenseManagement #TaxDeductions #CorporateFinance #BusinessTravel #ExpenseReports #FinancialTransparency #BudgetManagement #EmployeeExpenses #TaxCompliance #AccountingBasics \n\nAbout Us: Welcome to the Tax and Accounting Coach channel! Our mission is to make tax and accounting topics approachable for everyone, whether you are a small business owner or someone looking to improve your personal finance skills. Here, you'll find content covering tax deductions, accounting basics, small business taxes, and practical tips for tax filing and bookkeeping essentials. We also share insights on IRS regulations, financial statements, and effective tax planning strategies to help you stay compliant and financially savvy.",
+          "origin": "youtube:Tax and Accounting Coach",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_74a49b7d6ef8",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How To Submit An Expense Report? - Tax and Accounting Coach",
+          "url": "https://www.youtube.com/watch?v=YLSNfPx_K7M",
+          "date": "2025-05-15",
+          "text": "How To Submit An Expense Report? Submitting an expense report is an essential process for anyone managing business-related expenses. In this informative video, we will guide you through the necessary steps to ensure your report is completed accurately and in line with company policies. We will cover how to document your expenses effectively, the importance of keeping receipts, and how to fill out the expense report form correctly. Understanding the review and approval process is also key, as it ensures that your expenses are verified and reimbursed promptly.\n\nWe will discuss the significance of documenting each expense with the appropriate details and how this impacts your bookkeeping and tax records. Additionally, we will touch on the tax implications of unreimbursed business expenses and how specific groups may be eligible for deductions. \n\nWhether you’re a new employee or simply looking to refresh your knowledge, this video is packed with helpful tips and guidance for submitting your expense report smoothly. Join us as we break down the process step-by-step, ensuring you feel confident in managing your expenses. Don’t forget to subscribe to our channel for more informative content on tax and accounting topics!\n\n⬇️ Subscribe to our channel for more valuable insights.\n\n🔗Subscribe: \n\n#ExpenseReport #BusinessExpenses #TaxCompliance #AccountingTips #FinanceManagement #Reimbursement #Bookkeeping #TaxDeduction #ExpenseTracking #FinancialReporting #Receipts #ExpenseManagement #BusinessFinance #AccountingBasics #CorporateFinance \n\nAbout Us: Welcome to the Tax and Accounting Coach channel! Our mission is to make tax and accounting topics approachable for everyone, whether you are a small business owner or someone looking to improve your personal finance skills. Here, you'll find content covering tax deductions, accounting basics, small business taxes, and practical tips for tax filing and bookkeeping essentials. We also share insights on IRS regulations, financial statements, and effective tax planning strategies to help you stay compliant and financially savvy.",
+          "origin": "youtube:Tax and Accounting Coach",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_e94811ee1e59",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "HOW TO CREATE AN EXPENSE REPORT IN EXPENSIFY (STEP-BY-STEP GUIDE 2026)",
+          "url": "https://www.youtube.com/watch?v=PMTs5WoVAOg",
+          "date": "2026-08-09",
+          "text": "How to create an expense report in Expensify in 2026.\n\nIn this step-by-step tutorial, you'll learn how to create, organize, and submit an expense report in Expensify for reimbursement or business accounting. This beginner-friendly guide covers receipt uploads, expense categorization, report creation, policy selection, notes, mileage, approvals, submission, tracking, and common expense report issues.\n\nIn this video, you'll learn:\n\nHow to create an expense report in Expensify\n\nHow to add receipts and expenses to a report\n\nHow to categorize business expenses correctly\n\nHow to add notes, mileage, and expense details\n\nHow to select the correct company policy\n\nHow to review expenses before submitting\n\nHow to submit and track an expense report\n\nCommon Expensify expense report issues and how to fix them\n\nThis tutorial is beginner-friendly and perfect for employees, freelancers, business travelers, finance teams, accountants, and small business owners who want to manage expense reports with Expensify.\n\nContact for Partnerships: team.learnmodelab@gmail.com",
+          "origin": "youtube:Learn Mode Lab",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_209dcfaa9718",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "Expense Management in Business Central | Create & Post Expense Reports Step by Step",
+          "url": "https://www.youtube.com/watch?v=iEfQh-7mWZE",
+          "date": "2026-04-28",
+          "text": "📋 Business Central finally has NATIVE Expense Management built in — and in this \nvideo I walk you through exactly how it works, from creating an expense all the way \nto posting the Employee Ledger Entry.\n\nNo third-party apps. No extra integrations. All inside Business Central.\n\n✅ What you'll learn in this video:\n- How to set up Expense Categories in Business Central\n- How employees create and fill Expense Reports\n- How to add multiple expense lines (meals, travel, mileage, per diem)\n- How managers review, approve or reject expense reports\n- How accountants post approved reports to create Employee Ledger Entries\n- How reimbursements are processed directly inside BC\n\n👥 Who is this video for?\n🔹 Business Central Partners & Consultants\n🔹 Finance Managers & Accountants using BC\n🔹 Business Owners looking to ditch spreadsheets & email approvals\n\n💡 Key Highlight:\nThis is a BUILT-IN Business Central capability introduced in 2026 Wave 1 — \nemployees can capture, submit, and get reimbursed entirely within BC. \nNo additional integrations or licensing required.\n\n🔔 Subscribe for weekly Business Central tutorials, tips, and release breakdowns.\n💬 Have questions about setting this up for your client? Drop them in the comments!\n\n🔗 Official Microsoft Docs:\n \n\n#BusinessCentral #Dynamics365 #ExpenseManagement #MSDyn365BC #BCPartner",
+          "origin": "youtube:Rishabh Shukla",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_8857de6a8b91",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How To Create An Expense Report? - Tax and Accounting Coach",
+          "url": "https://www.youtube.com/watch?v=V_7yvF4JP3g",
+          "date": "2025-05-14",
+          "text": "How To Create An Expense Report? In this informative video, we will guide you through the process of creating an expense report for your business. Expense reports are essential for documenting business-related expenditures, ensuring compliance with tax regulations, and facilitating reimbursements. We will cover the necessary steps, from gathering information and choosing a suitable template to recording expenses accurately and attaching supporting documentation. You'll learn how to organize and calculate your expenses effectively, ensuring that everything is in order before submission. \n\nWe will also discuss the importance of maintaining proper records for tax and audit purposes. By following our step-by-step instructions, you can create an expense report that not only reflects your business spending accurately but also supports sound accounting practices. This video is perfect for business owners, accounting professionals, or anyone looking to streamline their expense reporting process. Join us for this essential discussion, and don’t forget to subscribe to our channel for more helpful content on tax and accounting topics.\n\n⬇️ Subscribe to our channel for more valuable insights.\n\n🔗Subscribe: \n\n#ExpenseReport \n#BusinessExpenses \n#AccountingTips \n#TaxCompliance \n#FinancialManagement \n#ExpenseTracking \n#Reimbursement \n#RecordKeeping \n#TaxRegulations \n#BusinessFinance \n#AccountingSoftware \n#ExpenseManagement \n#FinancialReporting \n#SmallBusiness \n#Bookkeeping \n\nAbout Us: Welcome to the Tax and Accounting Coach channel! Our mission is to make tax and accounting topics approachable for everyone, whether you are a small business owner or someone looking to improve your personal finance skills. Here, you'll find content covering tax deductions, accounting basics, small business taxes, and practical tips for tax filing and bookkeeping essentials. We also share insights on IRS regulations, financial statements, and effective tax planning strategies to help you stay compliant and financially savvy.",
+          "origin": "youtube:Tax and Accounting Coach",
+          "content_status": "FULL"
+        },
+        {
+          "id": "youtube_d472259dd1cf",
+          "source": "youtube",
+          "platform": "youtube",
+          "title": "How to Turn Everyday Expenses Into Tax Write Offs",
+          "url": "https://www.youtube.com/watch?v=qDXaWY4H0Es",
+          "date": "2025-03-03",
+          "text": "Buy my book, The Art Of Legal Tax Avoidance ▶ \n\n▼ Book a Professional Tax Assessment Call ▶ \n\nCost Segregation Tax Savings Calculator ▶ \n\nDownload the Short-Term Rental Rule E-Book! ▶ \n\nWe earn commissions when you shop through the links below.\n\nGet Help Setting up Your LLC, Now ▶ \n\nPeople who know how to implement tax strategy correctly can successfully turn everyday expenses into tax write-offs. If you can learn how to do this, then you will most likely find that you can turn many more different types of expenses into deductions than you might have previously thought. \n\nIn this video, tax expert Karlton Dennis explains how you can turn everyday expenses into write-offs correctly and in full compliance with tax law. Importantly, he also provides a detailed explanation of expenses that you are not allowed to turn into tax write-offs. Knowing the difference is crucial to prevent audits and penalties. \n\nIt is also important to understand that not all taxpayers are allowed to write off the same expenses. So, Karlton also explains who is able to write off certain types of everyday expenses, and who is not. Watching this video can help you get a better understanding of the deductions you may qualify for. \n\nCHAPTERS:\n0:00 Intro\n0:18 Employees vs Business Owners\n1:03 Code Section 162(a)\n1:43 Expense #1: Home-Related Expenses\n3:02 Expense #2: Laptop\n3:44 Expense #3: Cell Phone\n4:17 Expense #4: Vehicles\n5:43 Expense #5: Meals\n7:11 Expense #6: Travel\n8:54 Subscriber Question!\n9:43 Outro\n\n*Disclaimer: I am not a financial advisor nor am I an attorney. This information is for entertainment purposes only. It is highly recommended that you speak with a tax professional or tax attorney before performing any of the strategies mentioned in this video. Thank you.\n\n#taxdeductions #writeoffs #taxplanning",
+          "origin": "youtube:Karlton Dennis",
+          "content_status": "FULL"
+        }
+      ],
+      "excluded_noise": []
+    }
+  }
+}

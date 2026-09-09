@@ -30,13 +30,18 @@ def _origin(url: Optional[str], author: Optional[str]) -> str:
     return f"hn_author:{author}" if author else ""
 
 
-def collect(query: Optional[str] = None, limit: int = 15, feed: str = "newstories") -> list[dict]:
+def collect(query: Optional[str] = None, limit: int = 15, feed: str = "newstories",
+            provenance: Optional[dict] = None) -> list[dict]:
     if query:
-        return _search(query, limit)
+        return _search(query, limit, provenance)
+    # The firehose has no query: it selects by recency, not by subject.
+    # Recording it as if it answered a topical query would be the same
+    # false symmetry that decision D38-15 rejected for Reddit, so the feed
+    # mode stays outside primary query provenance.
     return _feed(feed, limit)
 
 
-def _search(query: str, limit: int) -> list[dict]:
+def _search(query: str, limit: int, provenance: Optional[dict] = None) -> list[dict]:
     params = urllib.parse.urlencode({
         "query": query,
         "tags": "story",
@@ -57,6 +62,7 @@ def _search(query: str, limit: int) -> list[dict]:
             text=hit.get("story_text") or hit.get("comment_text") or "",
             date=(hit.get("created_at") or "")[:10] or None,
             origin=_origin(hit.get("url"), hit.get("author")),
+            provenance=provenance,
         ))
     return articles
 

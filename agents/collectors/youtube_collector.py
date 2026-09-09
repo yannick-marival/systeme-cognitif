@@ -41,7 +41,14 @@ def _check_error(payload: dict) -> None:
         raise CollectorError(f"YouTube Data API error: {payload['error'].get('message', payload['error'])}")
 
 
-def _to_article(video_id: str, snippet: dict, content_status: str = CONTENT_PREVIEW) -> dict:
+def _to_article(video_id: str, snippet: dict, content_status: str = CONTENT_PREVIEW,
+                provenance: Optional[dict] = None) -> dict:
+    """The single place a YouTube video becomes an article.
+
+    Both branches of `_search` (truncated search snippet, and the full
+    description fetched by `_full_snippets`) go through here, so
+    provenance is threaded in one spot rather than duplicated per branch.
+    """
     channel = snippet.get("channelTitle") or snippet.get("channelId") or ""
     return normalize_article(
         platform="youtube",
@@ -52,6 +59,7 @@ def _to_article(video_id: str, snippet: dict, content_status: str = CONTENT_PREV
         date=(snippet.get("publishedAt") or "")[:10] or None,
         origin=f"youtube:{channel}" if channel else "",
         content_status=content_status,
+        provenance=provenance,
     )
 
 
@@ -86,14 +94,17 @@ def _full_snippets(video_ids: list[str], key: str) -> dict:
 
 
 def collect(query: Optional[str] = None, region_code: str = "FR", limit: int = 15,
-            api_key: Optional[str] = None) -> list[dict]:
+            api_key: Optional[str] = None, provenance: Optional[dict] = None) -> list[dict]:
     key = _require_key(api_key)
     if query:
-        return _search(query, region_code, limit, key)
+        return _search(query, region_code, limit, key, provenance)
+    # Trending selects by audience, not by subject -- same reason the HN
+    # firehose and Reddit listings stay out of query provenance (D38-15).
     return _trending(region_code, limit, key)
 
 
-def _search(query: str, region_code: str, limit: int, key: str) -> list[dict]:
+def _search(query: str, region_code: str, limit: int, key: str,
+            provenance: Optional[dict] = None) -> list[dict]:
     params = urllib.parse.urlencode({
         "part": "snippet",
         "q": query,
@@ -124,9 +135,9 @@ def _search(query: str, region_code: str, limit: int, key: str) -> list[dict]:
     for video_id, snippet in found:
         complete = full.get(video_id)
         if complete:
-            articles.append(_to_article(video_id, complete, CONTENT_FULL))
+            articles.append(_to_article(video_id, complete, CONTENT_FULL, provenance))
         else:
-            articles.append(_to_article(video_id, snippet, CONTENT_PREVIEW))
+            articles.append(_to_article(video_id, snippet, CONTENT_PREVIEW, provenance))
     return articles
 
 

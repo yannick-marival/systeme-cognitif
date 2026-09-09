@@ -1,0 +1,133 @@
+{
+  "name": "PHASE39_INTENT_PLAN_V1",
+  "frozen_before_collection": true,
+  "criteria": "generic recurring operational pain for a small business/team; plausible on all 3 available platforms; idiomatic per-platform phrasing; excludes production intentions; does not deliberately target the 3 Phase 34 domains that already showed strong signal",
+  "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+  ],
+  "limit_per_platform": 8,
+  "intents": [
+    {
+      "intent_id": "INT-INVOICE-CHASING",
+      "queries": {
+        "github": "is:issue \"chasing invoices\" OR \"unpaid invoice\" in:title,body",
+        "hackernews": "chasing late invoice payments small business",
+        "youtube": "how to follow up on unpaid invoices small business"
+      }
+    },
+    {
+      "intent_id": "INT-ONBOARDING-DOCS",
+      "queries": {
+        "github": "is:issue \"onboarding checklist\" OR \"onboarding docs\" in:title,body",
+        "hackernews": "new employee onboarding documentation checklist",
+        "youtube": "new hire onboarding checklist small team"
+      }
+    },
+    {
+      "intent_id": "INT-INVENTORY-TRACKING",
+      "queries": {
+        "github": "is:issue \"inventory tracking\" spreadsheet in:title,body",
+        "hackernews": "manual inventory tracking spreadsheet small business",
+        "youtube": "inventory tracking spreadsheet small business tutorial"
+      }
+    },
+    {
+      "intent_id": "INT-SUPPORT-TICKETS",
+      "queries": {
+        "github": "is:issue \"support tickets\" scattered OR channels in:title,body",
+        "hackernews": "managing customer support tickets across channels",
+        "youtube": "how to organize customer support tickets small team"
+      }
+    },
+    {
+      "intent_id": "INT-SOCIAL-SCHEDULING",
+      "queries": {
+        "github": "is:issue \"social media\" scheduling posts in:title,body",
+        "hackernews": "scheduling social media posts across platforms tool",
+        "youtube": "social media post scheduling tool small business"
+      }
+    },
+    {
+      "intent_id": "INT-RESUME-SCREENING",
+      "queries": {
+        "github": "is:issue resume OR \"job applicant\" screening in:title,body",
+        "hackernews": "screening job applicants resumes small team",
+        "youtube": "how to screen job applicants resumes efficiently"
+      }
+    },
+    {
+      "intent_id": "INT-MEETING-NOTES",
+      "queries": {
+        "github": "is:issue \"meeting notes\" action items in:title,body",
+        "hackernews": "taking meeting notes action items remote team",
+        "youtube": "how to take meeting notes action items effectively"
+      }
+    },
+    {
+      "intent_id": "INT-DATA-BACKUP",
+      "queries": {
+        "github": "is:issue \"data backup\" small business in:title,body",
+        "hackernews": "backing up small business data disaster recovery",
+        "youtube": "small business data backup disaster recovery plan"
+      }
+    },
+    {
+      "intent_id": "INT-CONTRACT-REVIEW",
+      "queries": {
+        "github": "is:issue \"contract review\" vendor in:title,body",
+        "hackernews": "reviewing vendor contracts small business legal",
+        "youtube": "how to review vendor contracts small business"
+      }
+    },
+    {
+      "intent_id": "INT-SHIFT-SCHEDULING",
+      "queries": {
+        "github": "is:issue \"shift scheduling\" employees in:title,body",
+        "hackernews": "shift scheduling small team employees tool",
+        "youtube": "employee shift scheduling small business tutorial"
+      }
+    },
+    {
+      "intent_id": "INT-RETURNS-PROCESSING",
+      "queries": {
+        "github": "is:issue \"returns processing\" refund in:title,body",
+        "hackernews": "processing product returns refunds small business",
+        "youtube": "how to process returns refunds small business"
+      }
+    },
+    {
+      "intent_id": "INT-PASSWORD-SHARING",
+      "queries": {
+        "github": "is:issue \"shared passwords\" team in:title,body",
+        "hackernews": "managing shared passwords across small team",
+        "youtube": "how to manage shared passwords team securely"
+      }
+    },
+    {
+      "intent_id": "INT-DOCUMENT-VERSIONING",
+      "queries": {
+        "github": "is:issue \"document versioning\" final draft in:title,body",
+        "hackernews": "avoiding document versioning mess final_v3",
+        "youtube": "document version control small team tutorial"
+      }
+    },
+    {
+      "intent_id": "INT-CUSTOMER-FEEDBACK",
+      "queries": {
+        "github": "is:issue \"customer feedback\" collecting organizing in:title,body",
+        "hackernews": "collecting organizing customer feedback small business",
+        "youtube": "how to collect organize customer feedback small business"
+      }
+    },
+    {
+      "intent_id": "INT-VENDOR-COMPARISON",
+      "queries": {
+        "github": "is:issue \"vendor comparison\" suppliers in:title,body",
+        "hackernews": "comparing vendors suppliers purchasing decision",
+        "youtube": "how to compare vendors suppliers small business"
+      }
+    }
+  ]
+}

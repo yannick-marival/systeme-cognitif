@@ -122,8 +122,10 @@ def test_f_missing_fields_stay_empty_and_are_never_invented():
 
     assert article["title"] == "", "un titre absent ne doit pas etre fabrique depuis le contenu"
     assert article["text"] == ""
-    assert article["provenance"]["author"] is None
-    assert article["provenance"]["language"] is None
+    # Phase 38: la provenance est une LISTE d'evenements de collecte. Sans
+    # plan de collecte, elle ne contient que l'execution de l'Actor.
+    assert article["provenance"][0]["author"] is None
+    assert article["provenance"][0]["language"] is None
 
 
 def test_f2_an_item_without_url_and_without_text_is_dropped():
@@ -171,8 +173,8 @@ def test_i_provenance_is_preserved():
     assert article["origin"] == "domain:example-forum.com"
     assert article["url"] == FORUM_ITEM["url"]
     assert article["date"] == "2026-08-20"
-    assert article["provenance"]["actor_id"] == "apify/x"
-    assert article["provenance"]["author"] == "forum_user"
+    assert article["provenance"][0]["actor_id"] == "apify/x"
+    assert article["provenance"][0]["author"] == "forum_user"
 
 
 def test_origin_is_the_real_publisher_never_apify():

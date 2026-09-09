@@ -92,11 +92,81 @@ def make_article_id(platform: str, external_id: str) -> str:
     return f"{platform}_{digest}"
 
 
+# --- Collection provenance ---------------------------------------------------
+# Phase 37 measured the loss: the query is a live local variable at the exact
+# moment the document is built, and normalize_article() had no parameter to
+# receive it. Nothing downstream destroyed anything -- run_collectors
+# serializes the whole dict and run_pipeline never rewrites an article. The
+# fix therefore belongs here, and only here.
+#
+# The six fields are the minimum that makes the chain reconstructible:
+#   intent_id         the search INTENT, shared across platforms. Without it
+#                     a query only ever groups documents from one platform,
+#                     and a query is platform-specific by nature.
+#   query_id          stable id of the declared query
+#   query             the string ACTUALLY sent (GitHub sends sub-queries)
+#   platform          repeated here on purpose: provenance must be readable
+#                     on its own, without the article around it
+#   collection_run_id one execution (D38-11: stable intent/query, new run id)
+#   collected_at      when, as opposed to when the document was published
+PROVENANCE_FIELDS = (
+    "intent_id", "query_id", "query", "platform", "collection_run_id", "collected_at",
+)
+
+
+def build_provenance(*, intent_id: str, query_id: str, query: str, platform: str,
+                     collection_run_id: str, collected_at: str) -> dict:
+    """Build one provenance entry, refusing an incomplete one.
+
+    A partial provenance is worse than none: it looks reconstructible and
+    is not. So this raises rather than filling a blank -- the caller that
+    cannot say which intent it is collecting for has no business writing
+    provenance at all.
+    """
+    entry = {
+        "intent_id": intent_id,
+        "query_id": query_id,
+        "query": query,
+        "platform": platform,
+        "collection_run_id": collection_run_id,
+        "collected_at": collected_at,
+    }
+    missing = [field for field in PROVENANCE_FIELDS if not entry[field]]
+    if missing:
+        raise ValueError(f"incomplete provenance, missing or empty: {', '.join(missing)}")
+    return entry
+
+
+def merge_provenance(existing, incoming) -> list:
+    """Combine two provenance lists, keeping every distinct collection event.
+
+    One document can honestly answer several queries. Phase 37 found two
+    places where the second answer was thrown away in silence:
+    `merged.setdefault(...)` in the GitHub collector and the "already
+    known, skip" branch of run_collectors. Both were invisible, and both
+    would have made an intent look narrower than it was.
+
+    Only STRICTLY identical entries collapse -- same run, same query, same
+    everything. Order is first-seen and preserved, so two runs over the
+    same plan produce the same list in the same order.
+    """
+    merged: list = []
+    seen: set = set()
+    for entry in list(existing or []) + list(incoming or []):
+        key = json.dumps(entry, sort_keys=True, default=str)
+        if key in seen:
+            continue
+        seen.add(key)
+        merged.append(entry)
+    return merged
+
+
 def normalize_article(*, platform: str, external_id: str, title: str, url: str,
                        text: str = "", date: Optional[str] = None,
                        timestamp: Optional[float] = None, source: Optional[str] = None,
                        origin: Optional[str] = None,
-                       content_status: Optional[str] = None) -> dict:
+                       content_status: Optional[str] = None,
+                       provenance: Optional[dict] = None) -> dict:
     """Build the article shape the Opportunity Engine expects.
 
     `date` (an explicit "YYYY-MM-DD" string) takes precedence over
@@ -109,6 +179,14 @@ def normalize_article(*, platform: str, external_id: str, title: str, url: str,
     same channel, are one voice repeating itself, not five independent
     corroborations (brief section 9). Collectors should always set it
     when their API exposes it.
+
+    `provenance` is ONE collection event: which intent, which query, which
+    run brought this document in. It is stored as a LIST because the same
+    document can legitimately be returned by several queries, and the
+    second answer must not silently overwrite the first -- that collapse
+    is exactly what Phase 37 measured (audit section 9). A single call
+    witnesses a single event, so it passes one entry and the list holds
+    one item; `merge_provenance` is what grows it.
     """
     if date is None:
         if timestamp is not None:
@@ -131,4 +209,9 @@ def normalize_article(*, platform: str, external_id: str, title: str, url: str,
         article["origin"] = origin
     if content_status:
         article["content_status"] = content_status
+    # Absent means absent: a document collected before provenance existed
+    # carries no key at all, never a null standing in for one (Phase 38,
+    # decision D38-12).
+    if provenance:
+        article["provenance"] = [provenance]
     return article

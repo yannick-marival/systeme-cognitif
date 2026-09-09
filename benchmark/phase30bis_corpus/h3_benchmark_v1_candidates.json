@@ -1,0 +1,258 @@
+{
+ "name": "H3_BENCHMARK_V1_CANDIDATES",
+ "frozen_at": "2026-09-07",
+ "source_corpus": "phase34_corpus.json",
+ "grouping_signal": "phase34_theme_of.json (metadonnee de requete de collecte, GOLD-free)",
+ "theta_O": 0.2528735632,
+ "selection_rule": "par theme: couverture deterministe en ensembles mutuellement non-detectables (ordre d'id), puis >=3 docs et >=2 plateformes",
+ "gold_status": "INEXISTANT au moment du gel — annotation posterieure",
+ "families": [
+  {
+   "family_id": "F01",
+   "theme": "A",
+   "n": 10,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.252252,
+   "docs": [
+    "github_441b052bb3c1",
+    "github_4c57977340e0",
+    "github_8bd57bcecd46",
+    "github_b7161ba64cac",
+    "github_d58a3c076961",
+    "hackernews_5ee85bd6b651",
+    "hackernews_6e9c0f88ca7f",
+    "youtube_36b6856bf222",
+    "youtube_547742b206af",
+    "youtube_a0d774f57867"
+   ]
+  },
+  {
+   "family_id": "F02",
+   "theme": "A",
+   "n": 3,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.22449,
+   "docs": [
+    "github_5945b41495dd",
+    "youtube_512730f55f06",
+    "youtube_7ff9f7baf56d"
+   ]
+  },
+  {
+   "family_id": "F03",
+   "theme": "A",
+   "n": 8,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.251852,
+   "docs": [
+    "github_69dfdea37d30",
+    "hackernews_00a15b36197b",
+    "hackernews_28cbc455cfd3",
+    "hackernews_4233dfbb3580",
+    "hackernews_953268560832",
+    "hackernews_e25c7cc5c990",
+    "hackernews_fc60a216846b",
+    "youtube_97c82acbdb22"
+   ]
+  },
+  {
+   "family_id": "F04",
+   "theme": "A",
+   "n": 6,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.25,
+   "docs": [
+    "github_7a48a50057dc",
+    "github_dd5f1fced460",
+    "hackernews_cd15764d40d2",
+    "hackernews_ecb9279fcbbd",
+    "youtube_7c7b52197377",
+    "youtube_abe1700201c4"
+   ]
+  },
+  {
+   "family_id": "F05",
+   "theme": "A",
+   "n": 4,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.227273,
+   "docs": [
+    "github_dce961b1ad0e",
+    "hackernews_c95ff4a1ef78",
+    "hackernews_eee9772a80a8",
+    "youtube_dbd25265f478"
+   ]
+  },
+  {
+   "family_id": "F06",
+   "theme": "B",
+   "n": 13,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.237113,
+   "docs": [
+    "github_0c2bd78dc4b9",
+    "github_14757c81c102",
+    "github_297969d20c32",
+    "github_44241a1b1102",
+    "github_4814e5a2cabb",
+    "github_c5517d356a38",
+    "github_dee26c584b4d",
+    "github_f70ea534ee95",
+    "hackernews_336411619cb6",
+    "youtube_0e559c3d8da9",
+    "youtube_581e809a09fd",
+    "youtube_6421cf0309d2",
+    "youtube_9418c1e2ce98"
+   ]
+  },
+  {
+   "family_id": "F07",
+   "theme": "B",
+   "n": 7,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.235741,
+   "docs": [
+    "github_50e759e2d90e",
+    "github_5eb83a55b467",
+    "github_dad1f3091ae4",
+    "hackernews_59219c1f8359",
+    "hackernews_f0de4f781c72",
+    "youtube_5933d01df3fc",
+    "youtube_dd1f769cc4e5"
+   ]
+  },
+  {
+   "family_id": "F08",
+   "theme": "B",
+   "n": 3,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.22807,
+   "docs": [
+    "github_78a571fa18be",
+    "youtube_a4f7718ce06d",
+    "youtube_e1c1789f9be9"
+   ]
+  },
+  {
+   "family_id": "F09",
+   "theme": "B",
+   "n": 4,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.25,
+   "docs": [
+    "github_b1a06b0163de",
+    "youtube_ae50f45311ae",
+    "youtube_cc95094070db",
+    "youtube_cedff6439ccf"
+   ]
+  },
+  {
+   "family_id": "F10",
+   "theme": "B",
+   "n": 4,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.240741,
+   "docs": [
+    "github_dc4bdef37b01",
+    "youtube_25b4179375df",
+    "youtube_d93d3fefd9d9",
+    "youtube_e8fe93e2f096"
+   ]
+  },
+  {
+   "family_id": "F11",
+   "theme": "C",
+   "n": 10,
+   "platforms": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.251908,
+   "docs": [
+    "github_1172130af3a5",
+    "github_223860693461",
+    "github_2c185da63d90",
+    "github_328d8e27546a",
+    "github_6c822d6cc5b1",
+    "github_d690cd7ee70d",
+    "hackernews_f986cbf2cbaa",
+    "youtube_5bf8796d49bf",
+    "youtube_5cda9a40c51d",
+    "youtube_e5bbfa22fa2d"
+   ]
+  },
+  {
+   "family_id": "F12",
+   "theme": "C",
+   "n": 6,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.228261,
+   "docs": [
+    "github_2d13cafbf3bb",
+    "github_57b55c7bf04f",
+    "youtube_209dcfaa9718",
+    "youtube_74a49b7d6ef8",
+    "youtube_a1fd241e47bb",
+    "youtube_d472259dd1cf"
+   ]
+  },
+  {
+   "family_id": "F13",
+   "theme": "C",
+   "n": 6,
+   "platforms": [
+    "github",
+    "youtube"
+   ],
+   "max_pairwise_O": 0.242424,
+   "docs": [
+    "github_692dd02e7594",
+    "github_716c0dc910f6",
+    "github_eb1a1a2a25db",
+    "github_fb6cacff6c37",
+    "youtube_8857de6a8b91",
+    "youtube_cc693ba2baf9"
+   ]
+  }
+ ]
+}

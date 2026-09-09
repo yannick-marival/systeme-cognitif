@@ -9,7 +9,10 @@ from __future__ import annotations
 import re
 import urllib.parse
 
-from agents.collectors.base import CollectorError, fetch_json, normalize_article
+from typing import Optional
+
+from agents.collectors.base import (CollectorError, fetch_json, merge_provenance,
+                                    normalize_article)
 
 _QUALIFIER = re.compile(r"^[A-Za-z_]+:\S+$")
 _TOKEN = re.compile(r'"[^"]*"|\S+')
@@ -52,7 +55,7 @@ def _expand_or_query(query: str) -> list[str]:
     return [" ".join(qualifiers + group) for group in groups]
 
 
-def collect(query: str, limit: int = 15) -> list[dict]:
+def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> list[dict]:
     """Search GitHub issues for `query` (any GitHub search-issues query
     string, e.g. 'manual process automation in:title,body').
 
@@ -60,6 +63,11 @@ def collect(query: str, limit: int = 15) -> list[dict]:
     merged, de-duplicated by issue id. A query that fails is skipped, not
     invented around; if every query fails the error is raised so the
     caller can tell "source unreachable" from "nothing found".
+
+    Provenance records the SUB-QUERY, not the caller's query. The caller's
+    OR string is never sent to GitHub -- `_expand_or_query` decomposes it
+    and each part is asked for on its own -- so recording the caller's
+    string would attribute a result to a request that was never made.
     """
     queries = _expand_or_query(query)
     merged: dict[str, dict] = {}
@@ -85,6 +93,8 @@ def collect(query: str, limit: int = 15) -> list[dict]:
             failures.append("{}: {}".format(sub_query, exc))
             continue
 
+        sub_provenance = dict(provenance, query=sub_query) if provenance else None
+
         for item in payload.get("items", []):
             created_at = item.get("created_at") or ""  # e.g. "2026-08-01T12:00:00Z"
             article = normalize_article(
@@ -95,8 +105,17 @@ def collect(query: str, limit: int = 15) -> list[dict]:
                 text=item.get("body") or "",
                 date=created_at[:10] or None,
                 origin=_repo_from_url(item.get("html_url", "")),
+                provenance=sub_provenance,
             )
-            merged.setdefault(article["id"], article)
+            known = merged.get(article["id"])
+            if known is None:
+                merged[article["id"]] = article
+            elif sub_provenance:
+                # The same issue answering two sub-queries is a fact about
+                # the intent, not a duplicate to drop. `setdefault` used to
+                # discard the second answer without a trace.
+                known["provenance"] = merge_provenance(
+                    known.get("provenance"), article.get("provenance"))
 
     if failures and not merged:
         raise CollectorError(

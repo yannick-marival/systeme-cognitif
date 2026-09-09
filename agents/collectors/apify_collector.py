@@ -33,7 +33,7 @@ import urllib.request
 from typing import List, Optional
 from urllib.parse import urlparse
 
-from agents.collectors.base import CollectorError, normalize_article
+from agents.collectors.base import CollectorError, merge_provenance, normalize_article
 
 # Reuses CollectorError rather than adding a class per failure mode; the
 # code prefix keeps the failures distinguishable and greppable.
@@ -173,7 +173,8 @@ def _origin(url: Optional[str]) -> str:
     return "domain:{}".format(host[4:] if host.startswith("www.") else host)
 
 
-def _normalize_item(item: dict, actor_id: str) -> Optional[dict]:
+def _normalize_item(item: dict, actor_id: str, actor_input: Optional[dict] = None,
+                    provenance: Optional[dict] = None) -> Optional[dict]:
     """Turn one Actor item into the project's article contract.
 
     Returns None when the item carries neither a URL nor any text: an
@@ -200,21 +201,30 @@ def _normalize_item(item: dict, actor_id: str) -> Optional[dict]:
         date=date[:10] if date else None,
         source="apify",
         origin=_origin(url),
+        provenance=provenance,
     )
     # Additive provenance: extra keys are ignored by every downstream
     # consumer, so the shared article contract in base.py is left untouched.
-    article["provenance"] = {
+    #
+    # This entry describes the ACTOR RUN -- which Actor, with which input.
+    # It stays a separate entry from the plan's {intent_id, query_id,
+    # query, ...}: `actor_input` is a structured dict, not a query string,
+    # and flattening it into `query` would dress a mechanism up as a topical
+    # search -- the false symmetry decision D38-15 rejected for Reddit.
+    execution = {
         "collected_via": "apify",
         "actor_id": actor_id,
+        "actor_input": actor_input if actor_input else None,
         "author": _first(flat, _AUTHOR_KEYS),
         "language": flat.get("languageCode") or flat.get("language"),
     }
+    article["provenance"] = merge_provenance(article.get("provenance"), [execution])
     return article
 
 
 def collect(actor_id: Optional[str] = None, actor_input: Optional[dict] = None,
             limit: int = 25, client: Optional[ApifyClient] = None,
-            token: Optional[str] = None) -> List[dict]:
+            token: Optional[str] = None, provenance: Optional[dict] = None) -> List[dict]:
     """Collect public web pages through a configurable Apify Actor.
 
     `client` is injectable so tests run with no token, no network and no
@@ -229,7 +239,7 @@ def collect(actor_id: Optional[str] = None, actor_input: Optional[dict] = None,
     articles = []
     seen_ids = set()
     for item in items[:limit]:
-        article = _normalize_item(item, resolved_actor)
+        article = _normalize_item(item, resolved_actor, actor_input, provenance)
         if article is None:
             continue
         # Deduplication reuses make_article_id() via normalize_article():

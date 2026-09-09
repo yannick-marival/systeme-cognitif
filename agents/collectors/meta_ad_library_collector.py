@@ -46,7 +46,7 @@ def _require_token(access_token: str | None) -> str:
 
 
 def collect(search_terms: str, countries: list[str] = None, limit: int = 25,
-            access_token: str | None = None) -> list[dict]:
+            access_token: str | None = None, provenance: dict | None = None) -> list[dict]:
     """Search the Ad Library for active/recent ads matching `search_terms`
     (Meta requires either search_terms or search_page_ids -- there is no
     "browse everything" mode by design, this is a transparency tool, not
@@ -86,5 +86,7 @@ def collect(search_terms: str, countries: list[str] = None, limit: int = 25,
             date=start[:10] or None,
             # 20 ad variants from one advertiser are one bet, not 20 signals
             origin=f"meta_page:{ad.get('page_id') or ad.get('page_name') or ''}",
+            # `search_terms` IS the string sent to the API, unchanged
+            provenance=provenance,
         ))
     return articles
