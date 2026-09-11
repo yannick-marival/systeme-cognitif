@@ -1,0 +1,2564 @@
+{
+ "families": [
+  {
+   "documents_considered": [
+    "github_02d7c9170a98",
+    "github_49417f71277d",
+    "youtube_357e96dbe5bf",
+    "youtube_59f6026744cd",
+    "youtube_b02c7c6ea5a2",
+    "youtube_b7659586a5ea"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_02d7c9170a98|github_49417f71277d": 0.180556,
+    "github_02d7c9170a98|youtube_357e96dbe5bf": 0.150943,
+    "github_02d7c9170a98|youtube_59f6026744cd": 0.1,
+    "github_02d7c9170a98|youtube_b02c7c6ea5a2": 0.25,
+    "github_02d7c9170a98|youtube_b7659586a5ea": 0.212766,
+    "github_49417f71277d|youtube_357e96dbe5bf": 0.150943,
+    "github_49417f71277d|youtube_59f6026744cd": 0.042857,
+    "github_49417f71277d|youtube_b02c7c6ea5a2": 0.045455,
+    "github_49417f71277d|youtube_b7659586a5ea": 0.06383,
+    "youtube_357e96dbe5bf|youtube_59f6026744cd": 0.150943,
+    "youtube_357e96dbe5bf|youtube_b02c7c6ea5a2": 0.136364,
+    "youtube_357e96dbe5bf|youtube_b7659586a5ea": 0.170213,
+    "youtube_59f6026744cd|youtube_b02c7c6ea5a2": 0.090909,
+    "youtube_59f6026744cd|youtube_b7659586a5ea": 0.148936,
+    "youtube_b02c7c6ea5a2|youtube_b7659586a5ea": 0.090909
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_02d7c9170a98": 0.111842,
+    "github_49417f71277d": 0.236111,
+    "youtube_357e96dbe5bf": 0.415094,
+    "youtube_59f6026744cd": 0.228571,
+    "youtube_b02c7c6ea5a2": 0.409091,
+    "youtube_b7659586a5ea": 0.361702
+   },
+   "best_pivot": "youtube_357e96dbe5bf",
+   "max_O_agg": 0.415094,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.415094 (pivot=youtube_357e96dbe5bf, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-01",
+   "intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_2bfc9039fc3f",
+    "youtube_581e6eeb2c31",
+    "youtube_80e64131d55c"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_2bfc9039fc3f|youtube_581e6eeb2c31": 0.179487,
+    "github_2bfc9039fc3f|youtube_80e64131d55c": 0.041667,
+    "youtube_581e6eeb2c31|youtube_80e64131d55c": 0.166667
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2bfc9039fc3f": 0.036649,
+    "youtube_581e6eeb2c31": 0.25641,
+    "youtube_80e64131d55c": 0.166667
+   },
+   "best_pivot": "youtube_581e6eeb2c31",
+   "max_O_agg": 0.25641,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.256410 (pivot=youtube_581e6eeb2c31, partners=2) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-02",
+   "intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_3120a485abd1",
+    "github_e06d0e3c6b9c",
+    "youtube_6d4dea29952d",
+    "youtube_ff3c3355e74b"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_3120a485abd1|github_e06d0e3c6b9c": 0.230019,
+    "github_3120a485abd1|youtube_6d4dea29952d": 0.14557,
+    "github_3120a485abd1|youtube_ff3c3355e74b": 0.23125,
+    "github_e06d0e3c6b9c|youtube_6d4dea29952d": 0.151899,
+    "github_e06d0e3c6b9c|youtube_ff3c3355e74b": 0.175,
+    "youtube_6d4dea29952d|youtube_ff3c3355e74b": 0.139241
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_3120a485abd1": 0.294347,
+    "github_e06d0e3c6b9c": 0.259928,
+    "youtube_6d4dea29952d": 0.303797,
+    "youtube_ff3c3355e74b": 0.4
+   },
+   "best_pivot": "youtube_ff3c3355e74b",
+   "max_O_agg": 0.4,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.400000 (pivot=youtube_ff3c3355e74b, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-03",
+   "intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_4229dc8c0cfe",
+    "youtube_1ddb0e2ed970",
+    "youtube_372cee758a81",
+    "youtube_615b6a4c8a38",
+    "youtube_8d52cd8a0729",
+    "youtube_91d6bc531386",
+    "youtube_e9cdbace59ae"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 21,
+   "pairwise_O_values": {
+    "github_4229dc8c0cfe|youtube_1ddb0e2ed970": 0.132075,
+    "github_4229dc8c0cfe|youtube_372cee758a81": 0.134615,
+    "github_4229dc8c0cfe|youtube_615b6a4c8a38": 0.078947,
+    "github_4229dc8c0cfe|youtube_8d52cd8a0729": 0.05,
+    "github_4229dc8c0cfe|youtube_91d6bc531386": 0.241379,
+    "github_4229dc8c0cfe|youtube_e9cdbace59ae": 0.185567,
+    "youtube_1ddb0e2ed970|youtube_372cee758a81": 0.125,
+    "youtube_1ddb0e2ed970|youtube_615b6a4c8a38": 0.157895,
+    "youtube_1ddb0e2ed970|youtube_8d52cd8a0729": 0.1,
+    "youtube_1ddb0e2ed970|youtube_91d6bc531386": 0.137931,
+    "youtube_1ddb0e2ed970|youtube_e9cdbace59ae": 0.216495,
+    "youtube_372cee758a81|youtube_615b6a4c8a38": 0.210526,
+    "youtube_372cee758a81|youtube_8d52cd8a0729": 0.2,
+    "youtube_372cee758a81|youtube_91d6bc531386": 0.068966,
+    "youtube_372cee758a81|youtube_e9cdbace59ae": 0.123711,
+    "youtube_615b6a4c8a38|youtube_8d52cd8a0729": 0.1,
+    "youtube_615b6a4c8a38|youtube_91d6bc531386": 0.078947,
+    "youtube_615b6a4c8a38|youtube_e9cdbace59ae": 0.210526,
+    "youtube_8d52cd8a0729|youtube_91d6bc531386": 0.15,
+    "youtube_8d52cd8a0729|youtube_e9cdbace59ae": 0.15,
+    "youtube_91d6bc531386|youtube_e9cdbace59ae": 0.137931
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 21,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_4229dc8c0cfe": 0.308642,
+    "youtube_1ddb0e2ed970": 0.349057,
+    "youtube_372cee758a81": 0.336538,
+    "youtube_615b6a4c8a38": 0.368421,
+    "youtube_8d52cd8a0729": 0.3,
+    "youtube_91d6bc531386": 0.396552,
+    "youtube_e9cdbace59ae": 0.453608
+   },
+   "best_pivot": "youtube_e9cdbace59ae",
+   "max_O_agg": 0.453608,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.453608 (pivot=youtube_e9cdbace59ae, partners=6) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-04",
+   "intent_id": "INT-CUSTOMER-FEEDBACK"
+  },
+  {
+   "documents_considered": [
+    "github_2563391230d8",
+    "github_3e1ae582f225",
+    "youtube_11c496a405a0",
+    "youtube_1e33e73e7f29",
+    "youtube_c177ba6da794",
+    "youtube_e5988a43ac57"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_2563391230d8|github_3e1ae582f225": 0.237113,
+    "github_2563391230d8|youtube_11c496a405a0": 0.22314,
+    "github_2563391230d8|youtube_1e33e73e7f29": 0.188889,
+    "github_2563391230d8|youtube_c177ba6da794": 0.181102,
+    "github_2563391230d8|youtube_e5988a43ac57": 0.252427,
+    "github_3e1ae582f225|youtube_11c496a405a0": 0.22314,
+    "github_3e1ae582f225|youtube_1e33e73e7f29": 0.166667,
+    "github_3e1ae582f225|youtube_c177ba6da794": 0.125984,
+    "github_3e1ae582f225|youtube_e5988a43ac57": 0.213592,
+    "youtube_11c496a405a0|youtube_1e33e73e7f29": 0.188889,
+    "youtube_11c496a405a0|youtube_c177ba6da794": 0.206612,
+    "youtube_11c496a405a0|youtube_e5988a43ac57": 0.174757,
+    "youtube_1e33e73e7f29|youtube_c177ba6da794": 0.166667,
+    "youtube_1e33e73e7f29|youtube_e5988a43ac57": 0.111111,
+    "youtube_c177ba6da794|youtube_e5988a43ac57": 0.15534
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2563391230d8": 0.27551,
+    "github_3e1ae582f225": 0.322165,
+    "youtube_11c496a405a0": 0.545455,
+    "youtube_1e33e73e7f29": 0.422222,
+    "youtube_c177ba6da794": 0.448819,
+    "youtube_e5988a43ac57": 0.495146
+   },
+   "best_pivot": "youtube_11c496a405a0",
+   "max_O_agg": 0.545455,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.545455 (pivot=youtube_11c496a405a0, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-05",
+   "intent_id": "INT-DATA-BACKUP"
+  },
+  {
+   "documents_considered": [
+    "github_2c5a17d38b8a",
+    "youtube_02c2e52c14b6",
+    "youtube_0da5a93639ae",
+    "youtube_161d03c3bead",
+    "youtube_9dd9dea58804",
+    "youtube_e14746cb69bd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_2c5a17d38b8a|youtube_02c2e52c14b6": 0.210526,
+    "github_2c5a17d38b8a|youtube_0da5a93639ae": 0.12,
+    "github_2c5a17d38b8a|youtube_161d03c3bead": 0.190476,
+    "github_2c5a17d38b8a|youtube_9dd9dea58804": 0.128205,
+    "github_2c5a17d38b8a|youtube_e14746cb69bd": 0.184211,
+    "youtube_02c2e52c14b6|youtube_0da5a93639ae": 0.052632,
+    "youtube_02c2e52c14b6|youtube_161d03c3bead": 0.157895,
+    "youtube_02c2e52c14b6|youtube_9dd9dea58804": 0.236842,
+    "youtube_02c2e52c14b6|youtube_e14746cb69bd": 0.105263,
+    "youtube_0da5a93639ae|youtube_161d03c3bead": 0.06,
+    "youtube_0da5a93639ae|youtube_9dd9dea58804": 0.12,
+    "youtube_0da5a93639ae|youtube_e14746cb69bd": 0.08,
+    "youtube_161d03c3bead|youtube_9dd9dea58804": 0.190476,
+    "youtube_161d03c3bead|youtube_e14746cb69bd": 0.126984,
+    "youtube_9dd9dea58804|youtube_e14746cb69bd": 0.171053
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2c5a17d38b8a": 0.073034,
+    "youtube_02c2e52c14b6": 0.394737,
+    "youtube_0da5a93639ae": 0.32,
+    "youtube_161d03c3bead": 0.460317,
+    "youtube_9dd9dea58804": 0.316239,
+    "youtube_e14746cb69bd": 0.394737
+   },
+   "best_pivot": "youtube_161d03c3bead",
+   "max_O_agg": 0.460317,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.460317 (pivot=youtube_161d03c3bead, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-06",
+   "intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_4a86acbf1538",
+    "youtube_4ae1ef3dc971",
+    "youtube_f5d4a7e1c25f"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_4a86acbf1538|youtube_4ae1ef3dc971": 0.184524,
+    "github_4a86acbf1538|youtube_f5d4a7e1c25f": 0.238636,
+    "youtube_4ae1ef3dc971|youtube_f5d4a7e1c25f": 0.215909
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_4a86acbf1538": 0.095041,
+    "youtube_4ae1ef3dc971": 0.261905,
+    "youtube_f5d4a7e1c25f": 0.386364
+   },
+   "best_pivot": "youtube_f5d4a7e1c25f",
+   "max_O_agg": 0.386364,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.386364 (pivot=youtube_f5d4a7e1c25f, partners=2) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-07",
+   "intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_50f2b9dc1697",
+    "github_e4eb61cbed22",
+    "youtube_ab4863d50d3e"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_50f2b9dc1697|github_e4eb61cbed22": 0.239669,
+    "github_50f2b9dc1697|youtube_ab4863d50d3e": 0.213333,
+    "github_e4eb61cbed22|youtube_ab4863d50d3e": 0.08
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_50f2b9dc1697": 0.184211,
+    "github_e4eb61cbed22": 0.264463,
+    "youtube_ab4863d50d3e": 0.253333
+   },
+   "best_pivot": "github_e4eb61cbed22",
+   "max_O_agg": 0.264463,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.264463 (pivot=github_e4eb61cbed22, partners=2) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-08",
+   "intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_2943bcc22d15",
+    "github_42fa4563c10d",
+    "github_b6a0df809822",
+    "github_ccc885f46c7f",
+    "hackernews_25723a63bc76",
+    "youtube_1c0945d83c4d"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_2943bcc22d15|github_42fa4563c10d": 0.122995,
+    "github_2943bcc22d15|github_b6a0df809822": 0.185185,
+    "github_2943bcc22d15|github_ccc885f46c7f": 0.144279,
+    "github_2943bcc22d15|hackernews_25723a63bc76": 0.116788,
+    "github_2943bcc22d15|youtube_1c0945d83c4d": 0.107527,
+    "github_42fa4563c10d|github_b6a0df809822": 0.165775,
+    "github_42fa4563c10d|github_ccc885f46c7f": 0.13369,
+    "github_42fa4563c10d|hackernews_25723a63bc76": 0.138686,
+    "github_42fa4563c10d|youtube_1c0945d83c4d": 0.134409,
+    "github_b6a0df809822|github_ccc885f46c7f": 0.169312,
+    "github_b6a0df809822|hackernews_25723a63bc76": 0.19708,
+    "github_b6a0df809822|youtube_1c0945d83c4d": 0.172043,
+    "github_ccc885f46c7f|hackernews_25723a63bc76": 0.153285,
+    "github_ccc885f46c7f|youtube_1c0945d83c4d": 0.134409,
+    "hackernews_25723a63bc76|youtube_1c0945d83c4d": 0.19708
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2943bcc22d15": 0.317797,
+    "github_42fa4563c10d": 0.374332,
+    "github_b6a0df809822": 0.507937,
+    "github_ccc885f46c7f": 0.383085,
+    "hackernews_25723a63bc76": 0.474453,
+    "youtube_1c0945d83c4d": 0.424731
+   },
+   "best_pivot": "github_b6a0df809822",
+   "max_O_agg": 0.507937,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.507937 (pivot=github_b6a0df809822, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-09",
+   "intent_id": "INT-INVENTORY-TRACKING"
+  },
+  {
+   "documents_considered": [
+    "github_358bcf1d1aaf",
+    "youtube_af0d4bf3b584",
+    "youtube_de8399451d13"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_358bcf1d1aaf|youtube_af0d4bf3b584": 0.244444,
+    "github_358bcf1d1aaf|youtube_de8399451d13": 0.2,
+    "youtube_af0d4bf3b584|youtube_de8399451d13": 0.2
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_358bcf1d1aaf": 0.046771,
+    "youtube_af0d4bf3b584": 0.355556,
+    "youtube_de8399451d13": 0.271429
+   },
+   "best_pivot": "youtube_af0d4bf3b584",
+   "max_O_agg": 0.355556,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.355556 (pivot=youtube_af0d4bf3b584, partners=2) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-10",
+   "intent_id": "INT-INVENTORY-TRACKING"
+  },
+  {
+   "documents_considered": [
+    "github_e80e610e8ee8",
+    "youtube_185afed012da",
+    "youtube_7ccf302efaf8"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_e80e610e8ee8|youtube_185afed012da": 0.125,
+    "github_e80e610e8ee8|youtube_7ccf302efaf8": 0.121951,
+    "youtube_185afed012da|youtube_7ccf302efaf8": 0.25
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_e80e610e8ee8": 0.048544,
+    "youtube_185afed012da": 0.25,
+    "youtube_7ccf302efaf8": 0.146341
+   },
+   "best_pivot": "youtube_185afed012da",
+   "max_O_agg": 0.25,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.250000 (pivot=youtube_185afed012da, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "family_id": "H3F-11",
+   "intent_id": "INT-INVOICE-CHASING"
+  },
+  {
+   "documents_considered": [
+    "github_3c89c08af1c1",
+    "github_7f2bcfa103ce",
+    "github_c3d16817d882",
+    "github_e847d3d7ab33",
+    "youtube_0210d68d4ffd",
+    "youtube_1189d59b857e",
+    "youtube_6ad28131649c"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 21,
+   "pairwise_O_values": {
+    "github_3c89c08af1c1|github_7f2bcfa103ce": 0.181818,
+    "github_3c89c08af1c1|github_c3d16817d882": 0.151515,
+    "github_3c89c08af1c1|github_e847d3d7ab33": 0.090909,
+    "github_3c89c08af1c1|youtube_0210d68d4ffd": 0.090909,
+    "github_3c89c08af1c1|youtube_1189d59b857e": 0.121212,
+    "github_3c89c08af1c1|youtube_6ad28131649c": 0.090909,
+    "github_7f2bcfa103ce|github_c3d16817d882": 0.12,
+    "github_7f2bcfa103ce|github_e847d3d7ab33": 0.12766,
+    "github_7f2bcfa103ce|youtube_0210d68d4ffd": 0.083333,
+    "github_7f2bcfa103ce|youtube_1189d59b857e": 0.08,
+    "github_7f2bcfa103ce|youtube_6ad28131649c": 0.093333,
+    "github_c3d16817d882|github_e847d3d7ab33": 0.12766,
+    "github_c3d16817d882|youtube_0210d68d4ffd": 0.116667,
+    "github_c3d16817d882|youtube_1189d59b857e": 0.08642,
+    "github_c3d16817d882|youtube_6ad28131649c": 0.148148,
+    "github_e847d3d7ab33|youtube_0210d68d4ffd": 0.042553,
+    "github_e847d3d7ab33|youtube_1189d59b857e": 0.085106,
+    "github_e847d3d7ab33|youtube_6ad28131649c": 0.106383,
+    "youtube_0210d68d4ffd|youtube_1189d59b857e": 0.216667,
+    "youtube_0210d68d4ffd|youtube_6ad28131649c": 0.183333,
+    "youtube_1189d59b857e|youtube_6ad28131649c": 0.193548
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 21,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_3c89c08af1c1": 0.363636,
+    "github_7f2bcfa103ce": 0.293333,
+    "github_c3d16817d882": 0.345679,
+    "github_e847d3d7ab33": 0.234043,
+    "youtube_0210d68d4ffd": 0.416667,
+    "youtube_1189d59b857e": 0.314516,
+    "youtube_6ad28131649c": 0.312977
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.416667,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.416667 (pivot=youtube_0210d68d4ffd, partners=6) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-12",
+   "intent_id": "INT-MEETING-NOTES"
+  },
+  {
+   "documents_considered": [
+    "github_55437a4097bd",
+    "youtube_5c505da6b550",
+    "youtube_9934e90281db",
+    "youtube_b3b6330efc49"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_55437a4097bd|youtube_5c505da6b550": 0.178571,
+    "github_55437a4097bd|youtube_9934e90281db": 0.153846,
+    "github_55437a4097bd|youtube_b3b6330efc49": 0.106383,
+    "youtube_5c505da6b550|youtube_9934e90281db": 0.25,
+    "youtube_5c505da6b550|youtube_b3b6330efc49": 0.142857,
+    "youtube_9934e90281db|youtube_b3b6330efc49": 0.212766
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_55437a4097bd": 0.032258,
+    "youtube_5c505da6b550": 0.392857,
+    "youtube_9934e90281db": 0.346154,
+    "youtube_b3b6330efc49": 0.297872
+   },
+   "best_pivot": "youtube_5c505da6b550",
+   "max_O_agg": 0.392857,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.392857 (pivot=youtube_5c505da6b550, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-13",
+   "intent_id": "INT-MEETING-NOTES"
+  },
+  {
+   "documents_considered": [
+    "github_2fdb9f77bd55",
+    "github_35e7f763cbae",
+    "github_930d45b24952",
+    "github_b50beef121ca",
+    "github_cd23d443cc88",
+    "youtube_4480222c2467",
+    "youtube_46241615422f",
+    "youtube_70dac8ac3813",
+    "youtube_b2d7f6f057a5"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 36,
+   "pairwise_O_values": {
+    "github_2fdb9f77bd55|github_35e7f763cbae": 0.15873,
+    "github_2fdb9f77bd55|github_930d45b24952": 0.095238,
+    "github_2fdb9f77bd55|github_b50beef121ca": 0.091837,
+    "github_2fdb9f77bd55|github_cd23d443cc88": 0.122449,
+    "github_2fdb9f77bd55|youtube_4480222c2467": 0.217391,
+    "github_2fdb9f77bd55|youtube_46241615422f": 0.088889,
+    "github_2fdb9f77bd55|youtube_70dac8ac3813": 0.051724,
+    "github_2fdb9f77bd55|youtube_b2d7f6f057a5": 0.054054,
+    "github_35e7f763cbae|github_930d45b24952": 0.126984,
+    "github_35e7f763cbae|github_b50beef121ca": 0.183673,
+    "github_35e7f763cbae|github_cd23d443cc88": 0.122449,
+    "github_35e7f763cbae|youtube_4480222c2467": 0.108696,
+    "github_35e7f763cbae|youtube_46241615422f": 0.044444,
+    "github_35e7f763cbae|youtube_70dac8ac3813": 0.12069,
+    "github_35e7f763cbae|youtube_b2d7f6f057a5": 0.135135,
+    "github_930d45b24952|github_b50beef121ca": 0.079365,
+    "github_930d45b24952|github_cd23d443cc88": 0.061224,
+    "github_930d45b24952|youtube_4480222c2467": 0.108696,
+    "github_930d45b24952|youtube_46241615422f": 0.044444,
+    "github_930d45b24952|youtube_70dac8ac3813": 0.068966,
+    "github_930d45b24952|youtube_b2d7f6f057a5": 0.135135,
+    "github_b50beef121ca|github_cd23d443cc88": 0.142857,
+    "github_b50beef121ca|youtube_4480222c2467": 0.086957,
+    "github_b50beef121ca|youtube_46241615422f": 0.044444,
+    "github_b50beef121ca|youtube_70dac8ac3813": 0.137931,
+    "github_b50beef121ca|youtube_b2d7f6f057a5": 0.108108,
+    "github_cd23d443cc88|youtube_4480222c2467": 0.108696,
+    "github_cd23d443cc88|youtube_46241615422f": 0.088889,
+    "github_cd23d443cc88|youtube_70dac8ac3813": 0.061224,
+    "github_cd23d443cc88|youtube_b2d7f6f057a5": 0.162162,
+    "youtube_4480222c2467|youtube_46241615422f": 0.177778,
+    "youtube_4480222c2467|youtube_70dac8ac3813": 0.108696,
+    "youtube_4480222c2467|youtube_b2d7f6f057a5": 0.081081,
+    "youtube_46241615422f|youtube_70dac8ac3813": 0.155556,
+    "youtube_46241615422f|youtube_b2d7f6f057a5": 0.162162,
+    "youtube_70dac8ac3813|youtube_b2d7f6f057a5": 0.135135
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 36,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2fdb9f77bd55": 0.293651,
+    "github_35e7f763cbae": 0.323308,
+    "github_930d45b24952": 0.269841,
+    "github_b50beef121ca": 0.346939,
+    "github_cd23d443cc88": 0.367347,
+    "youtube_4480222c2467": 0.456522,
+    "youtube_46241615422f": 0.311111,
+    "youtube_70dac8ac3813": 0.362069,
+    "youtube_b2d7f6f057a5": 0.378378
+   },
+   "best_pivot": "youtube_4480222c2467",
+   "max_O_agg": 0.456522,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.456522 (pivot=youtube_4480222c2467, partners=8) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-14",
+   "intent_id": "INT-ONBOARDING-DOCS"
+  },
+  {
+   "documents_considered": [
+    "github_7ca2e838f734",
+    "youtube_5be47b3f1a75",
+    "youtube_b85b7fdd2ac6",
+    "youtube_f1a021ef7513"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_7ca2e838f734|youtube_5be47b3f1a75": 0.25,
+    "github_7ca2e838f734|youtube_b85b7fdd2ac6": 0.125,
+    "github_7ca2e838f734|youtube_f1a021ef7513": 0.0625,
+    "youtube_5be47b3f1a75|youtube_b85b7fdd2ac6": 0.229885,
+    "youtube_5be47b3f1a75|youtube_f1a021ef7513": 0.144928,
+    "youtube_b85b7fdd2ac6|youtube_f1a021ef7513": 0.202899
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_7ca2e838f734": 0.25,
+    "youtube_5be47b3f1a75": 0.275862,
+    "youtube_b85b7fdd2ac6": 0.27957,
+    "youtube_f1a021ef7513": 0.231884
+   },
+   "best_pivot": "youtube_b85b7fdd2ac6",
+   "max_O_agg": 0.27957,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.279570 (pivot=youtube_b85b7fdd2ac6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-15",
+   "intent_id": "INT-ONBOARDING-DOCS"
+  },
+  {
+   "documents_considered": [
+    "hackernews_9588a395147a",
+    "youtube_120e7ecbf099",
+    "youtube_3e4b94d1dd64",
+    "youtube_feb99576b3ff"
+   ],
+   "platforms_present": [
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "hackernews_9588a395147a|youtube_120e7ecbf099": 0.11828,
+    "hackernews_9588a395147a|youtube_3e4b94d1dd64": 0.105691,
+    "hackernews_9588a395147a|youtube_feb99576b3ff": 0.147368,
+    "youtube_120e7ecbf099|youtube_3e4b94d1dd64": 0.236559,
+    "youtube_120e7ecbf099|youtube_feb99576b3ff": 0.129032,
+    "youtube_3e4b94d1dd64|youtube_feb99576b3ff": 0.231579
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "hackernews_9588a395147a": 0.220472,
+    "youtube_120e7ecbf099": 0.322581,
+    "youtube_3e4b94d1dd64": 0.333333,
+    "youtube_feb99576b3ff": 0.336842
+   },
+   "best_pivot": "youtube_feb99576b3ff",
+   "max_O_agg": 0.336842,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.336842 (pivot=youtube_feb99576b3ff, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-16",
+   "intent_id": "INT-PASSWORD-SHARING"
+  },
+  {
+   "documents_considered": [
+    "github_1483a374bf64",
+    "github_3bd58c6e2b34",
+    "github_59edbf434ea9",
+    "github_603ee1a8514a",
+    "github_81102b41d1d5",
+    "github_f56ef86f638b",
+    "github_fe505796a4e8",
+    "youtube_142935f0b372"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 28,
+   "pairwise_O_values": {
+    "github_1483a374bf64|github_3bd58c6e2b34": 0.10303,
+    "github_1483a374bf64|github_59edbf434ea9": 0.142857,
+    "github_1483a374bf64|github_603ee1a8514a": 0.248485,
+    "github_1483a374bf64|github_81102b41d1d5": 0.151515,
+    "github_1483a374bf64|github_f56ef86f638b": 0.157576,
+    "github_1483a374bf64|github_fe505796a4e8": 0.139394,
+    "github_1483a374bf64|youtube_142935f0b372": 0.058824,
+    "github_3bd58c6e2b34|github_59edbf434ea9": 0.092437,
+    "github_3bd58c6e2b34|github_603ee1a8514a": 0.074074,
+    "github_3bd58c6e2b34|github_81102b41d1d5": 0.111111,
+    "github_3bd58c6e2b34|github_f56ef86f638b": 0.068783,
+    "github_3bd58c6e2b34|github_fe505796a4e8": 0.108571,
+    "github_3bd58c6e2b34|youtube_142935f0b372": 0.058824,
+    "github_59edbf434ea9|github_603ee1a8514a": 0.226891,
+    "github_59edbf434ea9|github_81102b41d1d5": 0.201681,
+    "github_59edbf434ea9|github_f56ef86f638b": 0.226891,
+    "github_59edbf434ea9|github_fe505796a4e8": 0.142857,
+    "github_59edbf434ea9|youtube_142935f0b372": 0.088235,
+    "github_603ee1a8514a|github_81102b41d1d5": 0.181818,
+    "github_603ee1a8514a|github_f56ef86f638b": 0.22439,
+    "github_603ee1a8514a|github_fe505796a4e8": 0.205714,
+    "github_603ee1a8514a|youtube_142935f0b372": 0.176471,
+    "github_81102b41d1d5|github_f56ef86f638b": 0.106061,
+    "github_81102b41d1d5|github_fe505796a4e8": 0.12,
+    "github_81102b41d1d5|youtube_142935f0b372": 0.058824,
+    "github_f56ef86f638b|github_fe505796a4e8": 0.165714,
+    "github_f56ef86f638b|youtube_142935f0b372": 0.088235,
+    "github_fe505796a4e8|youtube_142935f0b372": 0.117647
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 28,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_1483a374bf64": 0.490909,
+    "github_3bd58c6e2b34": 0.322751,
+    "github_59edbf434ea9": 0.521008,
+    "github_603ee1a8514a": 0.490196,
+    "github_81102b41d1d5": 0.424242,
+    "github_f56ef86f638b": 0.453659,
+    "github_fe505796a4e8": 0.457143,
+    "youtube_142935f0b372": 0.352941
+   },
+   "best_pivot": "github_59edbf434ea9",
+   "max_O_agg": 0.521008,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.521008 (pivot=github_59edbf434ea9, partners=7) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-17",
+   "intent_id": "INT-RESUME-SCREENING"
+  },
+  {
+   "documents_considered": [
+    "github_eb450899417b",
+    "youtube_8144a5192bd5",
+    "youtube_92780cabc371",
+    "youtube_964fc3c183a1",
+    "youtube_97aa40f3f22d"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 10,
+   "pairwise_O_values": {
+    "github_eb450899417b|youtube_8144a5192bd5": 0.121212,
+    "github_eb450899417b|youtube_92780cabc371": 0.176,
+    "github_eb450899417b|youtube_964fc3c183a1": 0.179104,
+    "github_eb450899417b|youtube_97aa40f3f22d": 0.171171,
+    "youtube_8144a5192bd5|youtube_92780cabc371": 0.166667,
+    "youtube_8144a5192bd5|youtube_964fc3c183a1": 0.227273,
+    "youtube_8144a5192bd5|youtube_97aa40f3f22d": 0.181818,
+    "youtube_92780cabc371|youtube_964fc3c183a1": 0.2,
+    "youtube_92780cabc371|youtube_97aa40f3f22d": 0.243243,
+    "youtube_964fc3c183a1|youtube_97aa40f3f22d": 0.207207
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 10,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_eb450899417b": 0.110647,
+    "youtube_8144a5192bd5": 0.439394,
+    "youtube_92780cabc371": 0.424,
+    "youtube_964fc3c183a1": 0.41791,
+    "youtube_97aa40f3f22d": 0.459459
+   },
+   "best_pivot": "youtube_97aa40f3f22d",
+   "max_O_agg": 0.459459,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.459459 (pivot=youtube_97aa40f3f22d, partners=4) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-18",
+   "intent_id": "INT-RESUME-SCREENING"
+  },
+  {
+   "documents_considered": [
+    "github_2f38516960a0",
+    "github_4a7c186d54ce",
+    "github_b6dce2e66933",
+    "github_b9c53b824f81",
+    "youtube_1bdb7a89d09c",
+    "youtube_6c9322d64656",
+    "youtube_98923858a1b0",
+    "youtube_a7502f8dd91f",
+    "youtube_b68cf5a8f63a",
+    "youtube_f91284e2b22d"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 45,
+   "pairwise_O_values": {
+    "github_2f38516960a0|github_4a7c186d54ce": 0.2,
+    "github_2f38516960a0|github_b6dce2e66933": 0.216667,
+    "github_2f38516960a0|github_b9c53b824f81": 0.15,
+    "github_2f38516960a0|youtube_1bdb7a89d09c": 0.133333,
+    "github_2f38516960a0|youtube_6c9322d64656": 0.15,
+    "github_2f38516960a0|youtube_98923858a1b0": 0.090909,
+    "github_2f38516960a0|youtube_a7502f8dd91f": 0.1,
+    "github_2f38516960a0|youtube_b68cf5a8f63a": 0.125,
+    "github_2f38516960a0|youtube_f91284e2b22d": 0.033333,
+    "github_4a7c186d54ce|github_b6dce2e66933": 0.218182,
+    "github_4a7c186d54ce|github_b9c53b824f81": 0.178862,
+    "github_4a7c186d54ce|youtube_1bdb7a89d09c": 0.12,
+    "github_4a7c186d54ce|youtube_6c9322d64656": 0.154639,
+    "github_4a7c186d54ce|youtube_98923858a1b0": 0.072727,
+    "github_4a7c186d54ce|youtube_a7502f8dd91f": 0.178947,
+    "github_4a7c186d54ce|youtube_b68cf5a8f63a": 0.125,
+    "github_4a7c186d54ce|youtube_f91284e2b22d": 0.135135,
+    "github_b6dce2e66933|github_b9c53b824f81": 0.235772,
+    "github_b6dce2e66933|youtube_1bdb7a89d09c": 0.14,
+    "github_b6dce2e66933|youtube_6c9322d64656": 0.123711,
+    "github_b6dce2e66933|youtube_98923858a1b0": 0.163636,
+    "github_b6dce2e66933|youtube_a7502f8dd91f": 0.168421,
+    "github_b6dce2e66933|youtube_b68cf5a8f63a": 0.1875,
+    "github_b6dce2e66933|youtube_f91284e2b22d": 0.148649,
+    "github_b9c53b824f81|youtube_1bdb7a89d09c": 0.1,
+    "github_b9c53b824f81|youtube_6c9322d64656": 0.123711,
+    "github_b9c53b824f81|youtube_98923858a1b0": 0.054545,
+    "github_b9c53b824f81|youtube_a7502f8dd91f": 0.105263,
+    "github_b9c53b824f81|youtube_b68cf5a8f63a": 0.125,
+    "github_b9c53b824f81|youtube_f91284e2b22d": 0.067568,
+    "youtube_1bdb7a89d09c|youtube_6c9322d64656": 0.134021,
+    "youtube_1bdb7a89d09c|youtube_98923858a1b0": 0.072727,
+    "youtube_1bdb7a89d09c|youtube_a7502f8dd91f": 0.115789,
+    "youtube_1bdb7a89d09c|youtube_b68cf5a8f63a": 0.125,
+    "youtube_1bdb7a89d09c|youtube_f91284e2b22d": 0.121622,
+    "youtube_6c9322d64656|youtube_98923858a1b0": 0.109091,
+    "youtube_6c9322d64656|youtube_a7502f8dd91f": 0.2,
+    "youtube_6c9322d64656|youtube_b68cf5a8f63a": 0.1875,
+    "youtube_6c9322d64656|youtube_f91284e2b22d": 0.013514,
+    "youtube_98923858a1b0|youtube_a7502f8dd91f": 0.145455,
+    "youtube_98923858a1b0|youtube_b68cf5a8f63a": 0.125,
+    "youtube_98923858a1b0|youtube_f91284e2b22d": 0.018182,
+    "youtube_a7502f8dd91f|youtube_b68cf5a8f63a": 0.125,
+    "youtube_a7502f8dd91f|youtube_f91284e2b22d": 0.040541,
+    "youtube_b68cf5a8f63a|youtube_f91284e2b22d": 0.0
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 45,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2f38516960a0": 0.5,
+    "github_4a7c186d54ce": 0.386364,
+    "github_b6dce2e66933": 0.339223,
+    "github_b9c53b824f81": 0.471545,
+    "youtube_1bdb7a89d09c": 0.44,
+    "youtube_6c9322d64656": 0.443299,
+    "youtube_98923858a1b0": 0.363636,
+    "youtube_a7502f8dd91f": 0.547368,
+    "youtube_b68cf5a8f63a": 0.375,
+    "youtube_f91284e2b22d": 0.310811
+   },
+   "best_pivot": "youtube_a7502f8dd91f",
+   "max_O_agg": 0.547368,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.547368 (pivot=youtube_a7502f8dd91f, partners=9) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-19",
+   "intent_id": "INT-RETURNS-PROCESSING"
+  },
+  {
+   "documents_considered": [
+    "github_5998c54ffd75",
+    "github_c9d69a583e88",
+    "youtube_11ef56bd1f23",
+    "youtube_e2ddcf7c9041"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_5998c54ffd75|github_c9d69a583e88": 0.164179,
+    "github_5998c54ffd75|youtube_11ef56bd1f23": 0.111111,
+    "github_5998c54ffd75|youtube_e2ddcf7c9041": 0.092593,
+    "github_c9d69a583e88|youtube_11ef56bd1f23": 0.074074,
+    "github_c9d69a583e88|youtube_e2ddcf7c9041": 0.055556,
+    "youtube_11ef56bd1f23|youtube_e2ddcf7c9041": 0.148148
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_5998c54ffd75": 0.091429,
+    "github_c9d69a583e88": 0.19403,
+    "youtube_11ef56bd1f23": 0.222222,
+    "youtube_e2ddcf7c9041": 0.185185
+   },
+   "best_pivot": "youtube_11ef56bd1f23",
+   "max_O_agg": 0.222222,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.222222 (pivot=youtube_11ef56bd1f23, partners=3) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "family_id": "H3F-20",
+   "intent_id": "INT-RETURNS-PROCESSING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_656335faaccf",
+    "github_8c64c74e8060",
+    "youtube_23e0b265ef82",
+    "youtube_3f52e84583d3",
+    "youtube_d563116128f0"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_656335faaccf": 0.15534,
+    "github_005ef47f4e19|github_8c64c74e8060": 0.165049,
+    "github_005ef47f4e19|youtube_23e0b265ef82": 0.171053,
+    "github_005ef47f4e19|youtube_3f52e84583d3": 0.137931,
+    "github_005ef47f4e19|youtube_d563116128f0": 0.189655,
+    "github_656335faaccf|github_8c64c74e8060": 0.18018,
+    "github_656335faaccf|youtube_23e0b265ef82": 0.236842,
+    "github_656335faaccf|youtube_3f52e84583d3": 0.12069,
+    "github_656335faaccf|youtube_d563116128f0": 0.241379,
+    "github_8c64c74e8060|youtube_23e0b265ef82": 0.118421,
+    "github_8c64c74e8060|youtube_3f52e84583d3": 0.12069,
+    "github_8c64c74e8060|youtube_d563116128f0": 0.137931,
+    "youtube_23e0b265ef82|youtube_3f52e84583d3": 0.224138,
+    "youtube_23e0b265ef82|youtube_d563116128f0": 0.189655,
+    "youtube_3f52e84583d3|youtube_d563116128f0": 0.155172
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.407767,
+    "github_656335faaccf": 0.182482,
+    "github_8c64c74e8060": 0.36036,
+    "youtube_23e0b265ef82": 0.552632,
+    "youtube_3f52e84583d3": 0.413793,
+    "youtube_d563116128f0": 0.482759
+   },
+   "best_pivot": "youtube_23e0b265ef82",
+   "max_O_agg": 0.552632,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.552632 (pivot=youtube_23e0b265ef82, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-21",
+   "intent_id": "INT-SHIFT-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_81ed873fae6e",
+    "github_9dd89809afff",
+    "youtube_2b429a7dab85",
+    "youtube_4f952dc5e67e"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_81ed873fae6e|github_9dd89809afff": 0.181818,
+    "github_81ed873fae6e|youtube_2b429a7dab85": 0.155556,
+    "github_81ed873fae6e|youtube_4f952dc5e67e": 0.179487,
+    "github_9dd89809afff|youtube_2b429a7dab85": 0.111111,
+    "github_9dd89809afff|youtube_4f952dc5e67e": 0.205128,
+    "youtube_2b429a7dab85|youtube_4f952dc5e67e": 0.179487
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_81ed873fae6e": 0.23,
+    "github_9dd89809afff": 0.227273,
+    "youtube_2b429a7dab85": 0.266667,
+    "youtube_4f952dc5e67e": 0.358974
+   },
+   "best_pivot": "youtube_4f952dc5e67e",
+   "max_O_agg": 0.358974,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.358974 (pivot=youtube_4f952dc5e67e, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-22",
+   "intent_id": "INT-SHIFT-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_0b3cadc29066",
+    "github_7efd9d9f9bc9",
+    "github_dee99d0ed69c",
+    "hackernews_0a974cc7b992",
+    "hackernews_5666128a11f2",
+    "youtube_c73d21566ca9"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_0b3cadc29066|github_7efd9d9f9bc9": 0.204969,
+    "github_0b3cadc29066|github_dee99d0ed69c": 0.212219,
+    "github_0b3cadc29066|hackernews_0a974cc7b992": 0.156863,
+    "github_0b3cadc29066|hackernews_5666128a11f2": 0.208,
+    "github_0b3cadc29066|youtube_c73d21566ca9": 0.096386,
+    "github_7efd9d9f9bc9|github_dee99d0ed69c": 0.157556,
+    "github_7efd9d9f9bc9|hackernews_0a974cc7b992": 0.065359,
+    "github_7efd9d9f9bc9|hackernews_5666128a11f2": 0.144,
+    "github_7efd9d9f9bc9|youtube_c73d21566ca9": 0.108434,
+    "github_dee99d0ed69c|hackernews_0a974cc7b992": 0.163399,
+    "github_dee99d0ed69c|hackernews_5666128a11f2": 0.224,
+    "github_dee99d0ed69c|youtube_c73d21566ca9": 0.144578,
+    "hackernews_0a974cc7b992|hackernews_5666128a11f2": 0.152,
+    "hackernews_0a974cc7b992|youtube_c73d21566ca9": 0.168675,
+    "hackernews_5666128a11f2|youtube_c73d21566ca9": 0.120482
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_0b3cadc29066": 0.413043,
+    "github_7efd9d9f9bc9": 0.138255,
+    "github_dee99d0ed69c": 0.385852,
+    "hackernews_0a974cc7b992": 0.346405,
+    "hackernews_5666128a11f2": 0.424,
+    "youtube_c73d21566ca9": 0.325301
+   },
+   "best_pivot": "hackernews_5666128a11f2",
+   "max_O_agg": 0.424,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.424000 (pivot=hackernews_5666128a11f2, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-23",
+   "intent_id": "INT-SOCIAL-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "hackernews_15f4360a99bb",
+    "hackernews_daf92c6fb5d3",
+    "youtube_1fa605be1c32"
+   ],
+   "platforms_present": [
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "hackernews_15f4360a99bb|hackernews_daf92c6fb5d3": 0.234375,
+    "hackernews_15f4360a99bb|youtube_1fa605be1c32": 0.203252,
+    "hackernews_daf92c6fb5d3|youtube_1fa605be1c32": 0.227642
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "hackernews_15f4360a99bb": 0.277027,
+    "hackernews_daf92c6fb5d3": 0.34375,
+    "youtube_1fa605be1c32": 0.317073
+   },
+   "best_pivot": "hackernews_daf92c6fb5d3",
+   "max_O_agg": 0.34375,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.343750 (pivot=hackernews_daf92c6fb5d3, partners=2) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-24",
+   "intent_id": "INT-SOCIAL-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_8b53eea31790",
+    "github_942474526bc0",
+    "github_ad3a1a0abd26",
+    "github_cf4ec82c5c9f",
+    "github_fa172587c70c",
+    "hackernews_20eef8e75a04",
+    "youtube_0578a94de027",
+    "youtube_724d43bb7766",
+    "youtube_d8959d9716fb"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 36,
+   "pairwise_O_values": {
+    "github_8b53eea31790|github_942474526bc0": 0.105882,
+    "github_8b53eea31790|github_ad3a1a0abd26": 0.132743,
+    "github_8b53eea31790|github_cf4ec82c5c9f": 0.221239,
+    "github_8b53eea31790|github_fa172587c70c": 0.159292,
+    "github_8b53eea31790|hackernews_20eef8e75a04": 0.132743,
+    "github_8b53eea31790|youtube_0578a94de027": 0.176991,
+    "github_8b53eea31790|youtube_724d43bb7766": 0.097345,
+    "github_8b53eea31790|youtube_d8959d9716fb": 0.069444,
+    "github_942474526bc0|github_ad3a1a0abd26": 0.129412,
+    "github_942474526bc0|github_cf4ec82c5c9f": 0.152941,
+    "github_942474526bc0|github_fa172587c70c": 0.164706,
+    "github_942474526bc0|hackernews_20eef8e75a04": 0.105882,
+    "github_942474526bc0|youtube_0578a94de027": 0.164706,
+    "github_942474526bc0|youtube_724d43bb7766": 0.047059,
+    "github_942474526bc0|youtube_d8959d9716fb": 0.083333,
+    "github_ad3a1a0abd26|github_cf4ec82c5c9f": 0.118519,
+    "github_ad3a1a0abd26|github_fa172587c70c": 0.222222,
+    "github_ad3a1a0abd26|hackernews_20eef8e75a04": 0.140741,
+    "github_ad3a1a0abd26|youtube_0578a94de027": 0.118519,
+    "github_ad3a1a0abd26|youtube_724d43bb7766": 0.074074,
+    "github_ad3a1a0abd26|youtube_d8959d9716fb": 0.097222,
+    "github_cf4ec82c5c9f|github_fa172587c70c": 0.140097,
+    "github_cf4ec82c5c9f|hackernews_20eef8e75a04": 0.115183,
+    "github_cf4ec82c5c9f|youtube_0578a94de027": 0.120773,
+    "github_cf4ec82c5c9f|youtube_724d43bb7766": 0.064286,
+    "github_cf4ec82c5c9f|youtube_d8959d9716fb": 0.138889,
+    "github_fa172587c70c|hackernews_20eef8e75a04": 0.219895,
+    "github_fa172587c70c|youtube_0578a94de027": 0.15859,
+    "github_fa172587c70c|youtube_724d43bb7766": 0.214286,
+    "github_fa172587c70c|youtube_d8959d9716fb": 0.152778,
+    "hackernews_20eef8e75a04|youtube_0578a94de027": 0.17801,
+    "hackernews_20eef8e75a04|youtube_724d43bb7766": 0.142857,
+    "hackernews_20eef8e75a04|youtube_d8959d9716fb": 0.180556,
+    "youtube_0578a94de027|youtube_724d43bb7766": 0.128571,
+    "youtube_0578a94de027|youtube_d8959d9716fb": 0.25,
+    "youtube_724d43bb7766|youtube_d8959d9716fb": 0.152778
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 36,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_8b53eea31790": 0.504425,
+    "github_942474526bc0": 0.435294,
+    "github_ad3a1a0abd26": 0.414815,
+    "github_cf4ec82c5c9f": 0.381643,
+    "github_fa172587c70c": 0.338028,
+    "hackernews_20eef8e75a04": 0.471204,
+    "youtube_0578a94de027": 0.422907,
+    "youtube_724d43bb7766": 0.414286,
+    "youtube_d8959d9716fb": 0.555556
+   },
+   "best_pivot": "youtube_d8959d9716fb",
+   "max_O_agg": 0.555556,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.555556 (pivot=youtube_d8959d9716fb, partners=8) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-25",
+   "intent_id": "INT-SUPPORT-TICKETS"
+  },
+  {
+   "documents_considered": [
+    "github_2cdabd9c2b79",
+    "github_7210f216a79f",
+    "youtube_1df559d29eb4",
+    "youtube_2edbfef63e3b"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_2cdabd9c2b79|github_7210f216a79f": 0.136364,
+    "github_2cdabd9c2b79|youtube_1df559d29eb4": 0.227273,
+    "github_2cdabd9c2b79|youtube_2edbfef63e3b": 0.136364,
+    "github_7210f216a79f|youtube_1df559d29eb4": 0.125,
+    "github_7210f216a79f|youtube_2edbfef63e3b": 0.075,
+    "youtube_1df559d29eb4|youtube_2edbfef63e3b": 0.211538
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_2cdabd9c2b79": 0.363636,
+    "github_7210f216a79f": 0.2,
+    "youtube_1df559d29eb4": 0.163793,
+    "youtube_2edbfef63e3b": 0.269231
+   },
+   "best_pivot": "github_2cdabd9c2b79",
+   "max_O_agg": 0.363636,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.363636 (pivot=github_2cdabd9c2b79, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-26",
+   "intent_id": "INT-VENDOR-COMPARISON"
+  },
+  {
+   "documents_considered": [
+    "github_caf5442b953c",
+    "youtube_056cf0e4fe95",
+    "youtube_cd1fd03245cf",
+    "youtube_d2db0aa918b0",
+    "youtube_e1588a1aac6f"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 10,
+   "pairwise_O_values": {
+    "github_caf5442b953c|youtube_056cf0e4fe95": 0.111111,
+    "github_caf5442b953c|youtube_cd1fd03245cf": 0.111111,
+    "github_caf5442b953c|youtube_d2db0aa918b0": 0.111111,
+    "github_caf5442b953c|youtube_e1588a1aac6f": 0.111111,
+    "youtube_056cf0e4fe95|youtube_cd1fd03245cf": 0.192308,
+    "youtube_056cf0e4fe95|youtube_d2db0aa918b0": 0.2,
+    "youtube_056cf0e4fe95|youtube_e1588a1aac6f": 0.210526,
+    "youtube_cd1fd03245cf|youtube_d2db0aa918b0": 0.2,
+    "youtube_cd1fd03245cf|youtube_e1588a1aac6f": 0.210526,
+    "youtube_d2db0aa918b0|youtube_e1588a1aac6f": 0.157895
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 10,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_caf5442b953c": 0.222222,
+    "youtube_056cf0e4fe95": 0.116788,
+    "youtube_cd1fd03245cf": 0.269231,
+    "youtube_d2db0aa918b0": 0.285714,
+    "youtube_e1588a1aac6f": 0.315789
+   },
+   "best_pivot": "youtube_e1588a1aac6f",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_e1588a1aac6f, partners=4) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "family_id": "H3F-27",
+   "intent_id": "INT-VENDOR-COMPARISON"
+  }
+ ],
+ "controls": [
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.349515,
+    "github_0b3cadc29066": 0.236025,
+    "github_0ef43bd1056a": 0.292453,
+    "youtube_0210d68d4ffd": 0.433333,
+    "youtube_02c2e52c14b6": 0.289474,
+    "youtube_056cf0e4fe95": 0.291971
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.433333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.433333 (pivot=youtube_0210d68d4ffd, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-01",
+   "source_intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.223301,
+    "github_0b3cadc29066": 0.083851,
+    "youtube_0210d68d4ffd": 0.25
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.25,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.250000 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-02",
+   "source_intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.242718,
+    "github_0b3cadc29066": 0.096273,
+    "youtube_0210d68d4ffd": 0.3,
+    "youtube_02c2e52c14b6": 0.263158
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.3,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.300000 (pivot=youtube_0210d68d4ffd, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-03",
+   "source_intent_id": "INT-CONTRACT-REVIEW"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 21,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 21,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.378641,
+    "github_02d7c9170a98": 0.361842,
+    "github_0b3cadc29066": 0.388199,
+    "github_0ef43bd1056a": 0.363208,
+    "youtube_0210d68d4ffd": 0.483333,
+    "youtube_02c2e52c14b6": 0.394737,
+    "youtube_056cf0e4fe95": 0.357664
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.483333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.483333 (pivot=youtube_0210d68d4ffd, partners=6) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-04",
+   "source_intent_id": "INT-CUSTOMER-FEEDBACK"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.31068,
+    "github_02d7c9170a98": 0.3125,
+    "github_0b3cadc29066": 0.332298,
+    "youtube_0210d68d4ffd": 0.483333,
+    "youtube_02c2e52c14b6": 0.368421,
+    "youtube_056cf0e4fe95": 0.321168
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.483333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.483333 (pivot=youtube_0210d68d4ffd, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-05",
+   "source_intent_id": "INT-DATA-BACKUP"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_056cf0e4fe95",
+    "youtube_0578a94de027"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_005ef47f4e19|youtube_0578a94de027": 0.106796,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_02d7c9170a98|youtube_0578a94de027": 0.145374,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0b3cadc29066|youtube_0578a94de027": 0.114537,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_0210d68d4ffd|youtube_0578a94de027": 0.416667,
+    "youtube_056cf0e4fe95|youtube_0578a94de027": 0.189781
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 1,
+   "pairs_rejected": 14,
+   "pairs_passing_list": [
+    "youtube_0210d68d4ffd|youtube_0578a94de027"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.330097,
+    "github_02d7c9170a98": 0.348684,
+    "github_0b3cadc29066": 0.357143,
+    "youtube_0210d68d4ffd": 0.633333,
+    "youtube_056cf0e4fe95": 0.430657,
+    "youtube_0578a94de027": 0.365639
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.633333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.633333 (pivot=youtube_0210d68d4ffd, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-06",
+   "source_intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.116505,
+    "github_02d7c9170a98": 0.036184,
+    "youtube_0210d68d4ffd": 0.183333
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.183333,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.183333 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-07",
+   "source_intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.116505,
+    "github_02d7c9170a98": 0.036184,
+    "youtube_0210d68d4ffd": 0.183333
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.183333,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.183333 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-08",
+   "source_intent_id": "INT-DOCUMENT-VERSIONING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "hackernews_0a974cc7b992",
+    "hackernews_15f4360a99bb",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|hackernews_0a974cc7b992": 0.038835,
+    "github_005ef47f4e19|hackernews_15f4360a99bb": 0.116505,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|hackernews_0a974cc7b992": 0.084967,
+    "github_02d7c9170a98|hackernews_15f4360a99bb": 0.108108,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb": 0.263514,
+    "hackernews_0a974cc7b992|youtube_0210d68d4ffd": 0.116667,
+    "hackernews_0a974cc7b992|youtube_02c2e52c14b6": 0.078947,
+    "hackernews_15f4360a99bb|youtube_0210d68d4ffd": 0.166667,
+    "hackernews_15f4360a99bb|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 1,
+   "pairs_rejected": 14,
+   "pairs_passing_list": [
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.23301,
+    "github_02d7c9170a98": 0.121711,
+    "hackernews_0a974cc7b992": 0.339869,
+    "hackernews_15f4360a99bb": 0.418919,
+    "youtube_0210d68d4ffd": 0.383333,
+    "youtube_02c2e52c14b6": 0.342105
+   },
+   "best_pivot": "hackernews_15f4360a99bb",
+   "max_O_agg": 0.418919,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.418919 (pivot=hackernews_15f4360a99bb, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-09",
+   "source_intent_id": "INT-INVENTORY-TRACKING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.116505,
+    "github_02d7c9170a98": 0.036184,
+    "youtube_0210d68d4ffd": 0.183333
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.183333,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.183333 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-10",
+   "source_intent_id": "INT-INVENTORY-TRACKING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.116505,
+    "github_02d7c9170a98": 0.036184,
+    "youtube_0210d68d4ffd": 0.183333
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.183333,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.183333 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-11",
+   "source_intent_id": "INT-INVOICE-CHASING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95",
+    "youtube_0578a94de027"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 21,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_005ef47f4e19|youtube_0578a94de027": 0.106796,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_02d7c9170a98|youtube_0578a94de027": 0.145374,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0b3cadc29066|youtube_0578a94de027": 0.114537,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "github_0ef43bd1056a|youtube_0578a94de027": 0.160377,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263,
+    "youtube_02c2e52c14b6|youtube_0578a94de027": 0.289474,
+    "youtube_056cf0e4fe95|youtube_0578a94de027": 0.189781
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 1,
+   "pairs_rejected": 20,
+   "pairs_passing_list": [
+    "youtube_02c2e52c14b6|youtube_0578a94de027"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.398058,
+    "github_02d7c9170a98": 0.394737,
+    "github_0b3cadc29066": 0.403727,
+    "github_0ef43bd1056a": 0.438679,
+    "youtube_02c2e52c14b6": 0.526316,
+    "youtube_056cf0e4fe95": 0.416058,
+    "youtube_0578a94de027": 0.418502
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.526316,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.526316 (pivot=youtube_02c2e52c14b6, partners=6) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-12",
+   "source_intent_id": "INT-MEETING-NOTES"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.135922,
+    "github_02d7c9170a98": 0.105263,
+    "youtube_02c2e52c14b6": 0.315789,
+    "youtube_056cf0e4fe95": 0.211679
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_02c2e52c14b6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-13",
+   "source_intent_id": "INT-MEETING-NOTES"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "github_0f0ad13016b5",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95",
+    "youtube_0578a94de027"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 36,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|github_0f0ad13016b5": 0.378641,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_005ef47f4e19|youtube_0578a94de027": 0.106796,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|github_0f0ad13016b5": 0.269737,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_02d7c9170a98|youtube_0578a94de027": 0.145374,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|github_0f0ad13016b5": 0.310559,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0b3cadc29066|youtube_0578a94de027": 0.114537,
+    "github_0ef43bd1056a|github_0f0ad13016b5": 0.254717,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "github_0ef43bd1056a|youtube_0578a94de027": 0.160377,
+    "github_0f0ad13016b5|youtube_0210d68d4ffd": 0.25,
+    "github_0f0ad13016b5|youtube_02c2e52c14b6": 0.236842,
+    "github_0f0ad13016b5|youtube_056cf0e4fe95": 0.211679,
+    "github_0f0ad13016b5|youtube_0578a94de027": 0.237885,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_0210d68d4ffd|youtube_0578a94de027": 0.416667,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263,
+    "youtube_02c2e52c14b6|youtube_0578a94de027": 0.289474,
+    "youtube_056cf0e4fe95|youtube_0578a94de027": 0.189781
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 6,
+   "pairs_rejected": 30,
+   "pairs_passing_list": [
+    "github_005ef47f4e19|github_0f0ad13016b5",
+    "github_02d7c9170a98|github_0f0ad13016b5",
+    "github_0b3cadc29066|github_0f0ad13016b5",
+    "github_0ef43bd1056a|github_0f0ad13016b5",
+    "youtube_0210d68d4ffd|youtube_0578a94de027",
+    "youtube_02c2e52c14b6|youtube_0578a94de027"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.543689,
+    "github_02d7c9170a98": 0.5,
+    "github_0b3cadc29066": 0.562112,
+    "github_0ef43bd1056a": 0.528302,
+    "github_0f0ad13016b5": 0.478873,
+    "youtube_0210d68d4ffd": 0.683333,
+    "youtube_02c2e52c14b6": 0.578947,
+    "youtube_056cf0e4fe95": 0.50365,
+    "youtube_0578a94de027": 0.537445
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.683333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.683333 (pivot=youtube_0210d68d4ffd, partners=8) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-14",
+   "source_intent_id": "INT-ONBOARDING-DOCS"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.135922,
+    "github_02d7c9170a98": 0.055921,
+    "youtube_0210d68d4ffd": 0.233333,
+    "youtube_02c2e52c14b6": 0.315789
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_02c2e52c14b6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-15",
+   "source_intent_id": "INT-ONBOARDING-DOCS"
+  },
+  {
+   "documents_considered": [
+    "hackernews_0a974cc7b992",
+    "hackernews_15f4360a99bb",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb": 0.263514,
+    "hackernews_0a974cc7b992|youtube_0210d68d4ffd": 0.116667,
+    "hackernews_0a974cc7b992|youtube_02c2e52c14b6": 0.078947,
+    "hackernews_15f4360a99bb|youtube_0210d68d4ffd": 0.166667,
+    "hackernews_15f4360a99bb|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 1,
+   "pairs_rejected": 5,
+   "pairs_passing_list": [
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb"
+   ],
+   "per_pivot_O_agg": {
+    "hackernews_0a974cc7b992": 0.27451,
+    "hackernews_15f4360a99bb": 0.310811,
+    "youtube_0210d68d4ffd": 0.25,
+    "youtube_02c2e52c14b6": 0.184211
+   },
+   "best_pivot": "hackernews_15f4360a99bb",
+   "max_O_agg": 0.310811,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.310811 (pivot=hackernews_15f4360a99bb, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-16",
+   "source_intent_id": "INT-PASSWORD-SHARING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95",
+    "youtube_0578a94de027"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 28,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_005ef47f4e19|youtube_0578a94de027": 0.106796,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_02d7c9170a98|youtube_0578a94de027": 0.145374,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0b3cadc29066|youtube_0578a94de027": 0.114537,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "github_0ef43bd1056a|youtube_0578a94de027": 0.160377,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_0210d68d4ffd|youtube_0578a94de027": 0.416667,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263,
+    "youtube_02c2e52c14b6|youtube_0578a94de027": 0.289474,
+    "youtube_056cf0e4fe95|youtube_0578a94de027": 0.189781
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 2,
+   "pairs_rejected": 26,
+   "pairs_passing_list": [
+    "youtube_0210d68d4ffd|youtube_0578a94de027",
+    "youtube_02c2e52c14b6|youtube_0578a94de027"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.407767,
+    "github_02d7c9170a98": 0.398026,
+    "github_0b3cadc29066": 0.409938,
+    "github_0ef43bd1056a": 0.438679,
+    "youtube_0210d68d4ffd": 0.633333,
+    "youtube_02c2e52c14b6": 0.526316,
+    "youtube_056cf0e4fe95": 0.445255,
+    "youtube_0578a94de027": 0.45815
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.633333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.633333 (pivot=youtube_0210d68d4ffd, partners=7) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-17",
+   "source_intent_id": "INT-RESUME-SCREENING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 10,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 10,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.281553,
+    "github_02d7c9170a98": 0.282895,
+    "github_0b3cadc29066": 0.310559,
+    "youtube_0210d68d4ffd": 0.35,
+    "youtube_02c2e52c14b6": 0.368421
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.368421,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.368421 (pivot=youtube_02c2e52c14b6, partners=4) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-18",
+   "source_intent_id": "INT-RESUME-SCREENING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "github_0f0ad13016b5",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95",
+    "youtube_0578a94de027",
+    "youtube_05d4463ca43a"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 45,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|github_0ef43bd1056a": 0.145631,
+    "github_005ef47f4e19|github_0f0ad13016b5": 0.378641,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_005ef47f4e19|youtube_0578a94de027": 0.106796,
+    "github_005ef47f4e19|youtube_05d4463ca43a": 0.145631,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|github_0f0ad13016b5": 0.269737,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_02d7c9170a98|youtube_0578a94de027": 0.145374,
+    "github_02d7c9170a98|youtube_05d4463ca43a": 0.154696,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|github_0f0ad13016b5": 0.310559,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0b3cadc29066|youtube_0578a94de027": 0.114537,
+    "github_0b3cadc29066|youtube_05d4463ca43a": 0.198895,
+    "github_0ef43bd1056a|github_0f0ad13016b5": 0.254717,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "github_0ef43bd1056a|youtube_0578a94de027": 0.160377,
+    "github_0ef43bd1056a|youtube_05d4463ca43a": 0.187845,
+    "github_0f0ad13016b5|youtube_0210d68d4ffd": 0.25,
+    "github_0f0ad13016b5|youtube_02c2e52c14b6": 0.236842,
+    "github_0f0ad13016b5|youtube_056cf0e4fe95": 0.211679,
+    "github_0f0ad13016b5|youtube_0578a94de027": 0.237885,
+    "github_0f0ad13016b5|youtube_05d4463ca43a": 0.248619,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_0210d68d4ffd|youtube_0578a94de027": 0.416667,
+    "youtube_0210d68d4ffd|youtube_05d4463ca43a": 0.316667,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263,
+    "youtube_02c2e52c14b6|youtube_0578a94de027": 0.289474,
+    "youtube_02c2e52c14b6|youtube_05d4463ca43a": 0.236842,
+    "youtube_056cf0e4fe95|youtube_0578a94de027": 0.189781,
+    "youtube_056cf0e4fe95|youtube_05d4463ca43a": 0.226277,
+    "youtube_0578a94de027|youtube_05d4463ca43a": 0.248619
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 7,
+   "pairs_rejected": 38,
+   "pairs_passing_list": [
+    "github_005ef47f4e19|github_0f0ad13016b5",
+    "github_02d7c9170a98|github_0f0ad13016b5",
+    "github_0b3cadc29066|github_0f0ad13016b5",
+    "github_0ef43bd1056a|github_0f0ad13016b5",
+    "youtube_0210d68d4ffd|youtube_0578a94de027",
+    "youtube_0210d68d4ffd|youtube_05d4463ca43a",
+    "youtube_02c2e52c14b6|youtube_0578a94de027"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.553398,
+    "github_02d7c9170a98": 0.516447,
+    "github_0b3cadc29066": 0.565217,
+    "github_0ef43bd1056a": 0.54717,
+    "github_0f0ad13016b5": 0.488934,
+    "youtube_0210d68d4ffd": 0.716667,
+    "youtube_02c2e52c14b6": 0.605263,
+    "youtube_056cf0e4fe95": 0.532847,
+    "youtube_0578a94de027": 0.590308,
+    "youtube_05d4463ca43a": 0.61326
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.716667,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.716667 (pivot=youtube_0210d68d4ffd, partners=9) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-19",
+   "source_intent_id": "INT-RETURNS-PROCESSING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.135922,
+    "github_02d7c9170a98": 0.055921,
+    "youtube_0210d68d4ffd": 0.233333,
+    "youtube_02c2e52c14b6": 0.315789
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_02c2e52c14b6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-20",
+   "source_intent_id": "INT-RETURNS-PROCESSING"
+  },
+  {
+   "documents_considered": [
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "github_0ef43bd1056a",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|github_0ef43bd1056a": 0.150943,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_0b3cadc29066|github_0ef43bd1056a": 0.198113,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "github_0ef43bd1056a|youtube_0210d68d4ffd": 0.133333,
+    "github_0ef43bd1056a|youtube_02c2e52c14b6": 0.052632,
+    "github_0ef43bd1056a|youtube_056cf0e4fe95": 0.116788,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_02d7c9170a98": 0.351974,
+    "github_0b3cadc29066": 0.360248,
+    "github_0ef43bd1056a": 0.330189,
+    "youtube_0210d68d4ffd": 0.433333,
+    "youtube_02c2e52c14b6": 0.342105,
+    "youtube_056cf0e4fe95": 0.343066
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.433333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.433333 (pivot=youtube_0210d68d4ffd, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-21",
+   "source_intent_id": "INT-SHIFT-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_02d7c9170a98": 0.269737,
+    "github_0b3cadc29066": 0.263975,
+    "youtube_0210d68d4ffd": 0.266667,
+    "youtube_02c2e52c14b6": 0.315789
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_02c2e52c14b6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-22",
+   "source_intent_id": "INT-SHIFT-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "hackernews_20eef8e75a04",
+    "hackernews_25723a63bc76",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 15,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|hackernews_20eef8e75a04": 0.184466,
+    "github_005ef47f4e19|hackernews_25723a63bc76": 0.067961,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|hackernews_20eef8e75a04": 0.099476,
+    "github_02d7c9170a98|hackernews_25723a63bc76": 0.167883,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "hackernews_20eef8e75a04|hackernews_25723a63bc76": 0.189781,
+    "hackernews_20eef8e75a04|youtube_0210d68d4ffd": 0.183333,
+    "hackernews_20eef8e75a04|youtube_02c2e52c14b6": 0.131579,
+    "hackernews_25723a63bc76|youtube_0210d68d4ffd": 0.1,
+    "hackernews_25723a63bc76|youtube_02c2e52c14b6": 0.078947,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 15,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.300971,
+    "github_02d7c9170a98": 0.171053,
+    "hackernews_20eef8e75a04": 0.329843,
+    "hackernews_25723a63bc76": 0.364964,
+    "youtube_0210d68d4ffd": 0.383333,
+    "youtube_02c2e52c14b6": 0.394737
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.394737,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.394737 (pivot=youtube_02c2e52c14b6, partners=5) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-23",
+   "source_intent_id": "INT-SOCIAL-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "hackernews_20eef8e75a04",
+    "hackernews_25723a63bc76",
+    "youtube_0210d68d4ffd"
+   ],
+   "platforms_present": [
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 3,
+   "pairwise_O_values": {
+    "hackernews_20eef8e75a04|hackernews_25723a63bc76": 0.189781,
+    "hackernews_20eef8e75a04|youtube_0210d68d4ffd": 0.183333,
+    "hackernews_25723a63bc76|youtube_0210d68d4ffd": 0.1
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 3,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "hackernews_20eef8e75a04": 0.17801,
+    "hackernews_25723a63bc76": 0.211679,
+    "youtube_0210d68d4ffd": 0.233333
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.233333,
+   "H3_selected": false,
+   "selection_reason": "max_O_agg=0.233333 (pivot=youtube_0210d68d4ffd, partners=2) < theta_O_agg=0.2528735632 -> NOT_SELECTED",
+   "control_id": "H3C-24",
+   "source_intent_id": "INT-SOCIAL-SCHEDULING"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "hackernews_0a974cc7b992",
+    "hackernews_15f4360a99bb",
+    "hackernews_25723a63bc76",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6",
+    "youtube_056cf0e4fe95"
+   ],
+   "platforms_present": [
+    "github",
+    "hackernews",
+    "youtube"
+   ],
+   "candidate_pairs": 36,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|hackernews_0a974cc7b992": 0.038835,
+    "github_005ef47f4e19|hackernews_15f4360a99bb": 0.116505,
+    "github_005ef47f4e19|hackernews_25723a63bc76": 0.067961,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_005ef47f4e19|youtube_056cf0e4fe95": 0.058252,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|hackernews_0a974cc7b992": 0.084967,
+    "github_02d7c9170a98|hackernews_15f4360a99bb": 0.108108,
+    "github_02d7c9170a98|hackernews_25723a63bc76": 0.167883,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_02d7c9170a98|youtube_056cf0e4fe95": 0.145985,
+    "github_0b3cadc29066|hackernews_0a974cc7b992": 0.156863,
+    "github_0b3cadc29066|hackernews_15f4360a99bb": 0.209459,
+    "github_0b3cadc29066|hackernews_25723a63bc76": 0.124088,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "github_0b3cadc29066|youtube_056cf0e4fe95": 0.153285,
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb": 0.263514,
+    "hackernews_0a974cc7b992|hackernews_25723a63bc76": 0.131387,
+    "hackernews_0a974cc7b992|youtube_0210d68d4ffd": 0.116667,
+    "hackernews_0a974cc7b992|youtube_02c2e52c14b6": 0.078947,
+    "hackernews_0a974cc7b992|youtube_056cf0e4fe95": 0.116788,
+    "hackernews_15f4360a99bb|hackernews_25723a63bc76": 0.175182,
+    "hackernews_15f4360a99bb|youtube_0210d68d4ffd": 0.166667,
+    "hackernews_15f4360a99bb|youtube_02c2e52c14b6": 0.131579,
+    "hackernews_15f4360a99bb|youtube_056cf0e4fe95": 0.094891,
+    "hackernews_25723a63bc76|youtube_0210d68d4ffd": 0.1,
+    "hackernews_25723a63bc76|youtube_02c2e52c14b6": 0.078947,
+    "hackernews_25723a63bc76|youtube_056cf0e4fe95": 0.138686,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263,
+    "youtube_0210d68d4ffd|youtube_056cf0e4fe95": 0.183333,
+    "youtube_02c2e52c14b6|youtube_056cf0e4fe95": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 1,
+   "pairs_rejected": 35,
+   "pairs_passing_list": [
+    "hackernews_0a974cc7b992|hackernews_15f4360a99bb"
+   ],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.417476,
+    "github_02d7c9170a98": 0.358553,
+    "github_0b3cadc29066": 0.39441,
+    "hackernews_0a974cc7b992": 0.424837,
+    "hackernews_15f4360a99bb": 0.52027,
+    "hackernews_25723a63bc76": 0.445255,
+    "youtube_0210d68d4ffd": 0.583333,
+    "youtube_02c2e52c14b6": 0.394737,
+    "youtube_056cf0e4fe95": 0.416058
+   },
+   "best_pivot": "youtube_0210d68d4ffd",
+   "max_O_agg": 0.583333,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.583333 (pivot=youtube_0210d68d4ffd, partners=8) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-25",
+   "source_intent_id": "INT-SUPPORT-TICKETS"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 6,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 6,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.135922,
+    "github_02d7c9170a98": 0.055921,
+    "youtube_0210d68d4ffd": 0.233333,
+    "youtube_02c2e52c14b6": 0.315789
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.315789,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.315789 (pivot=youtube_02c2e52c14b6, partners=3) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-26",
+   "source_intent_id": "INT-VENDOR-COMPARISON"
+  },
+  {
+   "documents_considered": [
+    "github_005ef47f4e19",
+    "github_02d7c9170a98",
+    "github_0b3cadc29066",
+    "youtube_0210d68d4ffd",
+    "youtube_02c2e52c14b6"
+   ],
+   "platforms_present": [
+    "github",
+    "youtube"
+   ],
+   "candidate_pairs": 10,
+   "pairwise_O_values": {
+    "github_005ef47f4e19|github_02d7c9170a98": 0.058252,
+    "github_005ef47f4e19|github_0b3cadc29066": 0.174757,
+    "github_005ef47f4e19|youtube_0210d68d4ffd": 0.1,
+    "github_005ef47f4e19|youtube_02c2e52c14b6": 0.052632,
+    "github_02d7c9170a98|github_0b3cadc29066": 0.246711,
+    "github_02d7c9170a98|youtube_0210d68d4ffd": 0.083333,
+    "github_02d7c9170a98|youtube_02c2e52c14b6": 0.184211,
+    "github_0b3cadc29066|youtube_0210d68d4ffd": 0.166667,
+    "github_0b3cadc29066|youtube_02c2e52c14b6": 0.131579,
+    "youtube_0210d68d4ffd|youtube_02c2e52c14b6": 0.105263
+   },
+   "threshold": 0.2528735632,
+   "pairs_passing": 0,
+   "pairs_rejected": 10,
+   "pairs_passing_list": [],
+   "per_pivot_O_agg": {
+    "github_005ef47f4e19": 0.281553,
+    "github_02d7c9170a98": 0.282895,
+    "github_0b3cadc29066": 0.310559,
+    "youtube_0210d68d4ffd": 0.35,
+    "youtube_02c2e52c14b6": 0.368421
+   },
+   "best_pivot": "youtube_02c2e52c14b6",
+   "max_O_agg": 0.368421,
+   "H3_selected": true,
+   "selection_reason": "max_O_agg=0.368421 (pivot=youtube_02c2e52c14b6, partners=4) >= theta_O_agg=0.2528735632 -> SELECTED",
+   "control_id": "H3C-27",
+   "source_intent_id": "INT-VENDOR-COMPARISON"
+  }
+ ]
+}

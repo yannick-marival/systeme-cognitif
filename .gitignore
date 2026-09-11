@@ -1,0 +1,55 @@
+﻿
+# ------------------------------------------------------------
+# Secrets
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ------------------------------------------------------------
+# Real / runtime data
+# ------------------------------------------------------------
+opportunity_imports/search.json
+opportunity_imports/marketplace.json
+opportunity_imports/community.json
+opportunity_imports/raw/
+opportunity_data/
+demand_only_runs/
+logs/
+evidence/
+kernel-journal.json
+kernel-journal.json.tmp
+*.lock
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# ------------------------------------------------------------
+# OS / editor
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+
+# Raw acquisition artifacts - local only
+opportunity_imports/raw/
+benchmark/_harvest_raw.json
+benchmark/_p22_harvest.json
+benchmark/_p23_harvest.json
+benchmark/phase39_corpus/phase39_raw_collection.json
+
+
+# Memory runtime - only deterministic test corpus is versioned
+memory/*
+!memory/articles.json
+

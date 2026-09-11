@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "systeme-cognitif/benchmark/annotation_schema.json",
+  "title": "Relevance benchmark annotation record",
+  "description": "One annotated (problem_statement, source) pair. Annotation is the GROUND TRUTH and must be produced before any algorithm is run on the pair -- see `blind`. Language: English only, because every real problem_statement and every collected source in this project is English; a French benchmark would measure UNASSESSABLE_NO_COMMON_VOCABULARY instead of relevance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "split", "family", "provenance",
+    "problem_statement", "source",
+    "label", "annotator", "annotator_confidence", "annotated_at", "rationale",
+    "blind"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^bench_(dev|val)_[0-9]{3}$",
+      "description": "bench_dev_001 .. bench_dev_100, bench_val_001 .. bench_val_050"
+    },
+    "split": {
+      "enum": ["dev", "validation"],
+      "description": "`validation` records must NOT be inspected while tuning anything. Held out."
+    },
+    "family": {
+      "enum": ["TP_SHORT", "TP_LONG", "TP_BURIED", "TN_LEXICAL", "TN_KITCHEN_SINK", "AMBIGUOUS"],
+      "description": "Which failure mode this case attacks. Declared at construction, never revised after scoring."
+    },
+    "provenance": {
+      "enum": ["real_corpus", "synthetic_from_real", "synthetic"],
+      "description": "real_corpus = text taken verbatim from memory/*.json or a real collection. synthetic_from_real = a real document deliberately lengthened/truncated, original id kept in source.derived_from. synthetic = written for the benchmark. Evidence strength differs sharply between these; metrics MUST be reported per provenance as well as overall."
+    },
+
+    "problem_statement": {
+      "type": "string",
+      "minLength": 20,
+      "description": "The reference text, in the same shape the pipeline produces: one extractive sentence, English."
+    },
+    "problem_statement_origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["pipeline", "authored"] },
+        "opportunity_id": { "type": "string" },
+        "source_article_id": { "type": "string" }
+      },
+      "description": "`pipeline` means it was produced by opportunity_validation from a real cluster. Prefer it: an authored statement can be unconsciously shaped to suit one algorithm."
+    },
+
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "text"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "text": { "type": "string" },
+        "url": { "type": "string" },
+        "platform": { "type": "string" },
+        "date": { "type": "string" },
+        "derived_from": {
+          "type": "string",
+          "description": "Required when provenance = synthetic_from_real: the id of the untouched original."
+        }
+      }
+    },
+
+    "label": {
+      "enum": ["relevant", "not_relevant", "ambiguous"],
+      "description": "Does this source speak about THIS problem? Not: is it good evidence. Relevance is a filter, never a proof -- that distinction is the whole architecture."
+    },
+    "relevance_type": {
+      "enum": ["direct", "supporting", "contextual", null],
+      "description": "Only when label = relevant. direct = states the problem; supporting = states a fact about it (a price, a workaround); contextual = same domain, weaker link. v1 collapses direct+supporting into `relevant`; `contextual` is kept separate because counting it as relevant inflates recall for both engines equally and hides the real difference."
+    },
+
+    "opportunity_relevant": {
+      "type": "boolean",
+      "description": "Does the source carry a commercial/pain/need signal, not merely topical overlap? Anchored on the project's existing taxonomy rather than a new subjective axis. Feeds Opportunity Recall."
+    },
+    "opportunity_signal": {
+      "enum": ["COMMERCIALE", "DOULEUR", "BESOIN", null],
+      "description": "Which of evidence_engine.classify_evidence_type()'s strong categories applies. AUTOMATISATION / BUSINESS / ASSOCIEE are NOT strong signals and map to opportunity_relevant = false."
+    },
+
+    "gold_sentence": {
+      "type": ["string", "null"],
+      "description": "For a relevant source: the single sentence that justifies relevance, VERBATIM. Null when relevance comes from the document as a whole and no single sentence carries it -- that case is itself a measurement, because Option D can only ever see one sentence at a time."
+    },
+    "gold_sentence_verbatim_checked": {
+      "type": "boolean",
+      "description": "Must be true before the record is usable. Enforced mechanically, same discipline as research_engine.assert_verbatim()."
+    },
+
+    "annotator": {
+      "type": "string",
+      "description": "Who labelled it. `claude` and `user` must be distinguishable: a benchmark authored and labelled by the same agent whose correction it judges is weak evidence, and the report must be able to split results by annotator."
+    },
+    "annotator_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "annotated_at": { "type": "string", "format": "date-time" },
+    "rationale": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Why this label, in one sentence. Written before any score is computed. This is what makes a disputed case auditable instead of arbitrary."
+    },
+    "notes": { "type": "string" },
+
+    "blind": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["labelled_before_scoring", "label_commit_sha256"],
+      "properties": {
+        "labelled_before_scoring": {
+          "type": "boolean",
+          "description": "Claimed only. The hash below is what actually proves it."
+        },
+        "label_commit_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "SHA-256 of the canonical JSON of {id, label, relevance_type, opportunity_relevant, gold_sentence}, written to benchmark/label_commit.txt BEFORE the first scoring run. Any later edit to a label changes the hash and is detectable. This is the only mechanism here that makes 'annotated before looking' verifiable rather than asserted."
+        }
+      }
+    },
+
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Written ONLY by the scoring run, never by the annotator. Present in results files, absent from the annotation files.",
+      "properties": {
+        "jaccard_score": { "type": "number" },
+        "jaccard_shared": { "type": "integer" },
+        "jaccard_decision": { "type": "boolean" },
+        "coverage_score": { "type": "number" },
+        "coverage_shared": { "type": "integer" },
+        "coverage_best_sentence": { "type": "string" },
+        "option_d_decision": { "type": "boolean" },
+        "gold_sentence_matched": {
+          "type": ["boolean", "null"],
+          "description": "Did Option D's best sentence equal the annotated gold_sentence? Tests the MECHANISM, not just the outcome: Option D can be right for the wrong reason, and this is what detects it."
+        }
+      }
+    }
+  }
+}

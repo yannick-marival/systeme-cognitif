@@ -1,0 +1,32 @@
+{
+  "hackernews": [
+    "OK",
+    8,
+    0.7,
+    ""
+  ],
+  "github": [
+    "ECHEC",
+    0,
+    10.3,
+    "request to https://api.github.com/search/issues?q=is"
+  ],
+  "reddit": [
+    "ECHEC",
+    0,
+    0.5,
+    "request to https://www.reddit.com/r/smallbusiness/ne"
+  ],
+  "youtube": [
+    "OK",
+    15,
+    0.6,
+    ""
+  ],
+  "meta_ad_library": [
+    "ECHEC",
+    0,
+    0.0,
+    "no Meta Ad Library access token -- set META_AD_LIBRA"
+  ]
+}

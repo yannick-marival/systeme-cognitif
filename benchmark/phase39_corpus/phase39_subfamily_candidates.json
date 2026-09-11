@@ -1,0 +1,444 @@
+[
+ {
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "docs": [
+   "github_02d7c9170a98",
+   "github_49417f71277d",
+   "youtube_357e96dbe5bf",
+   "youtube_59f6026744cd",
+   "youtube_b02c7c6ea5a2",
+   "youtube_b7659586a5ea"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.25
+ },
+ {
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "docs": [
+   "github_2bfc9039fc3f",
+   "youtube_581e6eeb2c31",
+   "youtube_80e64131d55c"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.179487
+ },
+ {
+  "intent_id": "INT-CONTRACT-REVIEW",
+  "docs": [
+   "github_3120a485abd1",
+   "github_e06d0e3c6b9c",
+   "youtube_6d4dea29952d",
+   "youtube_ff3c3355e74b"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.23125
+ },
+ {
+  "intent_id": "INT-CUSTOMER-FEEDBACK",
+  "docs": [
+   "github_4229dc8c0cfe",
+   "youtube_1ddb0e2ed970",
+   "youtube_372cee758a81",
+   "youtube_615b6a4c8a38",
+   "youtube_8d52cd8a0729",
+   "youtube_91d6bc531386",
+   "youtube_e9cdbace59ae"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 7,
+  "max_pairwise_O": 0.241379
+ },
+ {
+  "intent_id": "INT-DATA-BACKUP",
+  "docs": [
+   "github_2563391230d8",
+   "github_3e1ae582f225",
+   "youtube_11c496a405a0",
+   "youtube_1e33e73e7f29",
+   "youtube_c177ba6da794",
+   "youtube_e5988a43ac57"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.252427
+ },
+ {
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "docs": [
+   "github_2c5a17d38b8a",
+   "youtube_02c2e52c14b6",
+   "youtube_0da5a93639ae",
+   "youtube_161d03c3bead",
+   "youtube_9dd9dea58804",
+   "youtube_e14746cb69bd"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.236842
+ },
+ {
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "docs": [
+   "github_4a86acbf1538",
+   "youtube_4ae1ef3dc971",
+   "youtube_f5d4a7e1c25f"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.238636
+ },
+ {
+  "intent_id": "INT-DOCUMENT-VERSIONING",
+  "docs": [
+   "github_50f2b9dc1697",
+   "github_e4eb61cbed22",
+   "youtube_ab4863d50d3e"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.239669
+ },
+ {
+  "intent_id": "INT-INVENTORY-TRACKING",
+  "docs": [
+   "github_2943bcc22d15",
+   "github_42fa4563c10d",
+   "github_b6a0df809822",
+   "github_ccc885f46c7f",
+   "hackernews_25723a63bc76",
+   "youtube_1c0945d83c4d"
+  ],
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.19708
+ },
+ {
+  "intent_id": "INT-INVENTORY-TRACKING",
+  "docs": [
+   "github_358bcf1d1aaf",
+   "youtube_af0d4bf3b584",
+   "youtube_de8399451d13"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.244444
+ },
+ {
+  "intent_id": "INT-INVOICE-CHASING",
+  "docs": [
+   "github_e80e610e8ee8",
+   "youtube_185afed012da",
+   "youtube_7ccf302efaf8"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.25
+ },
+ {
+  "intent_id": "INT-MEETING-NOTES",
+  "docs": [
+   "github_3c89c08af1c1",
+   "github_7f2bcfa103ce",
+   "github_c3d16817d882",
+   "github_e847d3d7ab33",
+   "youtube_0210d68d4ffd",
+   "youtube_1189d59b857e",
+   "youtube_6ad28131649c"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 7,
+  "max_pairwise_O": 0.216667
+ },
+ {
+  "intent_id": "INT-MEETING-NOTES",
+  "docs": [
+   "github_55437a4097bd",
+   "youtube_5c505da6b550",
+   "youtube_9934e90281db",
+   "youtube_b3b6330efc49"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.25
+ },
+ {
+  "intent_id": "INT-ONBOARDING-DOCS",
+  "docs": [
+   "github_2fdb9f77bd55",
+   "github_35e7f763cbae",
+   "github_930d45b24952",
+   "github_b50beef121ca",
+   "github_cd23d443cc88",
+   "youtube_4480222c2467",
+   "youtube_46241615422f",
+   "youtube_70dac8ac3813",
+   "youtube_b2d7f6f057a5"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 9,
+  "max_pairwise_O": 0.217391
+ },
+ {
+  "intent_id": "INT-ONBOARDING-DOCS",
+  "docs": [
+   "github_7ca2e838f734",
+   "youtube_5be47b3f1a75",
+   "youtube_b85b7fdd2ac6",
+   "youtube_f1a021ef7513"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.25
+ },
+ {
+  "intent_id": "INT-PASSWORD-SHARING",
+  "docs": [
+   "hackernews_9588a395147a",
+   "youtube_120e7ecbf099",
+   "youtube_3e4b94d1dd64",
+   "youtube_feb99576b3ff"
+  ],
+  "platforms": [
+   "hackernews",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.236559
+ },
+ {
+  "intent_id": "INT-RESUME-SCREENING",
+  "docs": [
+   "github_1483a374bf64",
+   "github_3bd58c6e2b34",
+   "github_59edbf434ea9",
+   "github_603ee1a8514a",
+   "github_81102b41d1d5",
+   "github_f56ef86f638b",
+   "github_fe505796a4e8",
+   "youtube_142935f0b372"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 8,
+  "max_pairwise_O": 0.248485
+ },
+ {
+  "intent_id": "INT-RESUME-SCREENING",
+  "docs": [
+   "github_eb450899417b",
+   "youtube_8144a5192bd5",
+   "youtube_92780cabc371",
+   "youtube_964fc3c183a1",
+   "youtube_97aa40f3f22d"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 5,
+  "max_pairwise_O": 0.243243
+ },
+ {
+  "intent_id": "INT-RETURNS-PROCESSING",
+  "docs": [
+   "github_2f38516960a0",
+   "github_4a7c186d54ce",
+   "github_b6dce2e66933",
+   "github_b9c53b824f81",
+   "youtube_1bdb7a89d09c",
+   "youtube_6c9322d64656",
+   "youtube_98923858a1b0",
+   "youtube_a7502f8dd91f",
+   "youtube_b68cf5a8f63a",
+   "youtube_f91284e2b22d"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 10,
+  "max_pairwise_O": 0.235772
+ },
+ {
+  "intent_id": "INT-RETURNS-PROCESSING",
+  "docs": [
+   "github_5998c54ffd75",
+   "github_c9d69a583e88",
+   "youtube_11ef56bd1f23",
+   "youtube_e2ddcf7c9041"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.164179
+ },
+ {
+  "intent_id": "INT-SHIFT-SCHEDULING",
+  "docs": [
+   "github_005ef47f4e19",
+   "github_656335faaccf",
+   "github_8c64c74e8060",
+   "youtube_23e0b265ef82",
+   "youtube_3f52e84583d3",
+   "youtube_d563116128f0"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.241379
+ },
+ {
+  "intent_id": "INT-SHIFT-SCHEDULING",
+  "docs": [
+   "github_81ed873fae6e",
+   "github_9dd89809afff",
+   "youtube_2b429a7dab85",
+   "youtube_4f952dc5e67e"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.205128
+ },
+ {
+  "intent_id": "INT-SOCIAL-SCHEDULING",
+  "docs": [
+   "github_0b3cadc29066",
+   "github_7efd9d9f9bc9",
+   "github_dee99d0ed69c",
+   "hackernews_0a974cc7b992",
+   "hackernews_5666128a11f2",
+   "youtube_c73d21566ca9"
+  ],
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "n": 6,
+  "max_pairwise_O": 0.224
+ },
+ {
+  "intent_id": "INT-SOCIAL-SCHEDULING",
+  "docs": [
+   "hackernews_15f4360a99bb",
+   "hackernews_daf92c6fb5d3",
+   "youtube_1fa605be1c32"
+  ],
+  "platforms": [
+   "hackernews",
+   "youtube"
+  ],
+  "n": 3,
+  "max_pairwise_O": 0.234375
+ },
+ {
+  "intent_id": "INT-SUPPORT-TICKETS",
+  "docs": [
+   "github_8b53eea31790",
+   "github_942474526bc0",
+   "github_ad3a1a0abd26",
+   "github_cf4ec82c5c9f",
+   "github_fa172587c70c",
+   "hackernews_20eef8e75a04",
+   "youtube_0578a94de027",
+   "youtube_724d43bb7766",
+   "youtube_d8959d9716fb"
+  ],
+  "platforms": [
+   "github",
+   "hackernews",
+   "youtube"
+  ],
+  "n": 9,
+  "max_pairwise_O": 0.25
+ },
+ {
+  "intent_id": "INT-VENDOR-COMPARISON",
+  "docs": [
+   "github_2cdabd9c2b79",
+   "github_7210f216a79f",
+   "youtube_1df559d29eb4",
+   "youtube_2edbfef63e3b"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 4,
+  "max_pairwise_O": 0.227273
+ },
+ {
+  "intent_id": "INT-VENDOR-COMPARISON",
+  "docs": [
+   "github_caf5442b953c",
+   "youtube_056cf0e4fe95",
+   "youtube_cd1fd03245cf",
+   "youtube_d2db0aa918b0",
+   "youtube_e1588a1aac6f"
+  ],
+  "platforms": [
+   "github",
+   "youtube"
+  ],
+  "n": 5,
+  "max_pairwise_O": 0.210526
+ }
+]
