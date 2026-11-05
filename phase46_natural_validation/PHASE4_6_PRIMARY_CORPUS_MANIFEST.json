@@ -24,5 +24,16 @@
   "known_confounds": {
     "language_shift": "Holdout 4.4.5 was French synthetic; corpus 4.6 is predominantly English natural",
     "data_source_shift": "Holdout 4.4.5 was hand-crafted synthetic; corpus 4.6 is real community text"
-  }
+  },
+  "protocol_deviations": [
+    {
+      "deviation_type": "PLATFORM_REDUCTION",
+      "planned": "Three independent platforms (HackerNews, GitHub, Reddit)",
+      "actual": "Two platforms only (HackerNews, GitHub)",
+      "reason": "Reddit API returned 403 Forbidden during collection",
+      "impact": "Reduced platform diversity, potential platform-specific bias undetected",
+      "date": "2026-11-05"
+    }
+  ],
+  "claim_scope": "TWO_PLATFORM_DEVELOPER_ECOSYSTEM_ONLY"
 }

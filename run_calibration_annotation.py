@@ -28,6 +28,7 @@ CORPUS_FILE = CORPUS_DIR / "calibration_corpus_100.jsonl"
 
 PROGRESS_FILE = CORPUS_DIR / "calibration_annotation_progress.json"
 GOLD_FILE = CORPUS_DIR / "calibration_gold_standard.jsonl"
+SEQUENCE_FILE = CORPUS_DIR / "calibration_annotation_sequence.json"
 
 VALID_LABELS = {"PROPOSAL", "NO_PROPOSAL", "LOW_CONFIDENCE"}
 VALID_COMMANDS = {"SKIP", "QUIT", "STATUS"}
@@ -45,6 +46,11 @@ def verify_corpus_exists():
     print(f"Calibration corpus found: {CORPUS_FILE.name}")
 
 
+def sha256_text(text: str) -> str:
+    """Compute SHA-256 hash of text."""
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def load_corpus():
     """Load corpus records from JSONL."""
     records = []
@@ -52,6 +58,51 @@ def load_corpus():
         for line in f:
             records.append(json.loads(line))
     return records
+
+
+def create_interleaved_sequence(records):
+    """Create deterministic interleaved presentation order using SHA-256.
+
+    Returns: List of (index, record_id) sorted by hash to mix platforms.
+    """
+    sequence = []
+    for idx, record in enumerate(records):
+        # Hash record_id with salt for deterministic ordering
+        record_id = record["id"]
+        hash_key = sha256_text(f"CALIBRATION_ANNOTATION_V1:{record_id}")
+        sequence.append((hash_key, idx, record_id))
+
+    # Sort by hash to interleave platforms
+    sequence.sort(key=lambda x: x[0])
+
+    # Return (index, record_id) pairs
+    return [(idx, rid) for _, idx, rid in sequence]
+
+
+def load_or_create_sequence(records):
+    """Load existing sequence or create new one."""
+    if SEQUENCE_FILE.exists():
+        seq_data = json.load(open(SEQUENCE_FILE, "r", encoding="utf-8"))
+        print(f"Loaded existing annotation sequence: {len(seq_data['sequence'])} records")
+        return seq_data["sequence"]
+
+    # Create new sequence
+    sequence = create_interleaved_sequence(records)
+
+    # Save sequence
+    seq_data = {
+        "created_at": "2026-11-05",
+        "method": "SHA256_DETERMINISTIC_INTERLEAVING",
+        "salt": "CALIBRATION_ANNOTATION_V1",
+        "sequence": sequence
+    }
+    SEQUENCE_FILE.write_text(
+        json.dumps(seq_data, indent=2, ensure_ascii=False),
+        encoding="utf-8"
+    )
+
+    print(f"Created deterministic annotation sequence: {len(sequence)} records")
+    return sequence
 
 
 def load_progress():
@@ -96,14 +147,18 @@ def check_completion_criteria(counts):
     return False, None
 
 
-def display_record(record, index, total):
-    """Display one record in raw text format."""
+def display_record(record, sequence_num, total):
+    """Display one record in blinded format (no platform/date).
+
+    Args:
+        record: The record to display
+        sequence_num: Sequence number (1-indexed for display)
+        total: Total number of records
+    """
     print("\n" + "=" * 80)
-    print(f"RECORD {index + 1}/{total}")
+    print(f"RECORD {sequence_num}/{total}")
     print("=" * 80)
-    print(f"Platform: {record.get('platform', 'unknown')}")
-    print(f"Date:     {record.get('date', 'unknown')}")
-    print(f"ID:       {record['id']}")
+    # Platform and date are HIDDEN to avoid annotation bias
     print("-" * 80)
 
     title = record.get("title", "").strip()
@@ -162,7 +217,7 @@ def show_status(progress, total):
 
 
 def annotate_corpus():
-    """Main annotation loop with early stopping."""
+    """Main annotation loop with early stopping and interleaved presentation."""
     print("\nCALIBRATION BLINDED ANNOTATION TOOL")
     print("=" * 80)
 
@@ -171,14 +226,21 @@ def annotate_corpus():
     records = load_corpus()
     progress = load_progress()
 
+    # Load or create deterministic interleaved sequence
+    sequence = load_or_create_sequence(records)
+
+    # Build index lookup
+    records_by_id = {r["id"]: r for r in records}
+
     print(f"\nLoaded {len(records)} records")
     print(f"Found {len(progress)} previous annotations")
     print(f"Target: Up to {MAX_PER_CLASS} examples per class")
+    print(f"Presentation order: deterministic interleaved (platforms mixed)")
 
     show_status(progress, len(records))
 
-    for index, record in enumerate(records):
-        record_id = record["id"]
+    for seq_num, (corpus_idx, record_id) in enumerate(sequence, start=1):
+        record = records_by_id[record_id]
 
         # Skip if already annotated (not skipped)
         if record_id in progress and progress[record_id] != "SKIPPED":
@@ -192,7 +254,7 @@ def annotate_corpus():
             print("Stopping annotation (target reached)")
             return True
 
-        display_record(record, index, len(records))
+        display_record(record, seq_num, len(records))
 
         label = get_label()
 
@@ -206,7 +268,7 @@ def annotate_corpus():
         elif label == "STATUS":
             show_status(progress, len(records))
             # Re-display current record after status
-            display_record(record, index, len(records))
+            display_record(record, seq_num, len(records))
             label = get_label()
             if label == "QUIT":
                 save_progress(progress)
@@ -243,7 +305,7 @@ def arbitrate_low_confidence(records, progress):
 
     records_by_id = {r["id"]: r for r in records}
 
-    for i, record_id in enumerate(low_conf_ids):
+    for i, record_id in enumerate(low_conf_ids, start=1):
         record = records_by_id[record_id]
 
         display_record(record, i, len(low_conf_ids))
@@ -267,7 +329,7 @@ def arbitrate_low_confidence(records, progress):
 
 
 def generate_gold_standard(records, progress):
-    """Generate frozen gold standard file."""
+    """Generate frozen gold standard file with full text and SHA-256."""
     print("\n" + "=" * 80)
     print("GENERATING CALIBRATION GOLD STANDARD")
     print("=" * 80)
@@ -294,7 +356,7 @@ def generate_gold_standard(records, progress):
             print("Gold standard generation cancelled.")
             return None
 
-    # Build gold standard
+    # Build gold standard with FULL TEXT and SHA-256
     records_by_id = {r["id"]: r for r in records}
     gold_records = []
 
@@ -304,12 +366,18 @@ def generate_gold_standard(records, progress):
 
         record = records_by_id[record_id]
 
+        # Reconstruct exact annotation text shown to annotator
+        title = record.get("title", "").strip()
+        text = record.get("text", "").strip()
+
+        # FULL TEXT stored, never truncated
         gold_entry = {
             "record_id": record_id,
             "platform": record.get("platform", "unknown"),
             "date": record.get("date", "unknown"),
-            "title": record.get("title", "")[:200],  # Truncate for readability
-            "text": record.get("text", "")[:500],    # Truncate for readability
+            "title": title,  # FULL title
+            "text": text,    # FULL text
+            "annotation_text_sha256": sha256_text(f"{title}\n{text}"),  # SHA-256 of exact annotation text
             "gold_label": label
         }
         gold_records.append(gold_entry)
@@ -326,6 +394,8 @@ def generate_gold_standard(records, progress):
     print(f"Records: {len(gold_records)}")
     print(f"  PROPOSAL: {counts['PROPOSAL']}")
     print(f"  NO_PROPOSAL: {counts['NO_PROPOSAL']}")
+    print(f"Full text stored (never truncated)")
+    print(f"Each record includes annotation_text_sha256 for verification")
     print(f"SHA-256: {gold_hash}")
 
     return gold_hash
