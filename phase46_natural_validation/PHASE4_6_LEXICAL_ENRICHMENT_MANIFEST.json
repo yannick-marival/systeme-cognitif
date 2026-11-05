@@ -1,0 +1,45 @@
+{
+  "corpus_id": "PHASE4_6_LEXICAL_ENRICHMENT_V1",
+  "corpus_sha256": "bba0f0e9082b30e7730ac2d22569e47f595bd88cb5d8253edebb0c7ecb97e794",
+  "collection_plan": "PHASE4_6_B2_NATURAL_COLLECTION_QUERY_PLAN_V1",
+  "collection_plan_sha256": "996703cc9879914e8133a6badb51f06b0df222b15db2ff7080051f537caa0351",
+  "collector_manifest": "PHASE4_6_B3_EXACT_COLLECTOR_EXECUTION_INTERFACES",
+  "collector_manifest_sha256": "bf4cc789a0d22cbdca421544650c68ef7713e0c76c37a518c4e06548cc258ecd",
+  "record_count": 40,
+  "platforms": {
+    "hackernews": 20,
+    "github": 20
+  },
+  "queries": [
+    "email",
+    "calendar",
+    "browser",
+    "music",
+    "shopping",
+    "maps"
+  ],
+  "selection_method": "deterministic_sha256_ordering",
+  "collected_at": "2026-11-05T19:02:19Z",
+  "collection_run_id": "phase46-20261105T190219Z-ffcdd04c",
+  "known_confounds": {
+    "language_shift": "Holdout 4.4.5 was French synthetic; corpus 4.6 is predominantly English natural",
+    "data_source_shift": "Holdout 4.4.5 was hand-crafted synthetic; corpus 4.6 is real community text",
+    "selection_bias": "Enrichment corpus is lexically biased toward explicit demand keywords; prevalence and metrics are not representative of neutral queries"
+  },
+  "lexical_terms": [
+    "need",
+    "want",
+    "looking for",
+    "request",
+    "wish",
+    "would like",
+    "missing",
+    "lack",
+    "require",
+    "hope for",
+    "search for",
+    "try to find"
+  ],
+  "enrichment_path_spec": "PHASE4_6_ENRICHMENT_PATH_PREREGISTRATION",
+  "enrichment_path_sha256": "9d09ba6b104b6b3709ae97138b521516379b13794082eb8488e874606a18cb55"
+}

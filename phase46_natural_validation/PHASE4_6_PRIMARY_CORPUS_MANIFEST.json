@@ -1,0 +1,28 @@
+{
+  "corpus_id": "PHASE4_6_PRIMARY_NATURAL_COMMUNITY_V1",
+  "corpus_sha256": "7a98c6ac0756944f8f7e383a4f5ea2a0e1130c574a4db3d5b90d9555fcb2fad6",
+  "collection_plan": "PHASE4_6_B2_NATURAL_COLLECTION_QUERY_PLAN_V1",
+  "collection_plan_sha256": "996703cc9879914e8133a6badb51f06b0df222b15db2ff7080051f537caa0351",
+  "collector_manifest": "PHASE4_6_B3_EXACT_COLLECTOR_EXECUTION_INTERFACES",
+  "collector_manifest_sha256": "bf4cc789a0d22cbdca421544650c68ef7713e0c76c37a518c4e06548cc258ecd",
+  "record_count": 120,
+  "platforms": {
+    "hackernews": 60,
+    "github": 60
+  },
+  "queries": [
+    "email",
+    "calendar",
+    "browser",
+    "music",
+    "shopping",
+    "maps"
+  ],
+  "selection_method": "deterministic_sha256_ordering",
+  "collected_at": "2026-11-05T19:01:53Z",
+  "collection_run_id": "phase46-20261105T190153Z-1df75b2d",
+  "known_confounds": {
+    "language_shift": "Holdout 4.4.5 was French synthetic; corpus 4.6 is predominantly English natural",
+    "data_source_shift": "Holdout 4.4.5 was hand-crafted synthetic; corpus 4.6 is real community text"
+  }
+}
