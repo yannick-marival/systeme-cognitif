@@ -6,6 +6,8 @@
 - Search interest, listing counts, seller counts, availability, reviews and
   text messages are observations or proxies, not sales, demand volume, supply
   volume or consumer population estimates.
+- eBay `created_listing_count` records are **cross-sectional listing-age buckets** from one current Browse API sample. They are subject to survivorship and ranking/top-K bias, are not historical supply snapshots, and are explicitly ineligible for temporal velocity or `TIMING_GAP` calculations.
+- Re-importing the exact same authorised capture is idempotent at the sensor→Kernel boundary. Existing Source/Observation identifiers are reused and no duplicate journal events are appended. New captures are still append-only.
 - Semantic intent and second-order demand mapping are proposals. The system
   preserves the original text and does not make an LLM an epistemic authority.
 - A GapCandidate is not proof that an opportunity exists. It can be false

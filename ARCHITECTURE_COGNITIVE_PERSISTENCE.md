@@ -308,4 +308,18 @@ Intégrités référentielles minimales :
   score de Decision.
 - La compatibilité avec les JSON historiques est une question de migration, non
   une permission de fabriquer provenance ou Relations.
+## 14. Import idempotent et persistance par lot
+
+La frontière d'import capteur → Kernel attribue à chaque capture exacte une
+empreinte déterministe d'ingestion. Une relance avec la même capture réutilise
+les `source_id` et `observation_id` existants et n'ajoute aucun événement au
+journal. Une capture réellement nouvelle (contenu, identifiant source, instant
+de capture ou classification différents) reste une nouvelle Observation.
+
+Pour les imports volumineux déjà validés, le Kernel peut différer l'écriture
+disque pendant un lot. Les événements sont ajoutés en mémoire selon les mêmes
+règles append-only puis le journal complet est persisté atomiquement une seule
+fois à la fin du lot. En cas d'exception, les seuls événements non persistés du
+lot sont annulés en mémoire ; aucun lot partiel n'est écrit. Cette optimisation
+ne modifie ni les objets épistémiques ni les règles de Decision.
 

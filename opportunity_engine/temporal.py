@@ -32,6 +32,10 @@ def summarize(measurements: list[dict], *, metric_name: str, window: WindowConfi
     """
     if len(measurements) < 2:
         raise TemporalError("at least two measurements are required for velocity")
+    if any(item.get("time_series_eligible") is False for item in measurements if isinstance(item, dict)):
+        raise TemporalError("cross-sectional measurements are not eligible for temporal velocity")
+    if any(item.get("temporal_role") == "CROSS_SECTIONAL_LISTING_AGE_BUCKET" for item in measurements if isinstance(item, dict)):
+        raise TemporalError("listing-age buckets from one snapshot are not a historical time series")
     required = {"timestamp", "value", "unit", "method", "source", "directness"}
     if any(required - set(item) for item in measurements):
         raise TemporalError("each measurement needs timestamp, value, unit, method, source and directness")

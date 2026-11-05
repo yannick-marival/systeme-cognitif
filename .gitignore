@@ -1,7 +1,9 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+first_real_discovery_runs/
 logs/*.log
+opportunity_imports/.marketplace-write.lock
 .env
 
 # Raw, uncurated scrapes of external content (GitHub issues, HN posts, video
@@ -12,3 +14,36 @@ benchmark/_harvest_raw.json
 benchmark/_p22_harvest.json
 benchmark/_p22_status.json
 benchmark/_p23_harvest.json
+
+# Reliability gate writes transient replay reports only; baselines under
+# reliability/baselines contain hashes/fingerprints, never raw datasets.
+reliability_runs/
+
+# Real authorised exports must never be committed.
+opportunity_imports/search.json
+opportunity_imports/marketplace.json
+opportunity_imports/community.json
+
+# Runtime experiment bookkeeping and second-market raw exports
+experiment_registry/*.jsonl
+second_market_pilot/*/opportunity_imports/
+second_market_pilot/*/runs/
+test_ready_dossiers/runtime/
+
+# Market-scoped TEST_READY runtime ledgers
+experiment_registry/runtime/
+.env.*
+candidate_investigation_runs/
+controlled_promotion_runs/
+controlled_recollection_runs/
+demand_only_runs/
+evidence_accumulation_readiness_runs/
+evidence_accumulation_runs/
+model_review_runs/
+semantic_provider_live_runs/
+semantic_provider_dry_runs/
+semantic_provider_revalidations/
+semantic_shadow_runs/
+Dockerfile.backup-*
+compose.yaml.backup-*
+.dockerignore.backup-*

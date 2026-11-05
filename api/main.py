@@ -22,8 +22,10 @@ from agents.opportunity_object import explain
 from agents.ranking_engine import BAND_ORDER
 from agents.source_reputation import base_quality, effective_quality, load_reputation
 from api import store
+from api.ebay_account_deletion import router as ebay_account_deletion_router
 
 app = FastAPI(title="Systeme Cognitif - Opportunity API")
+app.include_router(ebay_account_deletion_router)
 
 STATIC_DIR = Path(__file__).parent.parent / "static"
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")

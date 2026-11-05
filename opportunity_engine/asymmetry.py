@@ -14,6 +14,15 @@ def _metric_value(metric):
     return float(metric["value"])
 
 
+def _require_temporal_eligibility(metric, label):
+    if not isinstance(metric, dict):
+        raise AsymmetryError(label + " must be an observable metric record")
+    if metric.get("time_series_eligible") is False:
+        raise AsymmetryError(label + " is cross-sectional and cannot support a timing gap")
+    if metric.get("temporal_role") == "CROSS_SECTIONAL_LISTING_AGE_BUCKET":
+        raise AsymmetryError(label + " is a listing-age bucket, not historical supply velocity")
+
+
 def detect_timing_gap(engine: OpportunityEngine, demand_signal_ids, supply_signal_ids, *,
                       demand_velocity, supply_velocity, period, normalization_method,
                       limitations=None):
@@ -24,6 +33,8 @@ def detect_timing_gap(engine: OpportunityEngine, demand_signal_ids, supply_signa
     """
     if not normalization_method:
         raise AsymmetryError("timing comparisons require an explicit normalization method")
+    _require_temporal_eligibility(demand_velocity, "demand_velocity")
+    _require_temporal_eligibility(supply_velocity, "supply_velocity")
     if _metric_value(demand_velocity) <= _metric_value(supply_velocity):
         return None
     return engine.create_gap_candidate(

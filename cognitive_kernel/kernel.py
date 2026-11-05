@@ -9,6 +9,7 @@ from __future__ import annotations
 import copy
 import hashlib
 import json
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
@@ -66,6 +67,8 @@ class CognitiveKernel:
         self.path = Path(journal_path) if journal_path else None
         self._events = []
         self._data = {kind: {} for kind in KINDS}
+        self._batch_depth = 0
+        self._dirty = False
         if self.path and self.path.exists():
             payload = json.loads(self.path.read_text(encoding="utf-8"))
             if payload.get("schema_version") != 1:
@@ -100,18 +103,61 @@ class CognitiveKernel:
         self._events.append(_clone(event))
         self._data[kind][record["id"]] = record
 
+    def _persist(self):
+        """Atomically persist the current append-only event list once."""
+        if not self.path:
+            return
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        temp = self.path.with_suffix(self.path.suffix + ".tmp")
+        temp.write_text(json.dumps(
+            {"schema_version": 1, "events": self._events}, ensure_ascii=False, indent=2
+        ), encoding="utf-8")
+        temp.replace(self.path)
+
+    def _reindex(self):
+        """Rebuild latest-record indexes from the append-only event history."""
+        self._data = {kind: {} for kind in KINDS}
+        for event in self._events:
+            kind = event["kind"]
+            record = event["record"]
+            self._data[kind][record["id"]] = _clone(record)
+
+    @contextmanager
+    def batch(self):
+        """Defer disk persistence so a validated append batch is written once.
+
+        The journal remains append-only.  If a batched operation raises, only
+        events appended by that batch are rolled back in memory and no partial
+        batch is persisted.  Nested batches are supported.
+        """
+        start_len = len(self._events)
+        dirty_before = self._dirty
+        self._batch_depth += 1
+        try:
+            yield self
+        except Exception:
+            self._batch_depth -= 1
+            if len(self._events) > start_len:
+                self._events = self._events[:start_len]
+                self._reindex()
+            self._dirty = dirty_before
+            raise
+        else:
+            self._batch_depth -= 1
+            if self._batch_depth == 0 and self._dirty:
+                self._persist()
+                self._dirty = False
+
     def _append(self, kind, record):
         if kind not in KINDS:
             raise KernelError("unknown journal kind")
         event = {"id": self._id("evt"), "kind": kind, "record": _clone(record)}
         self._restore(event)
         if self.path:
-            self.path.parent.mkdir(parents=True, exist_ok=True)
-            temp = self.path.with_suffix(self.path.suffix + ".tmp")
-            temp.write_text(json.dumps(
-                {"schema_version": 1, "events": self._events}, ensure_ascii=False, indent=2
-            ), encoding="utf-8")
-            temp.replace(self.path)
+            self._dirty = True
+            if self._batch_depth == 0:
+                self._persist()
+                self._dirty = False
         return _clone(record)
 
     def _get(self, kind, object_id):

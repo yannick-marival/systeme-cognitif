@@ -96,9 +96,9 @@
       "EVIDENCE": 96.0,
       "INDEPENDENCE": 100.0,
       "SOURCE_QUALITY": 81.2,
-      "FRESHNESS": 87.8,
-      "EPISTEMIC_STRENGTH": 91.2,
-      "OPPORTUNITY": 96.9
+      "FRESHNESS": 83.9,
+      "EPISTEMIC_STRENGTH": 90.3,
+      "OPPORTUNITY": 96.7
     },
     "status": "OPPORTUNITE_FORTE",
     "reasons": [
@@ -154,8 +154,8 @@
         "date": "2026-08-05"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.794281+00:00",
-    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "created_at": "2026-09-13T20:19:24.875335+00:00",
+    "updated_at": "2026-09-13T20:19:24.875335+00:00",
     "business_analysis": {
       "opportunity_id": "opp_cluster_0001",
       "status": "ANALYSABLE",
@@ -1325,7 +1325,7 @@
         "NO_RESEARCH_PERFORMED"
       ],
       "operational_status": "A_INVESTIGUER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879534+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -1340,7 +1340,7 @@
       "unknown_dimensions": [],
       "qualification": "EXCEPTIONAL",
       "epistemic_confidence": 60.0,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "qualified_at": "2026-09-13T20:19:24.879687+00:00",
       "source": "business_qualification"
     },
     "priority_band": "A_INVESTIGUER",
@@ -1423,9 +1423,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 55.0,
-      "FRESHNESS": 86.7,
-      "EPISTEMIC_STRENGTH": 45.9,
-      "OPPORTUNITY": 45.1
+      "FRESHNESS": 82.8,
+      "EPISTEMIC_STRENGTH": 45.0,
+      "OPPORTUNITY": 44.9
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -1439,8 +1439,8 @@
         "date": "2026-08-13"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.799280+00:00",
-    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "created_at": "2026-09-13T20:19:24.877339+00:00",
+    "updated_at": "2026-09-13T20:19:24.877339+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -1450,7 +1450,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879629+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -1467,8 +1467,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "INTERESTING",
-      "epistemic_confidence": 45.9,
-      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "epistemic_confidence": 45.0,
+      "qualified_at": "2026-09-13T20:19:24.880040+00:00",
       "source": "business_qualification"
     },
     "priority_band": "A_SURVEILLER",
@@ -1568,9 +1568,9 @@
       "EVIDENCE": 36.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 43.3,
-      "FRESHNESS": 85.0,
-      "EPISTEMIC_STRENGTH": 48.6,
-      "OPPORTUNITY": 35.0
+      "FRESHNESS": 81.1,
+      "EPISTEMIC_STRENGTH": 47.6,
+      "OPPORTUNITY": 34.8
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -1596,8 +1596,8 @@
         "date": "2026-08-10"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.799280+00:00",
-    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "created_at": "2026-09-13T20:19:24.877043+00:00",
+    "updated_at": "2026-09-13T20:19:24.877043+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -1607,7 +1607,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879611+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -1624,8 +1624,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "WEAK",
-      "epistemic_confidence": 48.6,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 47.6,
+      "qualified_at": "2026-09-13T20:19:24.879932+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -1708,9 +1708,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 83.9,
-      "EPISTEMIC_STRENGTH": 41.5,
-      "OPPORTUNITY": 31.0
+      "FRESHNESS": 80.0,
+      "EPISTEMIC_STRENGTH": 40.5,
+      "OPPORTUNITY": 30.8
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -1724,8 +1724,8 @@
         "date": "2026-08-08"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.795283+00:00",
-    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "created_at": "2026-09-13T20:19:24.876041+00:00",
+    "updated_at": "2026-09-13T20:19:24.876041+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -1735,7 +1735,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879601+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -1752,8 +1752,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "WEAK",
-      "epistemic_confidence": 41.5,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 40.5,
+      "qualified_at": "2026-09-13T20:19:24.879869+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -1836,9 +1836,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 83.3,
-      "EPISTEMIC_STRENGTH": 41.3,
-      "OPPORTUNITY": 31.0
+      "FRESHNESS": 79.4,
+      "EPISTEMIC_STRENGTH": 40.4,
+      "OPPORTUNITY": 30.8
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -1852,8 +1852,8 @@
         "date": "2026-08-07"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.795283+00:00",
-    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "created_at": "2026-09-13T20:19:24.875931+00:00",
+    "updated_at": "2026-09-13T20:19:24.875931+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -1863,7 +1863,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879592+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -1880,8 +1880,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "WEAK",
-      "epistemic_confidence": 41.3,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 40.4,
+      "qualified_at": "2026-09-13T20:19:24.879848+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -1964,9 +1964,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 82.8,
-      "EPISTEMIC_STRENGTH": 41.2,
-      "OPPORTUNITY": 30.9
+      "FRESHNESS": 78.9,
+      "EPISTEMIC_STRENGTH": 40.2,
+      "OPPORTUNITY": 30.7
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -1980,8 +1980,8 @@
         "date": "2026-08-06"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.795283+00:00",
-    "updated_at": "2026-09-06T19:34:32.795283+00:00",
+    "created_at": "2026-09-13T20:19:24.875807+00:00",
+    "updated_at": "2026-09-13T20:19:24.875807+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -1991,7 +1991,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879582+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -2008,8 +2008,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "WEAK",
-      "epistemic_confidence": 41.2,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 40.2,
+      "qualified_at": "2026-09-13T20:19:24.879825+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -2092,9 +2092,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 81.7,
-      "EPISTEMIC_STRENGTH": 40.9,
-      "OPPORTUNITY": 30.9
+      "FRESHNESS": 77.8,
+      "EPISTEMIC_STRENGTH": 40.0,
+      "OPPORTUNITY": 30.7
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -2108,8 +2108,8 @@
         "date": "2026-08-04"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.794281+00:00",
-    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "created_at": "2026-09-13T20:19:24.875635+00:00",
+    "updated_at": "2026-09-13T20:19:24.875635+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -2119,7 +2119,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879572+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -2136,8 +2136,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "WEAK",
-      "epistemic_confidence": 40.9,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 40.0,
+      "qualified_at": "2026-09-13T20:19:24.879796+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -2225,9 +2225,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 85.0,
-      "FRESHNESS": 88.9,
-      "EPISTEMIC_STRENGTH": 54.0,
-      "OPPORTUNITY": 26.0
+      "FRESHNESS": 85.0,
+      "EPISTEMIC_STRENGTH": 53.0,
+      "OPPORTUNITY": 25.8
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -2241,8 +2241,8 @@
         "date": "2026-08-17"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.800306+00:00",
-    "updated_at": "2026-09-06T19:34:32.800306+00:00",
+    "created_at": "2026-09-13T20:19:24.877503+00:00",
+    "updated_at": "2026-09-13T20:19:24.877503+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -2252,7 +2252,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879638+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -2269,8 +2269,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "LOW",
-      "epistemic_confidence": 54.0,
-      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "epistemic_confidence": 53.0,
+      "qualified_at": "2026-09-13T20:19:24.880065+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -2353,9 +2353,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 50.0,
-      "FRESHNESS": 85.6,
-      "EPISTEMIC_STRENGTH": 44.4,
-      "OPPORTUNITY": 22.3
+      "FRESHNESS": 81.7,
+      "EPISTEMIC_STRENGTH": 43.4,
+      "OPPORTUNITY": 22.1
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -2369,8 +2369,8 @@
         "date": "2026-08-11"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.799280+00:00",
-    "updated_at": "2026-09-06T19:34:32.799280+00:00",
+    "created_at": "2026-09-13T20:19:24.877195+00:00",
+    "updated_at": "2026-09-13T20:19:24.877195+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -2380,7 +2380,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879620+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -2397,8 +2397,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "LOW",
-      "epistemic_confidence": 44.4,
-      "qualified_at": "2026-09-06T19:34:32.806281+00:00",
+      "epistemic_confidence": 43.4,
+      "qualified_at": "2026-09-13T20:19:24.880008+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
@@ -2481,9 +2481,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 80.6,
-      "EPISTEMIC_STRENGTH": 40.6,
-      "OPPORTUNITY": 15.8
+      "FRESHNESS": 76.7,
+      "EPISTEMIC_STRENGTH": 39.7,
+      "OPPORTUNITY": 15.6
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -2497,8 +2497,8 @@
         "date": "2026-08-02"
       }
     ],
-    "created_at": "2026-09-06T19:34:32.794281+00:00",
-    "updated_at": "2026-09-06T19:34:32.794281+00:00",
+    "created_at": "2026-09-13T20:19:24.875505+00:00",
+    "updated_at": "2026-09-13T20:19:24.875505+00:00",
     "epistemic": {
       "state": "UNKNOWN",
       "knowledge_summary": {
@@ -2508,7 +2508,7 @@
       },
       "diagnostics": [],
       "operational_status": "A_SURVEILLER",
-      "consolidated_at": "2026-09-06T19:34:32.805281+00:00",
+      "consolidated_at": "2026-09-13T20:19:24.879558+00:00",
       "source": "opportunity_consolidation"
     },
     "business": {
@@ -2525,8 +2525,8 @@
         "MONETIZATION_CLARITY"
       ],
       "qualification": "LOW",
-      "epistemic_confidence": 40.6,
-      "qualified_at": "2026-09-06T19:34:32.805281+00:00",
+      "epistemic_confidence": 39.7,
+      "qualified_at": "2026-09-13T20:19:24.879730+00:00",
       "source": "business_qualification"
     },
     "priority_band": "TROP_INCERTAIN",
