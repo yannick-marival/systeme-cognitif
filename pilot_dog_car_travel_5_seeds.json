@@ -1,0 +1,19 @@
+{
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "territory": "France",
+  "geo": "FR",
+  "domain": "Accessoires de transport, protection, sécurité et accès pour chiens en voiture",
+  "seed_topics": [
+    "siège voiture chien",
+    "protection coffre chien",
+    "rampe voiture chien",
+    "barrière voiture chien",
+    "ceinture chien voiture"
+  ],
+  "windows": {
+    "TOTAL": {"start": "2025-09-12", "end": "2026-09-12"},
+    "BASELINE": {"start": "2025-09-12", "end": "2026-06-12"},
+    "MEDIUM": {"start": "2026-06-13", "end": "2026-08-15"},
+    "SHORT": {"start": "2026-08-16", "end": "2026-09-12"}
+  }
+}

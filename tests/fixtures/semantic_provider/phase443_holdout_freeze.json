@@ -1,0 +1,21 @@
+{
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "canonicalizer_module_sha256": "fd95246f3ab24484c18fccf919b06890b936ea7a616a9846a7d2f20384770ac4",
+  "fixture_sha256": "4f331539fa876e95e5c153d6194aab6b5b8de59dcf9cd0f39f873c3fa1ce0ba9",
+  "freeze_version": "PHASE4_4_3_HOLDOUT_FREEZE_V1",
+  "frozen_at_utc": "2026-09-14T01:51:56.094897+00:00",
+  "holdout_module_sha256": "2c363f1e5f48654974764f114afa1316dab2a83cf632f353064f116cfc7ecd36",
+  "prompt_modification_after_freeze_allowed": false,
+  "provider_contract_sha256": "c71ad2919704088b1b441064cb68f679d1afa18e4c3bb8f408bd777cd3ff03a1",
+  "provider_execution_occurred": false,
+  "provider_sha256": "beafafaffc766a6a43c2dcfde94c7e2d29c171c8e088a0aea365a618568f76ad",
+  "runner_sha256": "54ef250313fb00e0c95e1703d8093ec4395add409c73835dc963a24fa67b1841",
+  "suite_version": "PHASE4_4_3_UNSEEN_HOLDOUT_V1"
+}

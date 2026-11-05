@@ -1,0 +1,152 @@
+{
+  "collection_execution_constraints": {
+    "collector_source_files_must_match_frozen_hashes": true,
+    "credential_values_must_not_be_logged": true,
+    "credentials_from_process_environment_only": true,
+    "network_container_required": "cognitive-net",
+    "no_decision_creation": true,
+    "no_evidence_creation": true,
+    "no_kernel_mutation": true,
+    "no_opportunity_creation": true,
+    "offline_container_forbidden_for_collection": true
+  },
+  "collection_quota": {
+    "all_queries_attempted_once": true,
+    "early_stop_based_on_semantic_content_forbidden": true,
+    "maximum_raw_records_per_platform": 180,
+    "maximum_raw_records_total": 540,
+    "requested_records_per_query_per_platform": 30,
+    "retry_may_only_address_transport_failure": true
+  },
+  "contingent_enrichment": {
+    "enabled_only_if_primary_gold_positive_count_below": 20,
+    "maximum_additional_records": 60,
+    "maximum_additional_records_per_platform": 20,
+    "prompt_retuning_allowed": false,
+    "provider_execution_before_enrichment_gold_freeze_allowed": false,
+    "queries": [
+      {
+        "query": "\"looking for\"",
+        "query_id": "EQ01"
+      },
+      {
+        "query": "\"I wish\"",
+        "query_id": "EQ02"
+      },
+      {
+        "query": "\"would like\"",
+        "query_id": "EQ03"
+      },
+      {
+        "query": "\"need a way\"",
+        "query_id": "EQ04"
+      },
+      {
+        "query": "\"can't find\"",
+        "query_id": "EQ05"
+      },
+      {
+        "query": "\"is there a way\"",
+        "query_id": "EQ06"
+      }
+    ],
+    "reported_separately_from_primary": true,
+    "selection_algorithm": "After removing all records already present in the primary pool or sample, sort enrichment-eligible records by SHA256 canonical record key; iterate until 60 accepted with maximum 20 per platform."
+  },
+  "eligibility_and_dedup": {
+    "exact_duplicate_removal": true,
+    "exclude_automatic_system_messages": true,
+    "exclude_model_generated_text": true,
+    "exclude_previous_benchmark_text": true,
+    "exclude_previous_provider_evaluated_text": true,
+    "exclude_synthetic_text": true,
+    "maximum_text_characters": 2000,
+    "minimum_text_characters": 8,
+    "near_duplicate_token_jaccard_threshold": 0.9,
+    "normalized_duplicate_removal": true,
+    "preserve_original_text": true,
+    "preserve_typos_slang_emoji": true
+  },
+  "gold_and_provider_separation": {
+    "primary_corpus_hash_frozen_before_gold": true,
+    "primary_gold_frozen_before_provider": true,
+    "provider_output_hidden_during_gold": true,
+    "stage_a_prompt_change_after_plan_freeze_allowed": false
+  },
+  "mandatory_stop": "BUILD_AND_VALIDATE_COLLECTION_RUNNER_OFFLINE_BEFORE_NETWORK",
+  "next_phase": "PHASE4_6_C_NATURAL_CORPUS_COLLECTION_AND_HASH_FREEZE",
+  "plan_version": "PHASE4_6_B2_NATURAL_COLLECTION_QUERY_PLAN_V1",
+  "primary_queries": [
+    {
+      "query": "email",
+      "query_id": "NQ01"
+    },
+    {
+      "query": "calendar",
+      "query_id": "NQ02"
+    },
+    {
+      "query": "browser",
+      "query_id": "NQ03"
+    },
+    {
+      "query": "music",
+      "query_id": "NQ04"
+    },
+    {
+      "query": "shopping",
+      "query_id": "NQ05"
+    },
+    {
+      "query": "maps",
+      "query_id": "NQ06"
+    }
+  ],
+  "primary_sampling": {
+    "algorithm": "Compute SHA256 over canonical record key (platform + source_record_id + normalized visible text hash). Sort all eligible records ascending by digest. Iterate in that order, accepting a record unless its platform already has 60 accepted records; stop at 120.",
+    "demand_keyword_used": false,
+    "failure_if_less_than_120_eligible_records": true,
+    "gold_label_used": false,
+    "maximum_records_single_platform": 60,
+    "maximum_single_platform_fraction": 0.5,
+    "minimum_platforms": 3,
+    "prevalence_preserving_except_preregistered_platform_cap": true,
+    "provider_output_used": false,
+    "sample_size": 120,
+    "semantic_score_used": false
+  },
+  "protocol_version": "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_V1",
+  "query_design": {
+    "demand_keywords_forbidden_in_primary": true,
+    "language_filter": null,
+    "model_generated_queries_forbidden": true,
+    "query_order_is_frozen": true,
+    "query_terms_are_neutral_topic_nouns": true,
+    "same_queries_on_all_platforms": true
+  },
+  "required_provenance_fields": [
+    "intent_id",
+    "query_id",
+    "query",
+    "platform",
+    "collection_run_id",
+    "collected_at"
+  ],
+  "scientific_role": "PRE_NETWORK_COLLECTION_PLAN_FREEZE",
+  "selected_platforms": [
+    "HACKER_NEWS",
+    "GITHUB",
+    "REDDIT"
+  ],
+  "selection_rationale": {
+    "GITHUB": "Independent developer community source with proven network implementation, callable code, and test coverage.",
+    "HACKER_NEWS": "Independent natural community source with proven network implementation, callable code, and test coverage.",
+    "REDDIT": "Independent discussion community source with proven network implementation, callable code, and test coverage.",
+    "excluded_from_primary": {
+      "APIFY": "Collection/access layer rather than an independent semantic community source.",
+      "GOOGLE_TRENDS": "Aggregate metric source, not natural authored community text.",
+      "STACK_OVERFLOW": "Static audit found code references but no proven network collector.",
+      "YOUTUBE": "Technically implemented, but representation may mix titles/descriptions/transcripts/comments and adds content-unit ambiguity."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "market_id": "FR_HOME_ORGANIZATION_SMALL_SPACES",
+  "territory": "France",
+  "geo": "FR",
+  "domain": "Maison / organisation / rangement pour petits espaces",
+  "seed_topics": [
+    "rangement petit espace",
+    "rangement cuisine",
+    "rangement sous évier",
+    "organisateur tiroir",
+    "rangement salle de bain"
+  ],
+  "windows": {
+    "TOTAL": {
+      "start": "2025-09-09",
+      "end": "2026-09-09"
+    },
+    "BASELINE": {
+      "start": "2025-09-09",
+      "end": "2026-06-09"
+    },
+    "MEDIUM": {
+      "start": "2026-06-10",
+      "end": "2026-08-12"
+    },
+    "SHORT": {
+      "start": "2026-08-13",
+      "end": "2026-09-09"
+    }
+  }
+}

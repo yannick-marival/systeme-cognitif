@@ -1,0 +1,22 @@
+{
+  "market_id": "GENERIC_PHASE2_FIXTURE_MARKET",
+  "market_profile": {
+    "profile_id": "GENERIC_PHASE2_FIXTURE_PROFILE",
+    "profile_version": "1.0.0"
+  },
+  "input_manifest": {
+    "fixture": true
+  },
+  "demand": {
+    "signals": [
+      {
+        "source_record_id": "fixture-comment:a",
+        "signal_type": "UNMET_REQUEST"
+      },
+      {
+        "source_record_id": "fixture-comment:c",
+        "signal_type": "UNMET_REQUEST"
+      }
+    ]
+  }
+}

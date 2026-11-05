@@ -1,0 +1,499 @@
+{
+  "capability_audit_json_sha256": "df771b87ed176c67d9a9553950d4803d370033ef4c641f946dff313ed6d460ef",
+  "capability_audit_report_sha256": "693e1026438691fcea4f4fb362e96a827378b87857dd252eabd702eba6dd9493",
+  "collector_source_files": {
+    "GITHUB": [
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": true,
+        "path": "agents/collectors/base.py",
+        "python_classes": [
+          "CollectorError"
+        ],
+        "python_functions": [
+          "fetch_json"
+        ],
+        "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/github_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "_expand_or_query",
+          "collect"
+        ],
+        "sha256": "c52a92479e858a89309570702d4df2eb5cdd06555fe5f3ed77e0fa875b628f73",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/hackernews_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "_search",
+          "collect"
+        ],
+        "sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/research_engine.py",
+        "python_classes": [
+          "QuestionResearch",
+          "ResearchFinding",
+          "ResearchPlan",
+          "SearchStrategy"
+        ],
+        "python_functions": [
+          "_query_terms",
+          "build_research_plan",
+          "default_search_backend",
+          "search"
+        ],
+        "sha256": "5d192ba4d3455872fd90b0e4e48fb7a75bc77568975ff87f27ee346127a4db38",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": true,
+        "network_code": false,
+        "path": "run_collectors.py",
+        "python_classes": [],
+        "python_functions": [],
+        "sha256": "455f3ee1799df559b24e1346c02667466af7337615001a160e499c5bfdd5f1b7",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      }
+    ],
+    "HACKER_NEWS": [
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": true,
+        "path": "agents/collectors/base.py",
+        "python_classes": [
+          "CollectorError"
+        ],
+        "python_functions": [
+          "fetch_json"
+        ],
+        "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_business_analysis.py",
+          "tests/test_business_qualification.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_legacy_score_boundary.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/hackernews_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "_search",
+          "collect"
+        ],
+        "sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_business_analysis.py",
+          "tests/test_business_qualification.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_legacy_score_boundary.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/research_engine.py",
+        "python_classes": [
+          "QuestionResearch",
+          "ResearchFinding",
+          "ResearchPlan",
+          "SearchStrategy"
+        ],
+        "python_functions": [
+          "_query_terms",
+          "build_research_plan",
+          "default_search_backend",
+          "search"
+        ],
+        "sha256": "5d192ba4d3455872fd90b0e4e48fb7a75bc77568975ff87f27ee346127a4db38",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_business_analysis.py",
+          "tests/test_business_qualification.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_legacy_score_boundary.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": true,
+        "network_code": false,
+        "path": "run_collectors.py",
+        "python_classes": [],
+        "python_functions": [],
+        "sha256": "455f3ee1799df559b24e1346c02667466af7337615001a160e499c5bfdd5f1b7",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_business_analysis.py",
+          "tests/test_business_qualification.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_legacy_score_boundary.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": true,
+        "network_code": false,
+        "path": "scripts/apify_smoke_test.py",
+        "python_classes": [],
+        "python_functions": [],
+        "sha256": "a9523997b4aa435aebbb25c4f316808d2d42c094b0f8ba5f17c819fc50578175",
+        "tests": [
+          "tests/test_api_ranking_integration.py",
+          "tests/test_business_analysis.py",
+          "tests/test_business_qualification.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_state_integration.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_legacy_score_boundary.py",
+          "tests/test_provenance.py",
+          "tests/test_ranking_integration.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      }
+    ],
+    "REDDIT": [
+      {
+        "callable_code": true,
+        "environment_variables": [
+          "APIFY_ACTOR_ID",
+          "APIFY_API_TOKEN"
+        ],
+        "main_guard": false,
+        "network_code": true,
+        "path": "agents/collectors/apify_collector.py",
+        "python_classes": [
+          "ApifyClient"
+        ],
+        "python_functions": [
+          "collect"
+        ],
+        "sha256": "57c01b516a5954ff0b0d8dbb57958efc541eea3d280e02eef918bfdfac097c36",
+        "tests": [
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_opportunity_consolidation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/hackernews_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "_search",
+          "collect"
+        ],
+        "sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf",
+        "tests": [
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_opportunity_consolidation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/reddit_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "collect"
+        ],
+        "sha256": "564475451ee05941843b8d68b9e282190fa81cd4a7e4a0022f7bffcdc1f6cbdd",
+        "tests": [
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_opportunity_consolidation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [
+          "YOUTUBE_API_KEY"
+        ],
+        "main_guard": false,
+        "network_code": false,
+        "path": "agents/collectors/youtube_collector.py",
+        "python_classes": [],
+        "python_functions": [
+          "_search",
+          "_trending",
+          "collect"
+        ],
+        "sha256": "27cdb0d1fedd23391bb5ea4d1686cc2cbbbc9557c332b133a3e79561509723cf",
+        "tests": [
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_opportunity_consolidation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      },
+      {
+        "callable_code": true,
+        "environment_variables": [],
+        "main_guard": true,
+        "network_code": false,
+        "path": "run_collectors.py",
+        "python_classes": [],
+        "python_functions": [],
+        "sha256": "455f3ee1799df559b24e1346c02667466af7337615001a160e499c5bfdd5f1b7",
+        "tests": [
+          "tests/test_apify_collector.py",
+          "tests/test_business_analysis.py",
+          "tests/test_collection_repair.py",
+          "tests/test_collectors.py",
+          "tests/test_end_to_end_chain.py",
+          "tests/test_epistemic_isolation_from_relevance.py",
+          "tests/test_evidence_engine.py",
+          "tests/test_evidence_update.py",
+          "tests/test_experiment_validation.py",
+          "tests/test_opportunity_consolidation.py",
+          "tests/test_problem_clustering.py",
+          "tests/test_provenance.py",
+          "tests/test_relevance_axis_isolation.py",
+          "tests/test_research_engine.py",
+          "tests/test_run_collectors.py"
+        ]
+      }
+    ]
+  },
+  "collectors_executed": false,
+  "freeze_version": "PHASE4_6_B2_NATURAL_COLLECTION_QUERY_PLAN_FREEZE_V1",
+  "mandatory_stop": "BUILD_AND_VALIDATE_COLLECTION_RUNNER_OFFLINE_BEFORE_NETWORK",
+  "natural_collection_occurred": false,
+  "network_used": false,
+  "plan_sha256": "996703cc9879914e8133a6badb51f06b0df222b15db2ff7080051f537caa0351",
+  "prompt_modified": false,
+  "protocol_freeze_sha256": "3d729c52a67c7b4d5d2620a4b6cd4d81cf4bbc449a98c5571e2e70ccc444ab59",
+  "protocol_sha256": "7839ac73386ceabf220ace6bb5dee45eb81771961abafd649bfb995a5ca1ef5e",
+  "provider_calls": 0,
+  "scientific_role": "PRE_NETWORK_COLLECTION_PLAN_FREEZE",
+  "selected_platforms": [
+    "HACKER_NEWS",
+    "GITHUB",
+    "REDDIT"
+  ],
+  "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1"
+}

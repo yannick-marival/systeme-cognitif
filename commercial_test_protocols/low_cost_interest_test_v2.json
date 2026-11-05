@@ -1,0 +1,59 @@
+{
+  "schema_version": 2,
+  "protocol_id": "LOW_COST_INTEREST_TEST_V2",
+  "purpose": "BEHAVIORAL_INTEREST_ONLY",
+  "execution_authority": "EXTERNAL_EXPLICIT_ONLY",
+  "required_preconditions": [
+    "READY_FOR_FURTHER_RESEARCH",
+    "DEMAND_CLAIM_SUPPORTED",
+    "GAP_HYPOTHESIS_SUPPORTED",
+    "FULFILLMENT_FEASIBLE",
+    "UNIT_ECONOMICS_CALCULATED",
+    "RELIABILITY_GATE_PASS"
+  ],
+  "allowed_channels": [
+    "LANDING_PAGE",
+    "WAITLIST_FORM",
+    "AVAILABILITY_REQUEST"
+  ],
+  "allowed_behavioral_metrics": [
+    "WAITLIST_SIGNUP",
+    "AVAILABILITY_REQUEST",
+    "QUALIFIED_CONTACT"
+  ],
+  "required_fields": [
+    "protocol_id",
+    "candidate_id",
+    "hypothesis",
+    "behavioral_metric",
+    "duration_days",
+    "max_cost",
+    "currency",
+    "channel",
+    "asset",
+    "stop_condition",
+    "success_condition",
+    "observation_plan",
+    "risks",
+    "truthfulness",
+    "privacy",
+    "payment_collection",
+    "preorder_collection",
+    "automatic_publication",
+    "automatic_spend"
+  ],
+  "hard_limits": {
+    "max_duration_days": 30,
+    "max_cost": 100.0,
+    "allowed_currencies": ["EUR", "CHF"],
+    "payment_collection": false,
+    "preorder_collection": false,
+    "automatic_publication": false,
+    "automatic_spend": false
+  },
+  "epistemic_boundary": {
+    "experiment_result_is_kernel_truth": false,
+    "experiment_result_enters_kernel_as": "OBSERVATION",
+    "commercial_success_proves_market_wide_demand": false
+  }
+}

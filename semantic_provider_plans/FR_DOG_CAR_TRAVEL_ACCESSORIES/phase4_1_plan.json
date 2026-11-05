@@ -1,0 +1,406 @@
+{
+  "plan": {
+    "authority": {
+      "automatic_promotion": false,
+      "decision_creation": false,
+      "evidence_creation": false,
+      "kernel_mutation": false,
+      "opportunity_creation": false,
+      "shadow_only": true
+    },
+    "corpus": {
+      "by_source_family": {
+        "COMMUNITY_CONVERSATION": 22,
+        "MARKETPLACE_COMMERCE": 252,
+        "SEARCH_TREND": 265
+      },
+      "total_observations": 539
+    },
+    "future_batch_sequence": [
+      30,
+      100,
+      "FULL_CORPUS_AFTER_EXPLICIT_REVIEW"
+    ],
+    "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+    "mode": "PLAN_ONLY",
+    "plan_version": "SEMANTIC_PROVIDER_DRY_RUN_V1",
+    "provider_execution": {
+      "credential_access": false,
+      "currency": "NONE",
+      "estimated_cost": 0,
+      "network_access": "NONE",
+      "provider_requests": 0
+    },
+    "replay_stability_sample": {
+      "items": [
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-03-29T00:00:00+00:00",
+          "selection_key": "0a257c36c3b4adbe3a947ebf6061de207689f9921f869aa653658832c83e5dd2",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-04-26T00:00:00+00:00",
+          "selection_key": "0ccebb261d9d972fe81d1b8e25d0029f7378b44020b5548a15024df55fbe658f",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=rampe+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-05-17T00:00:00+00:00",
+          "selection_key": "0570ebf15c5885c9628cd793bb3b0012f9a33b51c0e4e5abd319129f76453dd4",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+          "locator": "https://www.ebay.fr/itm/318555310453?_skw=ceinture+chien+voiture&hash=item4a2b604975:g:gskAAeSwKVFqTU6p",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-07-07T19:08:35.000Z",
+          "selection_key": "032aa78ce2ecf6e1b9ddde8d7c71b2ddeb2eac267352c59be609741bf6281ecc",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|318555310453|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+          "locator": "https://www.ebay.fr/itm/237056798375?_skw=barri%C3%A8re+voiture+chien&hash=item3731afaea7:g:jJwAAeSwe~9qn17l",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-09-08T05:13:42.000Z",
+          "selection_key": "01abcc46d17fc002c5cbe4e3f53988c6d15368260248092c2fdd740e8e1c5a7e",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|237056798375|0"
+        }
+      ],
+      "requested": 5,
+      "selected": 5
+    },
+    "sample": {
+      "items": [
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=si%C3%A8ge+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-12-14T00:00:00+00:00",
+          "selection_key": "038f43f9088548440c4ce7a6c194939e8bc85cd0628a681782d32904cef14168",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-12-14"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "e6b5bc911c7542a84b6f0b3ea4ca28f6b260273676bc889c59bed96f3feaaee5",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-03-22T00:00:00+00:00",
+          "selection_key": "045da7f632f0399576984f2bfc0feaa4478d755559aa238c80bd7df8137cf151",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-22"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-09-07T00:00:00+00:00",
+          "selection_key": "0477a9bef559219423a763b6e1da8ec2abcf89b78525e5d93ba9015bd618cd5e",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-09-07"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=rampe+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-05-17T00:00:00+00:00",
+          "selection_key": "0570ebf15c5885c9628cd793bb3b0012f9a33b51c0e4e5abd319129f76453dd4",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "583beadea453d595fde58a76016feaadf380a7462119fd954aa755a6fc379441",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=si%C3%A8ge+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-11-23T00:00:00+00:00",
+          "selection_key": "078463f547b60db25a8b0c389bd1618cde73d847c36dce6188c17549e5e77c01",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-11-23"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "eeb1aed5c68d9baa13356813ce0e915b4e0b9edd40022460153ded0c44f4924d",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-06-28T00:00:00+00:00",
+          "selection_key": "07eae8360ef1a2dbc70bce09c0b6e81716afe20b6d0ceb8c69d4ea39935547e8",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-06-28"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-12-14T00:00:00+00:00",
+          "selection_key": "085f4cae1435f647347b4afa6b11990f20d7f761975b5fde21cb794e5c787775",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-12-14"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-03-29T00:00:00+00:00",
+          "selection_key": "0a257c36c3b4adbe3a947ebf6061de207689f9921f869aa653658832c83e5dd2",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "549754ba04b0cd0733da090d5b9bcdcd87f983b511c36deab520b6030d08cbac",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=si%C3%A8ge+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-02-15T00:00:00+00:00",
+          "selection_key": "0b4841b763c17ba709d80ce8af4ec6a519d473b623b47c7c441add0f232af655",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-02-15"
+        },
+        {
+          "captured_at": "2026-09-12T20:27:00+00:00",
+          "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+          "locator": "https://trends.google.com/trends/explore?date=2025-09-12+2026-09-12&geo=FR&q=barri%C3%A8re+voiture+chien",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-04-26T00:00:00+00:00",
+          "selection_key": "0ccebb261d9d972fe81d1b8e25d0029f7378b44020b5548a15024df55fbe658f",
+          "source_family": "SEARCH_TREND",
+          "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "862c92b1ffbf16b25b2d54360d1b5e883bf0d67c5ef2645ca3748ba12c0fecce",
+          "locator": "https://www.ebay.fr/itm/137689035694?_skw=barri%C3%A8re+voiture+chien&hash=item200ee7f3ae:g:RTQAAeSwkAlql1Pi",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-09-02T05:34:42.000Z",
+          "selection_key": "017abb76874bff99dbbde115e0fa0c6ef8e4d3766a6c787b68b987dfade15dc8",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|137689035694|435718609626"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+          "locator": "https://www.ebay.fr/itm/237056798375?_skw=barri%C3%A8re+voiture+chien&hash=item3731afaea7:g:jJwAAeSwe~9qn17l",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-09-08T05:13:42.000Z",
+          "selection_key": "01abcc46d17fc002c5cbe4e3f53988c6d15368260248092c2fdd740e8e1c5a7e",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|237056798375|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "0eb29ac19ea43026e9396c41535813588132cf77d3f3dc7901e80620d9d4925e",
+          "locator": "https://www.ebay.fr/itm/227312220017?_skw=ceinture+chien+voiture&hash=item34ecdd3771:g:07sAAeSwm7lp6Naa",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-04-22T14:20:16.000Z",
+          "selection_key": "02ab355104a6699b1d02bc2ad4f202744b51980bb14a582433521e15f0f23110",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|227312220017|526518853676"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "67249ee3ee17eb6c17b0960436efcac77eda03984a18f9e7f56ed3bfe69a3901",
+          "locator": "https://www.ebay.fr/itm/293099731554?_skw=protection+coffre+chien&hash=item443e1afa62:g:hAcAAeSw69Jp548R",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2019-05-23T07:15:54.000Z",
+          "selection_key": "02f6406abca0afe9fb7841146c30b509cc52a6f0a3bfcde58c51ff5a28d775e2",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|293099731554|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+          "locator": "https://www.ebay.fr/itm/318555310453?_skw=ceinture+chien+voiture&hash=item4a2b604975:g:gskAAeSwKVFqTU6p",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-07-07T19:08:35.000Z",
+          "selection_key": "032aa78ce2ecf6e1b9ddde8d7c71b2ddeb2eac267352c59be609741bf6281ecc",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|318555310453|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "d58679cc92a7834e1f8522c2b3c506c4baf9bc32a44eb967d67da55fa1888692",
+          "locator": "https://www.ebay.fr/itm/327180587780?_skw=protection+coffre+chien&hash=item4c2d7b9304:g:CNgAAeSwVqBp54~q",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-05-27T07:59:01.000Z",
+          "selection_key": "0376e1177110a1ef5f89da12959942514563f915b59ff3089a07887535364ba8",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|327180587780|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "9eab4826dae88a8f088d904d4cced2cfe59eff5062981685151459e093eba6cd",
+          "locator": "https://www.ebay.fr/itm/188730909111?_skw=rampe+voiture+chien&hash=item2bf13d21b7:g:ouoAAeSwpfRqbvPY",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-08-02T07:22:57.000Z",
+          "selection_key": "03e859edb66881baccc1b66fdc0568cac24f7d588022ed3fcc436d216f6d44e6",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|188730909111|696041956945"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "0a78bb0fb4cd072d86072c32bf7828f14492784320c65da9d62b2d4d9724ac84",
+          "locator": "https://www.ebay.fr/itm/297987411535?_skw=protection+coffre+chien&hash=item45616f0e4f:g:8doAAeSwxahp54~o",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-01-31T18:12:07.000Z",
+          "selection_key": "047ef2e18e91bf1d5ed9ab14de0d9b0e03067e68bfcf82c38dd180cd33da74a7",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|297987411535|0"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "55c39f0f169dd02ec4a6f9c1327660a17d435cfb73a0b381bd7503db377cfbd9",
+          "locator": "https://www.ebay.fr/itm/127338905980?_skw=si%C3%A8ge+voiture+chien&hash=item1da5fd817c:g:Ah8AAOSwP1hoVVzv",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-08-29T08:01:36.000Z",
+          "selection_key": "0554ae2cd4fe4a95d415d51f599302cbad1496d927a5c3f16b9691518e6fbc69",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|127338905980|429052738145"
+        },
+        {
+          "captured_at": "2026-09-12T18:50:31+00:00",
+          "content_sha256": "54521ffe2ed6fe4c8ddb89b18dc64f5f2856c2fc0b1051ee417ae8ef97406e37",
+          "locator": "https://www.ebay.fr/itm/227445737687?_skw=ceinture+chien+voiture&hash=item34f4d288d7:g:cewAAeSw7dlqY2G7",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-07-24T12:59:48.000Z",
+          "selection_key": "063afdee4a102962915b5e70ffa1b28ce1646ec8b89f504d4ab53f471d57ffaa",
+          "source_family": "MARKETPLACE_COMMERCE",
+          "source_record_id": "ebay-listing:v1|227445737687|0"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "904a44155cf2b185d38c262e78e23d741a8b8b7016b6e7a7a40d1cfb4d1d0c84",
+          "locator": "https://www.youtube.com/watch?v=XgaTzrlOxp8&lc=Ugzpcvm5xrFygc3gRYN4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-06-01T12:21:32Z",
+          "selection_key": "0d7b363d83ccba879f46ca58a779465c979d9b38bcabaaa2d3c2290deaaaf0e0",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:Ugzpcvm5xrFygc3gRYN4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "f5733e6a507a7448b4146e9bd6e76b2196c9819e39c26b8fd56d9ce1851d00d8",
+          "locator": "https://www.youtube.com/watch?v=9wj6kfO5GFA&lc=UgzFMF5yqzA3XKn1DH14AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-10-30T17:09:47Z",
+          "selection_key": "143b8efc03953e3d721fd0addc663c1594c25386044db15034d2139f17c8357a",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgzFMF5yqzA3XKn1DH14AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "0db8551e0444d50f60b744a77d1440384df238cb5f00fb112ee943c5f2053323",
+          "locator": "https://www.youtube.com/watch?v=5VDIFN3zgqc&lc=UgxkhV_xf1j1pY_vVox4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-03-29T19:26:52Z",
+          "selection_key": "1bd70d2c9f6638124730ab0060c6967ea14db3acaacca2341711445e24006350",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgxkhV_xf1j1pY_vVox4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "d30adf5ad60abd9ceeb4c53dfa0c0aa4670f0b45cb8c07328190a9f497118365",
+          "locator": "https://www.youtube.com/watch?v=KIrKDA_EQS0&lc=UgzpISAuJUsgE7wSEVd4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-06-18T21:41:37Z",
+          "selection_key": "333e73a009b9f3a624ff6951440adfc43fe945d98cfc898f7ae93d8cc5550285",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgzpISAuJUsgE7wSEVd4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "c3756537be5b87b89db2d112dc76f8546352c7021511beb2293ebbaa8b3444f8",
+          "locator": "https://www.youtube.com/watch?v=nmn8_sCgg8k&lc=UgyFpL8_UKuxxwAt1Fx4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-02-17T22:25:49Z",
+          "selection_key": "37c352c8c20ea953207cd72af659627250e41ff63241d6748179dcfdc05c27e8",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "40ee9aff248e8e66bfcf6a140f6989992d092344e1939f57fb2f6f993550e89e",
+          "locator": "https://www.youtube.com/watch?v=nmn8_sCgg8k&lc=Ugz256dvGHjcEHDAJvV4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-02-17T22:26:09Z",
+          "selection_key": "382e312d435a506897b727defce30a2daa0c79823d9efc01deae70334f7cbc22",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:Ugz256dvGHjcEHDAJvV4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "3040224ecead16d4d4c57fdfafc2997572f65e588ec7088f4555acaabc052963",
+          "locator": "https://www.youtube.com/watch?v=5VDIFN3zgqc&lc=UgyxKnassME0KyJoCJN4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-11-17T11:44:56Z",
+          "selection_key": "3b41f5ce449aebbbe3034c0a96ee37239c1a4fc3b337a024f4d1325a44638820",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgyxKnassME0KyJoCJN4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "2222889bc6395f93fa203311045c04b8873b0e01a6da62ef590779d16097a116",
+          "locator": "https://www.youtube.com/watch?v=KIrKDA_EQS0&lc=UgxaUAfc0HXaee9lfpJ4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-06-18T21:41:56Z",
+          "selection_key": "3bf8a85a3b42dd5a36eed84416b66f859ce82727c61ab4e0ff44ef9fbd6e2e83",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgxaUAfc0HXaee9lfpJ4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "6346e503d332cc58cea3b380b75c647f406a004eab7ed0c69dec2126d4c8fc78",
+          "locator": "https://www.youtube.com/watch?v=5mKoXa9gRJU&lc=UgwJRheBugjU31ugO2F4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2025-09-15T17:21:55Z",
+          "selection_key": "5e41b3c5af66b14f54be1db5e1fa5ba818bed7cfa5c97a1382222adb820a6bdc",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgwJRheBugjU31ugO2F4AaABAg"
+        },
+        {
+          "captured_at": "2026-09-13T02:29:26+00:00",
+          "content_sha256": "0d06520ca1ac8ee24df3b1ea4728ddab9e53e16638dd8e1ea21036e1c699d06f",
+          "locator": "https://www.youtube.com/watch?v=oWCALKL3bkI&lc=UgzP1M1l4b5sC_k6nYF4AaABAg",
+          "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+          "published_at": "2026-02-18T00:04:46Z",
+          "selection_key": "621776742c4865f0e32a42d8ea4037f00eaf3889997968587b72614c1f7b19a1",
+          "source_family": "COMMUNITY_CONVERSATION",
+          "source_record_id": "youtube-comment:UgzP1M1l4b5sC_k6nYF4AaABAg"
+        }
+      ],
+      "quota_by_source_family": {
+        "COMMUNITY_CONVERSATION": 10,
+        "MARKETPLACE_COMMERCE": 10,
+        "SEARCH_TREND": 10
+      },
+      "requested": 30,
+      "selected": 30
+    },
+    "schema_version": 1,
+    "seed": "SEMANTIC_PROVIDER_DRY_RUN_V1"
+  },
+  "plan_sha256": "5272c5fc741771f10829ec24f5db0d46773f93891322419c33cae88496c59980",
+  "status": "DRY_RUN_PLAN_READY"
+}

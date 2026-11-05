@@ -1,0 +1,21 @@
+{
+  "cases": 40,
+  "domains": 10,
+  "expected_labels_provider_visible": false,
+  "fixture_sha256": "9f4de3c9773e50dcebb8f7e77c977145dd63da255c7f8887419ca8128bbeaf66",
+  "freeze_version": "PHASE4_4_5_UNSEEN_HOLDOUT_V2_FREEZE_V1",
+  "live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "mandatory_stop": "VALIDATE_FREEZE_OFFLINE_BEFORE_ANY_HOLDOUT_PROVIDER_CALL",
+  "max_jaccard_to_known_fixture": 0.2777777777777778,
+  "near_duplicate_threshold": 0.72,
+  "network_used": false,
+  "no_proposal": 20,
+  "prompt_change_after_freeze_allowed": false,
+  "proposal": 20,
+  "provider_execution_occurred": false,
+  "scientific_role": "FRESH_UNSEEN_HOLDOUT",
+  "source_f3_manifest_sha256": "e8a0ed4900b36283a8e83f6885eb62285ec723e9f605104a3d1200b69639969a",
+  "source_f4_manifest_sha256": "599cc8dd1c3c22324764bd7baa2946b38ed26b320a7025e26de0ab71c94e3e16",
+  "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "strict_surface_controls": 6
+}

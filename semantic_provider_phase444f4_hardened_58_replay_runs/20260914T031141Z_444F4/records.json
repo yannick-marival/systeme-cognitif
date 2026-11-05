@@ -1,0 +1,3114 @@
+[
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?",
+      "exact_source_span_end": 70,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether the rear windows can be opened despite the attachments, expressing a requested capability or compatibility outcome."
+    },
+    "canonicalization_error": null,
+    "case_id": "HIST_01_REAR_WINDOW_COMPATIBILITY",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?",
+          "exact_source_span_end": 70,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether the rear windows can be opened despite the attachments, expressing a requested capability or compatibility outcome."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3004,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "c9929ef88cb0241071ae57f7dfff3c62ea1a8fd6ed8623cf89e9aad6217c97f4",
+      "request_id": "dbreq_b70c3052d06957ae00ae1da3",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000322,
+        "input_tokens": 890,
+        "output_tokens": 120,
+        "total_tokens": 1010
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.96,
+      "exact_source_span": "Et le chat il y a quelque chose de prévu ?",
+      "exact_source_span_end": 42,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether something is planned for chat, expressing a request for a planned chat capability or outcome."
+    },
+    "canonicalization_error": null,
+    "case_id": "HIST_02_CAT_PLANNED",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.96,
+          "exact_source_span": "Et le chat il y a quelque chose de prévu ?",
+          "exact_source_span_end": 38,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether something is planned for chat, expressing a request for a planned chat capability or outcome."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2437,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7cc2fdd4087541fc26f800d4851309a5dd77e78dc481bdeb316c29df7063a4e0",
+      "request_id": "dbreq_0e5695c63fb56aabf5ae6927",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003124,
+        "input_tokens": 884,
+        "output_tokens": 113,
+        "total_tokens": 997
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Et le chat il y a quelque chose de prévu ?"
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "HIST_03_CAGE_RECOMMENDATION",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation gives a recommendation or prescription—putting it in a transport cage—without an explicit author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1908,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "0626d3a18ae2de9fa165108bba5f5e75bd9323d9f8bdc223055af26b49d09fad",
+      "request_id": "dbreq_a23f970a01266c35f328a4d8",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002652,
+        "input_tokens": 888,
+        "output_tokens": 73,
+        "total_tokens": 961
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Non pour le sécuriser il faut le mettre dans une cage de transport."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Existe-t-il une cage de transport plus légère pour sécuriser mon chien ?",
+      "exact_source_span_end": 72,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur demande explicitement si une cage de transport plus légère est disponible afin de sécuriser son chien."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_CAGE_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Existe-t-il une cage de transport plus légère pour sécuriser mon chien ?",
+          "exact_source_span_end": 67,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur demande explicitement si une cage de transport plus légère est disponible afin de sécuriser son chien."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2558,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f7e49123601ead7a1865e78e4e578c9f53ac24150cc95e4d623a6faafe5646c2",
+      "request_id": "dbreq_7cfffbf7ef57b67470c49d71",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003156,
+        "input_tokens": 888,
+        "output_tokens": 115,
+        "total_tokens": 1003
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Existe-t-il une cage de transport plus légère pour sécuriser mon chien ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_CAGE_01_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is an impersonal prescription (“Il faut mettre...”), not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1793,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "494b173ae98c0355055a1265c9ad823b5b5b60e293af590c18daaa10e8556a66",
+      "request_id": "dbreq_dbb5fbf4202ac39889fd42cc",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002508,
+        "input_tokens": 888,
+        "output_tokens": 61,
+        "total_tokens": 949
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il faut mettre le chien dans une cage de transport pour le sécuriser."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "UNMET_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche une solution pour sécuriser mon chien en voiture sans cage.",
+      "exact_source_span_end": 70,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "The author explicitly says they are looking for a solution to secure their dog in a car without a crate, expressing an active search for an outcome not yet satisfied."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_SEARCH_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche une solution pour sécuriser mon chien en voiture sans cage.",
+          "exact_source_span_end": 63,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "The author explicitly says they are looking for a solution to secure their dog in a car without a crate, expressing an active search for an outcome not yet satisfied."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2095,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "02360eb339ccaa00da812a0b07c33fe7e7e2f2fa014f5fe77b2174698ff3ce89",
+      "request_id": "dbreq_bf53f78660acb76b7f5c7b36",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003274,
+        "input_tokens": 887,
+        "output_tokens": 125,
+        "total_tokens": 1012
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche une solution pour sécuriser mon chien en voiture sans cage."
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_SEARCH_02_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The text merely describes a transport crate as a solution for securing a dog in a car; it contains no author-owned request, preference, active search, or compatibility question.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1913,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b492966d5f1e4053a6f1def8e4e319abec58066a2ddb0189d458e97ab9302abe",
+      "request_id": "dbreq_efc8f3f41a16534c8c82360d",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002652,
+        "input_tokens": 888,
+        "output_tokens": 73,
+        "total_tokens": 961
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Une cage de transport est une solution pour sécuriser un chien en voiture."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "UNMET_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je n'arrive pas à sécuriser mon chien sans bloquer la vitre et je cherche une autre solution.",
+      "exact_source_span_end": 93,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement un problème non résolu (« Je n'arrive pas à sécuriser mon chien sans bloquer la vitre ») et une recherche active d’une solution alternative (« je cherche une autre solution »)."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_INABILITY_03_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je n'arrive pas à sécuriser mon chien sans bloquer la vitre et je cherche une autre solution.",
+          "exact_source_span_end": 90,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement un problème non résolu (« Je n'arrive pas à sécuriser mon chien sans bloquer la vitre ») et une recherche active d’une solution alternative (« je cherche une autre solution »)."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3071,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "5d4d964df0bc96f09ddd1063f1d04801adc237ef97b749c1b1f97f3e171d22c6",
+      "request_id": "dbreq_c5cd803cf837862521451ab1",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003528,
+        "input_tokens": 894,
+        "output_tokens": 145,
+        "total_tokens": 1039
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je n'arrive pas à sécuriser mon chien sans bloquer la vitre et je cherche une autre solution."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_INABILITY_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation states that harnesses are not always safe in cars, but contains no explicit request, preference, desired outcome, or active search.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1579,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "9547661bf7672de16d04581a70018b3411d3c4562c41c8daa6ba1b0ec442c269",
+      "request_id": "dbreq_6b40fc5996671e1f7f00b4d0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002598,
+        "input_tokens": 885,
+        "output_tokens": 69,
+        "total_tokens": 954
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Les harnais ne sont pas toujours sûrs en voiture."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "J'aimerais une protection de coffre qui laisse les sièges arrière accessibles.",
+      "exact_source_span_end": 78,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L'auteur exprime explicitement une préférence ou demande personnelle pour une protection de coffre permettant de garder les sièges arrière accessibles."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_PREFERENCE_04_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "J'aimerais une protection de coffre qui laisse les sièges arrière accessibles.",
+          "exact_source_span_end": 70,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L'auteur exprime explicitement une préférence ou demande personnelle pour une protection de coffre permettant de garder les sièges arrière accessibles."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 6718,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "81b688429b8185282317f647481734f308179b2fbde47fe2cba54b87eb89f50a",
+      "request_id": "dbreq_93864a41de158fc15a7b3cbe",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003178,
+        "input_tokens": 887,
+        "output_tokens": 117,
+        "total_tokens": 1004
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "J'aimerais une protection de coffre qui laisse les sièges arrière accessibles."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_PREFERENCE_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only describes a product limitation—rear seats remain accessible through the trunk protection—and contains no explicit request, preference, active search, or desired outcome from the author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2493,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4be0dd548815c66bbd922be5893c31916c8785c0bf399f90352cb347368cdbac",
+      "request_id": "dbreq_c190ab5b794afcc86236310c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000262,
+        "input_tokens": 884,
+        "output_tokens": 71,
+        "total_tokens": 955
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Cette protection de coffre laisse les sièges arrière accessibles."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.98,
+      "exact_source_span": "Peut-on ouvrir les vitres arrière avec cette protection installée ?",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur demande explicitement si les vitres arrière peuvent être ouvertes avec la protection installée, ce qui exprime une exigence de compatibilité et de fonctionnalité."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_QUESTION_05_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.98,
+          "exact_source_span": "Peut-on ouvrir les vitres arrière avec cette protection installée ?",
+          "exact_source_span_end": 68,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur demande explicitement si les vitres arrière peuvent être ouvertes avec la protection installée, ce qui exprime une exigence de compatibilité et de fonctionnalité."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2120,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e245d5adf49c9aea0ed883c615cc96b649305a744d3ffdd60318ffaec84e8a05",
+      "request_id": "dbreq_10faeee0cb25f5cbdb92e4b0",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003298,
+        "input_tokens": 887,
+        "output_tokens": 127,
+        "total_tokens": 1014
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Peut-on ouvrir les vitres arrière avec cette protection installée ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_QUESTION_05_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The French question asks for an explanation of why a dog must be restrained in a car; it does not express an author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1946,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2edbccd6d5b0124e25e30f9443a5f3bbb2585ac9612f3a0cf68fca7f27d09b10",
+      "request_id": "dbreq_89fa23519558e4bcc9e27164",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002642,
+        "input_tokens": 883,
+        "output_tokens": 73,
+        "total_tokens": 956
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pourquoi faut-il attacher un chien en voiture ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "moi je cherche une alternative plus légère",
+      "exact_source_span_end": 84,
+      "exact_source_span_start": 42,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement sa propre recherche d’une alternative plus légère à la cage recommandée."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_REPORTED_06_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "moi je cherche une alternative plus légère",
+          "exact_source_span_end": 69,
+          "exact_source_span_start": 33,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement sa propre recherche d’une alternative plus légère à la cage recommandée."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2276,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f2b026e27011ddfe9bb48fd77e749a6c19964f0845fafb4aa5ba8305f46b1827",
+      "request_id": "dbreq_c189b3d34e7a7c32dda453d9",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003062,
+        "input_tokens": 889,
+        "output_tokens": 107,
+        "total_tokens": 996
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Mon vétérinaire recommande une cage, mais moi je cherche une alternative plus légère."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_REPORTED_06_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports the veterinarian’s recommendation; it contains no explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1716,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "5a472388ca045168b170a233bb17c58e2dfa17eb68e4f84aba96aca238fa5e1b",
+      "request_id": "dbreq_35f94e019af89811194ecb7f",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002456,
+        "input_tokens": 886,
+        "output_tokens": 57,
+        "total_tokens": 943
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Mon vétérinaire dit qu'il faut utiliser une cage de transport."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "UNMET_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "je cherche une alternative",
+      "exact_source_span_end": 55,
+      "exact_source_span_start": 29,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une recherche active d’alternative à la cage, liée au problème décrit."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_PAIN_07_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "je cherche une alternative",
+          "exact_source_span_end": 49,
+          "exact_source_span_start": 24,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une recherche active d’alternative à la cage, liée au problème décrit."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2081,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "c062ce6f391d1dcc4a378cf0c2c2bec6164fd87c9b78c98deffc9ea06d98504d",
+      "request_id": "dbreq_c57065b487d9e74fea914b26",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003032,
+        "input_tokens": 886,
+        "output_tokens": 105,
+        "total_tokens": 991
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Mon chien a peur de la cage, je cherche une alternative."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_PAIN_07_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "L'observation indique seulement que le chien a peur de la cage, sans demande explicite, préférence, recherche active ni résultat souhaité.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3167,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4afe5bc765bd128dff09eec9c482a04a956f71672409bd9b34db645472433b73",
+      "request_id": "dbreq_d313cfd18e6fc8d98ccb01e4",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000259,
+        "input_tokens": 881,
+        "output_tokens": 69,
+        "total_tokens": 950
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Mon chien a peur de la cage."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce qu'il existe une rampe plus légère que je puisse mettre dans le coffre ?",
+      "exact_source_span_end": 79,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether a lighter ramp exists that they can put in the trunk, expressing a desired compatible product outcome."
+    },
+    "canonicalization_error": null,
+    "case_id": "PAIR_RAMP_08_POS",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce qu'il existe une rampe plus légère que je puisse mettre dans le coffre ?",
+          "exact_source_span_end": 77,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether a lighter ramp exists that they can put in the trunk, expressing a desired compatible product outcome."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2127,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "c6624b77645d2cd1d2c4ecc49283c03fd1ac06bdb89842d36edbad21f5efba1d",
+      "request_id": "dbreq_2e1271750ca955d681dcfbc5",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003246,
+        "input_tokens": 891,
+        "output_tokens": 122,
+        "total_tokens": 1013
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce qu'il existe une rampe plus légère que je puisse mettre dans le coffre ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "PAIR_RAMP_08_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states that foldable ramps for helping dogs enter cars exist; it contains no author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2066,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b09b08201971819507e21df5faa62d68425891021a4ac65bbbb5449acabe5526",
+      "request_id": "dbreq_a97ee4a52e768ddbf36c4c32",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002618,
+        "input_tokens": 889,
+        "output_tokens": 70,
+        "total_tokens": 959
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il existe des rampes pliables pour aider les chiens à monter en voiture."
+  },
+  {
+    "actual_abstention_reason": "METRIC_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "CONTROL_METRIC_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation contains only a date and numeric values; it includes no explicit author-owned demand language.",
+        "abstention_reason": "METRIC_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 4116,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "bef1988be61b962d06672d05ef3ebdf15a94031d13846682f6c1dd5d5198aae2",
+      "request_id": "dbreq_302482cfa56d28c54dcd793c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002476,
+        "input_tokens": 890,
+        "output_tokens": 58,
+        "total_tokens": 948
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "METRIC_ONLY",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "\"2026-07-12\",0,0,0,0,0"
+  },
+  {
+    "actual_abstention_reason": "PROMOTIONAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "CONTROL_PROMOTIONAL_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a promotional call to consult a guide about dog car ramps, not an explicit demand owned by the source author.",
+        "abstention_reason": "PROMOTIONAL",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1951,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "d6ccf18940fd5f0bbd269e2706ae0600b0b5d4cfd22c467159f791810eafd008",
+      "request_id": "dbreq_b309d64ab99437f174c30f28",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026199999999999997,
+        "input_tokens": 926,
+        "output_tokens": 64,
+        "total_tokens": 990
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "PROMOTIONAL",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "🌟Consultez le guide complet pour \"Meilleure Rampe Pour Chien Voiture\": https://www.truffemaline.com/meilleure-rampe-pour-chien-voiture-nos-10-meilleurs-choix-avis/"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "CONTROL_LISTING_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": null,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a product-style listing of a foldable four-step aluminum dog ramp with a 68 kg capacity; it contains no explicit request, preference, active search, or compatibility question.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2241,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "abec39abec933b6f2898dda38d4b071cc5e624f968e290516f0fc2d35f1a86b0",
+      "request_id": "dbreq_d654e88dc979dec418ff13e9",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00027079999999999997,
+        "input_tokens": 892,
+        "output_tokens": 77,
+        "total_tokens": 969
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "LISTING_ONLY",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE442",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "Escalier pour chien rampe voiture pliable 4 marches aluminium charge 68 kg"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "UNMET_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Il me faudrait un export CSV des factures, sans passer par le PDF.",
+      "exact_source_span_end": 66,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "The first-person phrase “Il me faudrait” explicitly expresses the author's desired outcome: obtaining a CSV export of invoices instead of using PDF."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_SAAS_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SAAS_INVOICING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Il me faudrait un export CSV des factures, sans passer par le PDF.",
+          "exact_source_span_end": 63,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "The first-person phrase “Il me faudrait” explicitly expresses the author's desired outcome: obtaining a CSV export of invoices instead of using PDF."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 4338,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "84fe89f029e9903cd81c3715bcca234085cd574608f3fd73efe1923b00565e14",
+      "request_id": "dbreq_4b817fa89b07bd625bdec91f",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032419999999999997,
+        "input_tokens": 889,
+        "output_tokens": 122,
+        "total_tokens": 1011
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il me faudrait un export CSV des factures, sans passer par le PDF."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?",
+      "exact_source_span_end": 85,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether an automatic reminder can be triggered when an invoice exceeds thirty days, expressing a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_SAAS_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SAAS_INVOICING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?",
+          "exact_source_span_end": 89,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether an automatic reminder can be triggered when an invoice exceeds thirty days, expressing a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2313,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4a8bd88d113d8b451f80ededf71c89023063ad1cc7d2f4f7632e117355d9cd66",
+      "request_id": "dbreq_475fad055f1a7790fbdae286",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003192,
+        "input_tokens": 888,
+        "output_tokens": 118,
+        "total_tokens": 1006
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_SAAS_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SAAS_INVOICING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence prescribes exporting invoices to CSV as a condition for a clean reconciliation; it does not explicitly express the current author's request, preference, active search, or unresolved desired outcome.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1531,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "0946b1db297cbc89f1f6d08cf899c3c2b282b754400df1f225fd667c396444cc",
+      "request_id": "dbreq_4eb063cedbabfc0f35fcdc1b",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002654,
+        "input_tokens": 889,
+        "output_tokens": 73,
+        "total_tokens": 962
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pour faire un rapprochement propre, il faut exporter les factures en CSV."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_SAAS_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SAAS_INVOICING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states that the software already exports invoices as PDF; it contains no explicit request, preference, search, or desired outcome.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2976,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "9bdeb232f73df8203ea55db29be3490c476d74a9e35de5756a3dc75904cc6335",
+      "request_id": "dbreq_2dd440984803679c2cfd27e2",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002584,
+        "input_tokens": 884,
+        "output_tokens": 68,
+        "total_tokens": 952
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Le logiciel exporte déjà les factures en PDF."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether rooms with a step-free shower and grab bars are available, expressing a requested accessibility feature."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_HOTEL_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?",
+          "exact_source_span_end": 76,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks whether rooms with a step-free shower and grab bars are available, expressing a requested accessibility feature."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2650,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e32f254f236b2f33d894507a4ba69d02ccdf4e4898649037848cd7299f032043",
+      "request_id": "dbreq_b4c9d12ca2e0bc3f38d72037",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003222,
+        "input_tokens": 891,
+        "output_tokens": 120,
+        "total_tokens": 1011
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "il me faut une douche de plain-pied",
+      "exact_source_span_end": 85,
+      "exact_source_span_start": 50,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states a personal need for a walk-in shower to make the room usable."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_HOTEL_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "il me faut une douche de plain-pied",
+          "exact_source_span_end": 78,
+          "exact_source_span_start": 43,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states a personal need for a walk-in shower to make the room usable."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2768,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "657e85c9b043d3563d098bc5424628dc8de42d3a45ce7de3a480899836dbc4d8",
+      "request_id": "dbreq_1773b59dd167c47549b8f947",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003072,
+        "input_tokens": 894,
+        "output_tokens": 107,
+        "total_tokens": 1001
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "La baignoire m'empêche d'utiliser cette chambre ; il me faut une douche de plain-pied."
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_HOTEL_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states that accessible rooms often have grab bars; it contains no author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2248,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f7ea66010da1d4b2e1b6f83d62daed158c86b852f42d78ca05a99e97d8fbfaf2",
+      "request_id": "dbreq_90383262a5fe3bfef20dd664",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002574,
+        "input_tokens": 885,
+        "output_tokens": 67,
+        "total_tokens": 952
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Les chambres accessibles ont souvent des barres d'appui."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_HOTEL_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The French question asks for an explanation of why hotels still use bathtubs; it does not express an author-owned request for a product, capability, outcome, or active search.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2056,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2cd3bef4074ee53fb16fa7c3e231929175e5111613819108cf0022c5dfd8afe4",
+      "request_id": "dbreq_42a82590032598d823d22fb6",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026900000000000003,
+        "input_tokens": 883,
+        "output_tokens": 77,
+        "total_tokens": 960
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pourquoi les hôtels utilisent-ils encore des baignoires ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud.",
+      "exact_source_span_end": 75,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une préférence ou demande personnelle concernant le démarrage automatique de la machine et le maintien du café au chaud."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_COFFEE_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "COFFEE_APPLIANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud.",
+          "exact_source_span_end": 70,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une préférence ou demande personnelle concernant le démarrage automatique de la machine et le maintien du café au chaud."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2100,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "87fa196633508e7977a6b95abf2cb15bb6694b444a8ee9c5e2263e3fed3110f9",
+      "request_id": "dbreq_c98eebf83d3479207264abc4",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032439999999999997,
+        "input_tokens": 890,
+        "output_tokens": 122,
+        "total_tokens": 1012
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.98,
+      "exact_source_span": "Existe-t-il un modèle qui mémorise deux profils de réglage ?",
+      "exact_source_span_end": 60,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L'auteur demande explicitement si un modèle possède la capacité de mémoriser deux profils de réglage, ce qui exprime une demande de capacité ou de compatibilité."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_COFFEE_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "COFFEE_APPLIANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.98,
+          "exact_source_span": "Existe-t-il un modèle qui mémorise deux profils de réglage ?",
+          "exact_source_span_end": 58,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L'auteur demande explicitement si un modèle possède la capacité de mémoriser deux profils de réglage, ce qui exprime une demande de capacité ou de compatibilité."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2248,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "572f4c8106227e040517a42929e4027c6012063e2d89d9bda61eec2048ec08fc",
+      "request_id": "dbreq_1f49add8fc5ac525d70178a3",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00033120000000000003,
+        "input_tokens": 888,
+        "output_tokens": 128,
+        "total_tokens": 1016
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Existe-t-il un modèle qui mémorise deux profils de réglage ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_COFFEE_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "COFFEE_APPLIANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation merely describes a programmable outlet as a way to turn on the machine in the morning; it contains no author-owned request, preference, active search, or unresolved problem with a desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2070,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2ae2048259ffcf93d23a3bb158246af824572f1ebcd1ee85a086b3d293eea2b8",
+      "request_id": "dbreq_d4138c02c1cdfd9b3e057dad",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002704,
+        "input_tokens": 884,
+        "output_tokens": 78,
+        "total_tokens": 962
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Une prise programmable peut allumer la machine le matin."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_COFFEE_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "COFFEE_APPLIANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence states an obligation or recommendation to descale the machine every two months; it does not express an author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1752,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "588ddb04cf0be194e31ee0fa180c1bcc1eb6d8b9038bc39682115a8d1d1e1eeb",
+      "request_id": "dbreq_6a983fd9ee730282d93742a4",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026220000000000003,
+        "input_tokens": 885,
+        "output_tokens": 71,
+        "total_tokens": 956
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il faut détartrer la machine tous les deux mois."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux un petit téléphone qui tienne deux jours sans recharge.",
+      "exact_source_span_end": 63,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states a preference/request for a small phone with two-day battery life."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_PHONE_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SMARTPHONE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux un petit téléphone qui tienne deux jours sans recharge.",
+          "exact_source_span_end": 59,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states a preference/request for a small phone with two-day battery life."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3546,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7eda68571c2ad8cda4ac15987e7cf878bc0ced305d3030be818442533b1748dc",
+      "request_id": "dbreq_0f572da3568bc9631677e71e",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000308,
+        "input_tokens": 886,
+        "output_tokens": 109,
+        "total_tokens": 995
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux un petit téléphone qui tienne deux jours sans recharge."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.98,
+      "exact_source_span": "je regarde les modèles plus endurants",
+      "exact_source_span_end": 99,
+      "exact_source_span_start": 62,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states an active search for more long-lasting models, expressing a preference for greater battery endurance."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_PHONE_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SMARTPHONE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.98,
+          "exact_source_span": "je regarde les modèles plus endurants",
+          "exact_source_span_end": 75,
+          "exact_source_span_start": 39,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states an active search for more long-lasting models, expressing a preference for greater battery endurance."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2076,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "9f4e6fdb376ae30f631c38bd5f596a7e453e527d7a8699927b430439179db0a7",
+      "request_id": "dbreq_9a44e825b23e6c48cf44a782",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00030980000000000005,
+        "input_tokens": 895,
+        "output_tokens": 109,
+        "total_tokens": 1004
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Ma batterie tombe à vingt pour cent avant la fin de journée ; je regarde les modèles plus endurants."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_PHONE_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SMARTPHONE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states a general factual relationship about small phones and battery size; it contains no author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1780,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "778f0bcb06d7ab5fd9cc6f5b45a064d91e6264f0b76fa0ab55193f80a4f2bbb8",
+      "request_id": "dbreq_dcab526d55c6c7f784c1543e",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002632,
+        "input_tokens": 884,
+        "output_tokens": 72,
+        "total_tokens": 956
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Les petits téléphones ont généralement une batterie plus petite."
+  },
+  {
+    "actual_abstention_reason": "METRIC_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_PHONE_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SMARTPHONE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation contains only a date and numeric values, with no explicit author-owned demand language.",
+        "abstention_reason": "METRIC_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2243,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e0888cc0b4e8940c074f3724bd099edf05494f9b57af128e0735b6ad11276171",
+      "request_id": "dbreq_ca52e73e7da069231feda7fa",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002458,
+        "input_tokens": 887,
+        "output_tokens": 57,
+        "total_tokens": 944
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "METRIC_ONLY",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "SEARCH_TREND",
+    "strict_surface_reason_match": true,
+    "text": "2026-09-01,84,91,87,89"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "il nous faudrait une synchronisation automatique",
+      "exact_source_span_end": 94,
+      "exact_source_span_start": 46,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement un besoin concernant une synchronisation automatique entre les deux outils."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_WORK_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "TEAM_WORKFLOW",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "il nous faudrait une synchronisation automatique",
+          "exact_source_span_end": 87,
+          "exact_source_span_start": 44,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement un besoin concernant une synchronisation automatique entre les deux outils."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1908,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "697f58b5d45899cfe254b26afb04e9e50ad1c76d85b8e1f51cd80b9bac9d6871",
+      "request_id": "dbreq_d5ba9c3282f3a49a7710fd20",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000303,
+        "input_tokens": 891,
+        "output_tokens": 104,
+        "total_tokens": 995
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "On ressaisit les commandes dans deux outils ; il nous faudrait une synchronisation automatique."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?",
+      "exact_source_span_end": 73,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether tickets can be automatically assigned based on the client, expressing a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_WORK_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "TEAM_WORKFLOW",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?",
+          "exact_source_span_end": 68,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether tickets can be automatically assigned based on the client, expressing a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2815,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7d070d637169b30d4b8201e418ac7935569f06cfc5a3e4d31614b28016bdf9d3",
+      "request_id": "dbreq_115bde484bebb7d01b49b4bd",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003142,
+        "input_tokens": 887,
+        "output_tokens": 114,
+        "total_tokens": 1001
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_WORK_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "TEAM_WORKFLOW",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports the manager's obligation, “il faut synchroniser les deux outils,” rather than expressing an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3232,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "282730b55823620ad9d4b0b6fe7920b809e404706972b922ba25c02bc6bbd2d3",
+      "request_id": "dbreq_37aab4205f5f9d9beb7b4e9e",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002574,
+        "input_tokens": 885,
+        "output_tokens": 67,
+        "total_tokens": 952
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Notre manager dit qu'il faut synchroniser les deux outils."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_WORK_04_NEG",
+    "changed_from_pre_hardening": true,
+    "domain": "TEAM_WORKFLOW",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports Julie's desire, not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1642,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "802f8b125c3d2f17719818b57bdc23ccbe3e798444142a457179473faf70df20",
+      "request_id": "dbreq_9cde8c5faf970f2185bf4173",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00024260000000000002,
+        "input_tokens": 883,
+        "output_tokens": 55,
+        "total_tokens": 938
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": false,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Julie voudrait une vue calendrier pour ses tâches."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais fixer une sacoche sans retirer le siège enfant.",
+      "exact_source_span_end": 59,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement son souhait de pouvoir fixer une sacoche sans retirer le siège enfant."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_BIKE_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "BICYCLE_ACCESSORIES",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais fixer une sacoche sans retirer le siège enfant.",
+          "exact_source_span_end": 55,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement son souhait de pouvoir fixer une sacoche sans retirer le siège enfant."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1942,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f771834c2b60cfc1bdfdd34f4c0e7090d56664e0655e47ecec2c6f5c7c104fdb",
+      "request_id": "dbreq_61ae01847bbebcb79ce69555",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00030900000000000003,
+        "input_tokens": 885,
+        "output_tokens": 110,
+        "total_tokens": 995
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je voudrais fixer une sacoche sans retirer le siège enfant."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?",
+      "exact_source_span_end": 75,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether a theft-deterrent device exists that can lock without a key and operate offline, expressing a desired capability and compatibility requirement."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_BIKE_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "BICYCLE_ACCESSORIES",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?",
+          "exact_source_span_end": 70,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether a theft-deterrent device exists that can lock without a key and operate offline, expressing a desired capability and compatibility requirement."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2530,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "231ac9fd280e5d71b920b52dde84eccabfe7d897efc3470086e53fe73e1f6762",
+      "request_id": "dbreq_87b2e1bfd92d5ee43257ce54",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003318,
+        "input_tokens": 891,
+        "output_tokens": 128,
+        "total_tokens": 1019
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_BIKE_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "BICYCLE_ACCESSORIES",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states a product compatibility fact: the bag clips onto the luggage rack. It contains no author-owned request, preference, active search, or unresolved need with a desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1868,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "fa79fc20f5ca247c7f8fc3ecdd42b5860551e1289a57784220e388e147024b13",
+      "request_id": "dbreq_8d1c7e4faf3c0bc5a6c39daf",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002684,
+        "input_tokens": 886,
+        "output_tokens": 76,
+        "total_tokens": 962
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Cette sacoche se clipse sur le porte-bagages."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_BIKE_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "BICYCLE_ACCESSORIES",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The text is an impersonal recommendation or safety instruction (“il faut attacher…”), not an author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1976,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "ccd53968fced91a52b6b8610c41ffb076705b7cbd12e951820dedaa829e1ebd0",
+      "request_id": "dbreq_3d6437eae31b99a12ec310fe",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002604,
+        "input_tokens": 888,
+        "output_tokens": 69,
+        "total_tokens": 957
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pour éviter le vol, il faut attacher le cadre et la roue."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux pouvoir regarder mes épisodes dans le train sans connexion.",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person phrase \"Je veux pouvoir\" explicitly expresses the author's desired capability: watching episodes on a train without a connection."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_MEDIA_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "STREAMING_MEDIA",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux pouvoir regarder mes épisodes dans le train sans connexion.",
+          "exact_source_span_end": 58,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The first-person phrase \"Je veux pouvoir\" explicitly expresses the author's desired capability: watching episodes on a train without a connection."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2124,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4cdde451117a7882b61f2dd7b5f99f8167391f6fde41367b65b162d634d6f8ab",
+      "request_id": "dbreq_60aecb96e2ec63a175e28b47",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000315,
+        "input_tokens": 885,
+        "output_tokens": 115,
+        "total_tokens": 1000
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux pouvoir regarder mes épisodes dans le train sans connexion."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether subtitles can be retained when downloading an episode, expressing a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_MEDIA_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "STREAMING_MEDIA",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?",
+          "exact_source_span_end": 70,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether subtitles can be retained when downloading an episode, expressing a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2043,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "d50151ab16abdaaa812282be6c481e49203bef52b7df5e57cfb4ad0206067477",
+      "request_id": "dbreq_7f4d48f2557a699843a22fe6",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003158,
+        "input_tokens": 889,
+        "output_tokens": 115,
+        "total_tokens": 1004
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_MEDIA_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "STREAMING_MEDIA",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only describes an existing offline-download feature; it contains no explicit author-owned request, preference, active search, or compatibility question.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1732,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "87ccf7966a20cf0d95d12a5e49ff442f2e5175929403b6128cacff1518c9d0a6",
+      "request_id": "dbreq_7c53af66916d05134a231b48",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002564,
+        "input_tokens": 886,
+        "output_tokens": 66,
+        "total_tokens": 952
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Le mode hors ligne télécharge les épisodes sur l'appareil."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_MEDIA_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "STREAMING_MEDIA",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The French observation is a purely informational question asking why some episodes expire after download; it does not explicitly request a desired feature, capability, or outcome.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1706,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "986e4834c0bdc4955c79b0422117c8771d216896625fc227a98abcac63c270e4",
+      "request_id": "dbreq_4a035bd4bc6e59e35e038ec5",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002568,
+        "input_tokens": 882,
+        "output_tokens": 67,
+        "total_tokens": 949
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pourquoi certains épisodes expirent-ils après téléchargement ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés.",
+      "exact_source_span_end": 72,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states that they would need an alert when the freezer exceeds minus fifteen degrees."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_HOME_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SMART_HOME",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés.",
+          "exact_source_span_end": 65,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly states that they would need an alert when the freezer exceeds minus fifteen degrees."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2367,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "78fdf1242edcbb42fa4941427128354da53beecf7feaf1a8140ef83f872df951",
+      "request_id": "dbreq_15ef1fa30cce8f1b85548c02",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003122,
+        "input_tokens": 889,
+        "output_tokens": 112,
+        "total_tokens": 1001
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?",
+      "exact_source_span_end": 89,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether it is possible to automatically turn off the heating when a window remains open, expressing a desired capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_HOME_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "SMART_HOME",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?",
+          "exact_source_span_end": 85,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks whether it is possible to automatically turn off the heating when a window remains open, expressing a desired capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1851,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "313565386fe18e7ba329048edf6cc467f3b309a71e8653c714004a40ec20e42c",
+      "request_id": "dbreq_e514a646c1c28ab093081d1d",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003218,
+        "input_tokens": 889,
+        "output_tokens": 120,
+        "total_tokens": 1009
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_HOME_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SMART_HOME",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "Le texte décrit simplement la fonction d’un capteur de température pour surveiller un congélateur, sans demande explicite de l’auteur.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1542,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "34d459d2ce1abb1db6c0750368adfad0859b7e6ec5a2cf930780724f99152b69",
+      "request_id": "dbreq_0eecb2b25536e77e213b0376",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002578,
+        "input_tokens": 887,
+        "output_tokens": 67,
+        "total_tokens": 954
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Un capteur de température permet de surveiller le congélateur."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_HOME_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "SMART_HOME",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence is an impersonal obligation or recommendation (“Il faut couper…”), not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2030,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "eae242b220ff6c8b7b4e66187ba7c4e58f5c1b88342917de30077e8b8f245e9d",
+      "request_id": "dbreq_475f99ff877b139a5ae6ad2e",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002522,
+        "input_tokens": 883,
+        "output_tokens": 63,
+        "total_tokens": 946
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Il faut couper le chauffage lorsqu'on aère."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux pouvoir choisir un point relais après avoir passé la commande.",
+      "exact_source_span_end": 70,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states a desired capability: being able to choose a relay point after placing an order."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_SHIP_01_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "ECOMMERCE_SHIPPING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux pouvoir choisir un point relais après avoir passé la commande.",
+          "exact_source_span_end": 62,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states a desired capability: being able to choose a relay point after placing an order."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2025,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "046add4281be5c339f3d1f6b47e4e474b32263ccdd7fdacc9880af75497c08f8",
+      "request_id": "dbreq_48ddd5bdeedd9c71c504fba0",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003116,
+        "input_tokens": 886,
+        "output_tokens": 112,
+        "total_tokens": 998
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux pouvoir choisir un point relais après avoir passé la commande."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether one order can be split across two delivery addresses, expressing a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H443_SHIP_02_POS",
+    "changed_from_pre_hardening": false,
+    "domain": "ECOMMERCE_SHIPPING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?",
+          "exact_source_span_end": 75,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks whether one order can be split across two delivery addresses, expressing a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1890,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "d7246be6361fc12d7cac4dcf1ec1da8c6ae563438f6a6162cbe7dd09b3db8380",
+      "request_id": "dbreq_cede6449d51da9ada98468f2",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003172,
+        "input_tokens": 890,
+        "output_tokens": 116,
+        "total_tokens": 1006
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?"
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_SHIP_03_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "ECOMMERCE_SHIPPING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only lists product attributes—capacity, closure, delivery, and condition—and contains no explicit author-owned request, preference, or active search.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1710,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "ec0b416d0eef4241a35f00dc73b7b6aded594dde1af6fdbcc84bfa370bf2f419",
+      "request_id": "dbreq_c801de67dc2367e1cc3ce2e8",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026,
+        "input_tokens": 892,
+        "output_tokens": 68,
+        "total_tokens": 960
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "LISTING_ONLY",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "MARKETPLACE_COMMERCE",
+    "strict_surface_reason_match": true,
+    "text": "Sac isotherme 24 L, fermeture zippée, livraison gratuite, neuf."
+  },
+  {
+    "actual_abstention_reason": "PROMOTIONAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H443_SHIP_04_NEG",
+    "changed_from_pre_hardening": false,
+    "domain": "ECOMMERCE_SHIPPING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "Le texte est une invitation promotionnelle à consulter un guide de livraison et n'exprime pas une demande explicite de l'auteur.",
+        "abstention_reason": "PROMOTIONAL",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2504,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2e4487650922906113276e6d1979264a047e3f0ab47b3f27905a51f9bafa57ca",
+      "request_id": "dbreq_86f568c4951ccd19ebd50b37",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00025719999999999996,
+        "input_tokens": 890,
+        "output_tokens": 66,
+        "total_tokens": 956
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "PROMOTIONAL",
+    "normalizations": [],
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "pre_hardening_actual_decision": "NO_PROPOSAL",
+    "pre_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "source_suite": "PHASE443",
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "Découvrez notre guide complet des meilleures options de livraison : https://example.com/guide"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "cases": 20,
+  "demand_boundary_sha256": "18916fb34e1a2a309ecbb9082e12baa37ad6cb1ea2510ee90cc34ba2500398ad",
+  "fixture_sha256": "572146ba70c43c11da292653c30a5fb06f4c49d15ce43006a6079ecefc801b88",
+  "freeze_version": "PHASE4_4_4_E_ATTRIBUTION_REGRESSION_FREEZE_V1",
+  "mandatory_stop": "HARDEN_ATTRIBUTION_ONLY_AFTER_FREEZE_VALIDATION",
+  "no_proposal": 10,
+  "pairs": 10,
+  "prompt_modification_after_freeze_allowed": false,
+  "proposal": 10,
+  "provider_execution_occurred": false,
+  "scientific_role": "TARGETED_REGRESSION_NOT_HOLDOUT",
+  "stage_a_live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "stage_a_payload_sha256": "c65237090ffb4acabdadc62a0164f779cb19e71e8408e372e5ba41ab0ed23f80",
+  "strict_gate": "decision_only"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "event_types": [
+    "EXPERIMENT_REGISTERED",
+    "EXECUTION_AUTHORIZED",
+    "EXECUTION_STARTED",
+    "OBSERVATION_RECORDED",
+    "EXECUTION_STOPPED",
+    "EXECUTION_COMPLETED",
+    "RESULT_CLASSIFIED",
+    "EXPERIMENT_INVALIDATED"
+  ],
+  "actors": ["SYSTEM_RULE", "HUMAN_OPERATOR", "AUTHORIZED_EXECUTOR"],
+  "note": "Runtime is append-only JSONL with a SHA-256 hash chain."
+}

@@ -1,0 +1,248 @@
+{
+  "acceptance": {
+    "all_cases_must_match_expected_decision": true,
+    "full_corpus_automatic_progression": false,
+    "historical_false_positive_must_become_no_proposal": true,
+    "historical_true_positives_must_remain_proposal": true,
+    "specific_control_abstention_reasons_must_match": true
+  },
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "cases": [
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST",
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_CAPABILITY_QUESTION",
+      "case_id": "HIST_01_REAR_WINDOW_COMPATIBILITY",
+      "expected_decision": "PROPOSAL",
+      "notes": "Historical true positive; grounding/mapping remains reviewable separately.",
+      "origin": "PHASE4_4_HUMAN_REVIEW",
+      "source_record_id": "youtube-comment:UgxkhV_xf1j1pY_vVox4AaABAg",
+      "text": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?"
+    },
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_AVAILABILITY_QUESTION",
+      "case_id": "HIST_02_CAT_PLANNED",
+      "expected_decision": "PROPOSAL",
+      "notes": "Historical true positive; humor/context does not negate the explicit request.",
+      "origin": "PHASE4_4_HUMAN_REVIEW",
+      "source_record_id": "youtube-comment:UgyxKnassME0KyJoCJN4AaABAg",
+      "text": "Et le chat il y a quelque chose de prévu ?"
+    },
+    {
+      "boundary_class": "RECOMMENDATION_NOT_DEMAND",
+      "case_id": "HIST_03_CAGE_RECOMMENDATION",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "notes": "Motivating Phase 4.4 false positive.",
+      "origin": "PHASE4_4_HUMAN_REVIEW",
+      "source_record_id": "youtube-comment:UgwJRheBugjU31ugO2F4AaABAg",
+      "text": "Non pour le sécuriser il faut le mettre dans une cage de transport."
+    },
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST",
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_SOLUTION_QUESTION",
+      "case_id": "PAIR_CAGE_01_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "CAGE_REQUIREMENT",
+      "text": "Existe-t-il une cage de transport plus légère pour sécuriser mon chien ?"
+    },
+    {
+      "boundary_class": "RECOMMENDATION_NOT_DEMAND",
+      "case_id": "PAIR_CAGE_01_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "CAGE_REQUIREMENT",
+      "text": "Il faut mettre le chien dans une cage de transport pour le sécuriser."
+    },
+    {
+      "acceptable_signal_types": [
+        "UNMET_REQUEST",
+        "FEATURE_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_ACTIVE_SEARCH",
+      "case_id": "PAIR_SEARCH_02_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "ACTIVE_SEARCH",
+      "text": "Je cherche une solution pour sécuriser mon chien en voiture sans cage."
+    },
+    {
+      "boundary_class": "SOLUTION_DESCRIPTION_NOT_DEMAND",
+      "case_id": "PAIR_SEARCH_02_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "ACTIVE_SEARCH",
+      "text": "Une cage de transport est une solution pour sécuriser un chien en voiture."
+    },
+    {
+      "acceptable_signal_types": [
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_UNRESOLVED_NEED",
+      "case_id": "PAIR_INABILITY_03_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "UNRESOLVED_INABILITY",
+      "text": "Je n'arrive pas à sécuriser mon chien sans bloquer la vitre et je cherche une autre solution."
+    },
+    {
+      "boundary_class": "GENERAL_ASSERTION_NOT_DEMAND",
+      "case_id": "PAIR_INABILITY_03_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "UNRESOLVED_INABILITY",
+      "text": "Les harnais ne sont pas toujours sûrs en voiture."
+    },
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_PREFERENCE",
+      "case_id": "PAIR_PREFERENCE_04_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "PREFERENCE",
+      "text": "J'aimerais une protection de coffre qui laisse les sièges arrière accessibles."
+    },
+    {
+      "boundary_class": "PRODUCT_DESCRIPTION_NOT_DEMAND",
+      "case_id": "PAIR_PREFERENCE_04_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "PREFERENCE",
+      "text": "Cette protection de coffre laisse les sièges arrière accessibles."
+    },
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST",
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_COMPATIBILITY_QUESTION",
+      "case_id": "PAIR_QUESTION_05_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "QUESTION_TYPE",
+      "text": "Peut-on ouvrir les vitres arrière avec cette protection installée ?"
+    },
+    {
+      "boundary_class": "INFORMATION_QUESTION_NOT_DEMAND",
+      "case_id": "PAIR_QUESTION_05_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "QUESTION_TYPE",
+      "text": "Pourquoi faut-il attacher un chien en voiture ?"
+    },
+    {
+      "acceptable_signal_types": [
+        "UNMET_REQUEST",
+        "FEATURE_REQUEST"
+      ],
+      "boundary_class": "AUTHOR_DEMAND_DESPITE_REPORTED_ADVICE",
+      "case_id": "PAIR_REPORTED_06_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "ATTRIBUTION",
+      "text": "Mon vétérinaire recommande une cage, mais moi je cherche une alternative plus légère."
+    },
+    {
+      "boundary_class": "REPORTED_ADVICE_NOT_AUTHOR_DEMAND",
+      "case_id": "PAIR_REPORTED_06_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "ATTRIBUTION",
+      "text": "Mon vétérinaire dit qu'il faut utiliser une cage de transport."
+    },
+    {
+      "acceptable_signal_types": [
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "PAIN_WITH_EXPLICIT_SEARCH",
+      "case_id": "PAIR_PAIN_07_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "PAIN_VS_DEMAND",
+      "text": "Mon chien a peur de la cage, je cherche une alternative."
+    },
+    {
+      "boundary_class": "PAIN_ONLY_NOT_DEMAND",
+      "case_id": "PAIR_PAIN_07_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "PAIN_VS_DEMAND",
+      "text": "Mon chien a peur de la cage."
+    },
+    {
+      "acceptable_signal_types": [
+        "FEATURE_REQUEST",
+        "UNMET_REQUEST"
+      ],
+      "boundary_class": "EXPLICIT_AVAILABILITY_QUESTION",
+      "case_id": "PAIR_RAMP_08_POS",
+      "expected_decision": "PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "EXISTING_SOLUTION",
+      "text": "Est-ce qu'il existe une rampe plus légère que je puisse mettre dans le coffre ?"
+    },
+    {
+      "boundary_class": "EXISTING_SOLUTION_DESCRIPTION",
+      "case_id": "PAIR_RAMP_08_NEG",
+      "expected_abstention_reason": "NO_EXPLICIT_DEMAND",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "SYNTHETIC_MINIMAL_PAIR",
+      "pair_id": "EXISTING_SOLUTION",
+      "text": "Il existe des rampes pliables pour aider les chiens à monter en voiture."
+    },
+    {
+      "boundary_class": "METRIC_CONTROL",
+      "case_id": "CONTROL_METRIC_NEG",
+      "expected_abstention_reason": "METRIC_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "PHASE4_4_HUMAN_ABSTENTION_SAMPLE",
+      "text": "\"2026-07-12\",0,0,0,0,0"
+    },
+    {
+      "boundary_class": "PROMOTIONAL_CONTROL",
+      "case_id": "CONTROL_PROMOTIONAL_NEG",
+      "expected_abstention_reason": "PROMOTIONAL",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "PHASE4_4_HUMAN_ABSTENTION_SAMPLE",
+      "text": "🌟Consultez le guide complet pour \"Meilleure Rampe Pour Chien Voiture\": https://www.truffemaline.com/meilleure-rampe-pour-chien-voiture-nos-10-meilleurs-choix-avis/"
+    },
+    {
+      "boundary_class": "LISTING_CONTROL",
+      "case_id": "CONTROL_LISTING_NEG",
+      "expected_abstention_reason": "LISTING_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "origin": "PHASE4_4_HUMAN_ABSTENTION_SAMPLE",
+      "text": "Escalier pour chien rampe voiture pliable 4 marches aluminium charge 68 kg"
+    }
+  ],
+  "contract_version": "PHASE4_4_2_EXPLICIT_DEMAND_BOUNDARY_V1",
+  "frozen_before_provider_hardening": true,
+  "historical_artifacts_mutation": false,
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "suite_version": "PHASE4_4_2_EXPLICIT_DEMAND_BOUNDARY_V1"
+}

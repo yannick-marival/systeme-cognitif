@@ -1,0 +1,123 @@
+{
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "authority_guard_hashes_unchanged": true,
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.010278400000000002,
+    "input_characters": 33356,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.025,
+      "max_input_characters": 180000,
+      "max_output_characters": 90000,
+      "max_requests": 36,
+      "max_total_tokens": 70000
+    },
+    "output_characters": 6980,
+    "requests": 36,
+    "total_tokens": 34677
+  },
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "fixture_sha256": "4f331539fa876e95e5c153d6194aab6b5b8de59dcf9cd0f39f873c3fa1ce0ba9",
+  "gate": {
+    "all_checks_pass": false,
+    "automatic_batch100_progression": false,
+    "automatic_community_expansion": false,
+    "automatic_full_corpus_progression": false,
+    "checks": {
+      "all_18_positive_spans_source_bound": false,
+      "all_36_decisions_match": false,
+      "authority_guard_hashes_unchanged": true,
+      "fixture_sha_frozen": true,
+      "provider_error_count_zero": true,
+      "provider_sha_frozen": true,
+      "three_surface_control_reasons_match": true
+    },
+    "signal_subtype_scored": false,
+    "verdict": "HOLDOUT_FAIL_REVIEW_REQUIRED"
+  },
+  "mandatory_stop": "HUMAN_REVIEW_HOLDOUT_BEFORE_COMMUNITY_EXPANSION",
+  "metrics": {
+    "by_domain": {
+      "BICYCLE_ACCESSORIES": {
+        "decision_matches": 4,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "COFFEE_APPLIANCE": {
+        "decision_matches": 4,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "ECOMMERCE_SHIPPING": {
+        "decision_matches": 3,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "HOTEL_ACCESSIBILITY": {
+        "decision_matches": 4,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "SAAS_INVOICING": {
+        "decision_matches": 4,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "SMARTPHONE": {
+        "decision_matches": 3,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "SMART_HOME": {
+        "decision_matches": 3,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "STREAMING_MEDIA": {
+        "decision_matches": 4,
+        "provider_errors": 0,
+        "total": 4
+      },
+      "TEAM_WORKFLOW": {
+        "decision_matches": 3,
+        "provider_errors": 0,
+        "total": 4
+      }
+    },
+    "control_reason_match_count": 3,
+    "control_reason_match_rate": 1.0,
+    "decision_accuracy": 0.8888888888888888,
+    "decision_match_count": 32,
+    "normalization_count": 14,
+    "positive_cases": 18,
+    "positive_source_bound_count": 14,
+    "positive_source_bound_rate": 0.7777777777777778,
+    "provider_error_count": 0,
+    "signal_type_counts_diagnostic": {
+      "FEATURE_REQUEST": 14,
+      "UNMET_REQUEST": 0
+    },
+    "total_cases": 36
+  },
+  "model_name": "gpt-5.6-luna",
+  "model_version": "API_RESPONSE_MODEL",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "protocol_version": "PHASE4_4_3_UNSEEN_HOLDOUT_LIVE_V1",
+  "provider_name": "OPENAI_RESPONSES",
+  "provider_requests": 36,
+  "provider_sha256_at_execution": "beafafaffc766a6a43c2dcfde94c7e2d29c171c8e088a0aea365a618568f76ad",
+  "provider_sha256_at_freeze": "beafafaffc766a6a43c2dcfde94c7e2d29c171c8e088a0aea365a618568f76ad",
+  "run_id": "20260914T015709Z_443",
+  "schema_version": 1,
+  "scientific_interpretation": "UNSEEN_HOLDOUT_GENERALIZATION_TEST",
+  "status": "HOLDOUT_FAIL_REVIEW_REQUIRED",
+  "suite_version": "PHASE4_4_3_UNSEEN_HOLDOUT_V1"
+}

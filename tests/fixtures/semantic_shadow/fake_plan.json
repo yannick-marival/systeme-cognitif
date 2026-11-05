@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "items": {
+    "fixture-comment:a": {
+      "exact_source_span": "need a portable product",
+      "exact_source_span_start": 2,
+      "exact_source_span_end": 25,
+      "proposed_signal_type": "UNMET_REQUEST",
+      "proposed_components": [
+        "PRODUCT",
+        "PORTABLE"
+      ],
+      "proposed_relations": [],
+      "semantic_rationale": "deterministic Phase 2 fixture proposal",
+      "language": "en"
+    },
+    "fixture-comment:d": {
+      "exact_source_span": "portable product",
+      "exact_source_span_start": 2,
+      "exact_source_span_end": 18,
+      "proposed_signal_type": "UNMET_REQUEST",
+      "proposed_components": [
+        "PRODUCT",
+        "PORTABLE"
+      ],
+      "proposed_relations": [],
+      "semantic_rationale": "deterministic Phase 2 fixture proposal",
+      "language": "en"
+    },
+    "fixture-comment:e": {
+      "exact_source_span": "need a product",
+      "exact_source_span_start": 2,
+      "exact_source_span_end": 16,
+      "proposed_signal_type": "UNMET_REQUEST",
+      "proposed_components": [
+        "UNKNOWN_COMPONENT"
+      ],
+      "proposed_relations": [],
+      "semantic_rationale": "deterministic Phase 2 fixture proposal",
+      "language": "en"
+    }
+  }
+}

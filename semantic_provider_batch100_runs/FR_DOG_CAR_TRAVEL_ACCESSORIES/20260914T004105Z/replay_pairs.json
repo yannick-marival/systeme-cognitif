@@ -1,0 +1,102 @@
+[
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|318555310453|0",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|237056798375|0",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206474913683|507166695100",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxtWAeQMyI_Pp3l5G94AaABAg",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyF17RM0VfpLLpb1Ep4AaABAg",
+    "status_match": true
+  },
+  {
+    "primary_status": "ERROR",
+    "primary_validation_status": "PROVIDER_ERROR",
+    "replay_status": "ERROR",
+    "replay_validation_status": "PROVIDER_ERROR",
+    "semantic_match": false,
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugxd2XHsFUnR-G7xEJV4AaABAg",
+    "status_match": true
+  }
+]

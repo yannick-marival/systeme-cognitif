@@ -1,0 +1,57 @@
+{
+  "adapter_version": "PHASE4_4_4_C_STAGE_A_LIVE_ADAPTER_V1",
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.0053008000000000005,
+    "input_characters": 11840,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.02,
+      "max_input_characters": 120000,
+      "max_output_characters": 60000,
+      "max_requests": 20,
+      "max_total_tokens": 50000
+    },
+    "output_characters": 7689,
+    "requests": 20,
+    "total_tokens": 17214
+  },
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "fixture_sha256": "572146ba70c43c11da292653c30a5fb06f4c49d15ce43006a6079ecefc801b88",
+  "freeze_sha256": "972206eb57e39d67531ff6844ff9c4c65dae277203e332c0ccef3cf4553787c4",
+  "generalization_claim_allowed": false,
+  "mandatory_stop": "REVIEW_BASELINE_BEFORE_ATTRIBUTION_HARDENING",
+  "metrics": {
+    "decision_accuracy": 0.8,
+    "decision_match_count": 16,
+    "detected_positive_count": 14,
+    "detected_positive_source_bound_count": 14,
+    "fn": 0,
+    "fp": 4,
+    "normalization_count": 13,
+    "precision": 0.7142857142857143,
+    "provider_error_count": 0,
+    "recall": 1.0,
+    "specificity": 0.6,
+    "tn": 6,
+    "total_cases": 20,
+    "tp": 10
+  },
+  "model": "gpt-5.6-luna",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "protocol": "PHASE4_4_4_F1_ATTRIBUTION_BASELINE_V1",
+  "provider_requests": 20,
+  "run_id": "20260914T025502Z_444F1",
+  "schema_version": 1,
+  "scientific_role": "TARGETED_PRE_HARDENING_BASELINE_NOT_HOLDOUT",
+  "stage_a_payload_sha256": "c65237090ffb4acabdadc62a0164f779cb19e71e8408e372e5ba41ab0ed23f80",
+  "status": "ATTRIBUTION_BASELINE_CAPTURED_REVIEW_REQUIRED"
+}

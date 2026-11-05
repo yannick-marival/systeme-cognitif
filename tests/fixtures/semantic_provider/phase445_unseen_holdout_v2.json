@@ -1,0 +1,304 @@
+{
+  "abstention_reason_policy": {
+    "other_reasons_diagnostic_only": true,
+    "strict_only_for": [
+      "METRIC_ONLY",
+      "LISTING_ONLY",
+      "PROMOTIONAL"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "H445_FIN_01_POS",
+      "domain": "PERSONAL_FINANCE_BUDGETING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je voudrais recevoir une alerte avant de dépasser mon budget courses du mois."
+    },
+    {
+      "case_id": "H445_FIN_02_POS",
+      "domain": "PERSONAL_FINANCE_BUDGETING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Est-ce que je peux regrouper automatiquement mes dépenses par abonnement pour voir ce que je paie chaque mois ?"
+    },
+    {
+      "case_id": "H445_FIN_03_NEG",
+      "domain": "PERSONAL_FINANCE_BUDGETING",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Nadia cherche une application qui l’aide à suivre ses dépenses familiales."
+    },
+    {
+      "case_id": "H445_FIN_04_NEG",
+      "domain": "PERSONAL_FINANCE_BUDGETING",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Pourquoi certaines banques mettent-elles plusieurs jours à afficher une opération par carte ?"
+    },
+    {
+      "case_id": "H445_TRAVEL_01_POS",
+      "domain": "TRAVEL_ITINERARY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche un moyen de construire un itinéraire qui évite les correspondances de moins de vingt minutes."
+    },
+    {
+      "case_id": "H445_TRAVEL_02_POS",
+      "domain": "TRAVEL_ITINERARY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "J’aimerais pouvoir déplacer une étape de mon voyage sans refaire tout le planning."
+    },
+    {
+      "case_id": "H445_TRAVEL_03_NEG",
+      "domain": "TRAVEL_ITINERARY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Étienne voudrait visiter trois villes sans louer de voiture."
+    },
+    {
+      "case_id": "H445_TRAVEL_04_NEG",
+      "domain": "TRAVEL_ITINERARY",
+      "expected_abstention_reason": "METRIC_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "SEARCH_TREND",
+      "text": "2026-08-10,71,68,74,73"
+    },
+    {
+      "case_id": "H445_EDU_01_POS",
+      "domain": "ONLINE_COURSE",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je veux reprendre exactement à l’endroit où j’ai arrêté une vidéo de cours, même sur un autre appareil."
+    },
+    {
+      "case_id": "H445_EDU_02_POS",
+      "domain": "ONLINE_COURSE",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche des exercices qui deviennent plus difficiles seulement quand je maîtrise le niveau actuel."
+    },
+    {
+      "case_id": "H445_EDU_03_NEG",
+      "domain": "ONLINE_COURSE",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "La formatrice aimerait que ses étudiants reçoivent un rappel avant chaque devoir."
+    },
+    {
+      "case_id": "H445_EDU_04_NEG",
+      "domain": "ONLINE_COURSE",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "La plateforme enregistre déjà la progression de chaque chapitre terminé."
+    },
+    {
+      "case_id": "H445_DEV_01_POS",
+      "domain": "DEVTOOLS_CI",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche un moyen de relancer uniquement les tests qui ont échoué dans mon pipeline."
+    },
+    {
+      "case_id": "H445_DEV_02_POS",
+      "domain": "DEVTOOLS_CI",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Est-ce que je peux bloquer automatiquement un déploiement si la couverture de tests baisse ?"
+    },
+    {
+      "case_id": "H445_DEV_03_NEG",
+      "domain": "DEVTOOLS_CI",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Notre lead développeur voudrait afficher le temps de build par branche."
+    },
+    {
+      "case_id": "H445_DEV_04_NEG",
+      "domain": "DEVTOOLS_CI",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Comment fonctionne le cache des dépendances dans un pipeline CI ?"
+    },
+    {
+      "case_id": "H445_HEALTH_01_POS",
+      "domain": "MEDICAL_APPOINTMENT_PORTAL",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je veux pouvoir déplacer mon rendez-vous sans devoir appeler le cabinet."
+    },
+    {
+      "case_id": "H445_HEALTH_02_POS",
+      "domain": "MEDICAL_APPOINTMENT_PORTAL",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Est-ce que je peux être prévenu si un créneau plus tôt se libère chez mon médecin ?"
+    },
+    {
+      "case_id": "H445_HEALTH_03_NEG",
+      "domain": "MEDICAL_APPOINTMENT_PORTAL",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Ma tante voudrait recevoir ses confirmations de rendez-vous par SMS."
+    },
+    {
+      "case_id": "H445_HEALTH_04_NEG",
+      "domain": "MEDICAL_APPOINTMENT_PORTAL",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Les annulations de dernière minute sont fréquentes dans certains cabinets."
+    },
+    {
+      "case_id": "H445_FOOD_01_POS",
+      "domain": "FOOD_DELIVERY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je voudrais choisir une heure de livraison précise au lieu d’une plage de deux heures."
+    },
+    {
+      "case_id": "H445_FOOD_02_POS",
+      "domain": "FOOD_DELIVERY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche des restaurants qui me laissent retirer un ingrédient avant de commander."
+    },
+    {
+      "case_id": "H445_FOOD_03_NEG",
+      "domain": "FOOD_DELIVERY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Le restaurateur recommande de commander avant 19 h pour éviter l’attente."
+    },
+    {
+      "case_id": "H445_FOOD_04_NEG",
+      "domain": "FOOD_DELIVERY",
+      "expected_abstention_reason": "LISTING_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "MARKETPLACE_COMMERCE",
+      "text": "Menu duo, deux plats au choix, boisson incluse, livraison offerte dès 35 CHF."
+    },
+    {
+      "case_id": "H445_PHOTO_01_POS",
+      "domain": "PHOTO_LIBRARY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je veux retrouver toutes mes photos prises au même endroit sans créer d’album à la main."
+    },
+    {
+      "case_id": "H445_PHOTO_02_POS",
+      "domain": "PHOTO_LIBRARY",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "J’aimerais pouvoir masquer automatiquement les captures d’écran de ma vue principale."
+    },
+    {
+      "case_id": "H445_PHOTO_03_NEG",
+      "domain": "PHOTO_LIBRARY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Camille cherche à classer ses photos de vacances par lieu."
+    },
+    {
+      "case_id": "H445_PHOTO_04_NEG",
+      "domain": "PHOTO_LIBRARY",
+      "expected_abstention_reason": "PROMOTIONAL",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Découvrez notre guide complet pour organiser vos photos plus vite et gagner de l’espace !"
+    },
+    {
+      "case_id": "H445_LANG_01_POS",
+      "domain": "LANGUAGE_LEARNING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche des exercices qui me fassent retravailler les mots que j’oublie le plus souvent."
+    },
+    {
+      "case_id": "H445_LANG_02_POS",
+      "domain": "LANGUAGE_LEARNING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je voudrais ralentir uniquement la voix des dialogues sans modifier la musique de fond."
+    },
+    {
+      "case_id": "H445_LANG_03_NEG",
+      "domain": "LANGUAGE_LEARNING",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Le professeur de Léa voudrait qu’elle révise davantage les verbes irréguliers."
+    },
+    {
+      "case_id": "H445_LANG_04_NEG",
+      "domain": "LANGUAGE_LEARNING",
+      "expected_abstention_reason": "METRIC_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "SEARCH_TREND",
+      "text": "2026-07-01,52,55,53,58"
+    },
+    {
+      "case_id": "H445_EVENT_01_POS",
+      "domain": "EVENT_TICKETING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je veux être averti dès que deux places côte à côte redeviennent disponibles."
+    },
+    {
+      "case_id": "H445_EVENT_02_POS",
+      "domain": "EVENT_TICKETING",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Est-ce que je peux transférer seulement un billet sur les quatre que j’ai achetés ?"
+    },
+    {
+      "case_id": "H445_EVENT_03_NEG",
+      "domain": "EVENT_TICKETING",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Mon voisin voudrait revendre son billet parce qu’il ne peut plus venir."
+    },
+    {
+      "case_id": "H445_EVENT_04_NEG",
+      "domain": "EVENT_TICKETING",
+      "expected_abstention_reason": "LISTING_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "MARKETPLACE_COMMERCE",
+      "text": "Billet catégorie B, rang 12, siège 18, accès standard, revente officielle."
+    },
+    {
+      "case_id": "H445_FLEET_01_POS",
+      "domain": "FLEET_MAINTENANCE",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Je cherche un tableau qui me montre quels véhicules approchent de leur prochaine révision."
+    },
+    {
+      "case_id": "H445_FLEET_02_POS",
+      "domain": "FLEET_MAINTENANCE",
+      "expected_decision": "PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Est-ce que je peux recevoir une alerte si un véhicule roule alors qu’un entretien critique est dépassé ?"
+    },
+    {
+      "case_id": "H445_FLEET_03_NEG",
+      "domain": "FLEET_MAINTENANCE",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Le responsable d’atelier voudrait suivre les pneus remplacés sur chaque véhicule."
+    },
+    {
+      "case_id": "H445_FLEET_04_NEG",
+      "domain": "FLEET_MAINTENANCE",
+      "expected_abstention_reason": "PROMOTIONAL",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Essayez notre solution de gestion de flotte et réduisez vos coûts de maintenance dès aujourd’hui !"
+    }
+  ],
+  "created_after_known_regressions": true,
+  "generalization_test": true,
+  "protocol_version": "PHASE4_4_5_UNSEEN_HOLDOUT_V2_FREEZE",
+  "scientific_role": "FRESH_UNSEEN_HOLDOUT",
+  "signal_subtype_scored": false,
+  "suite_version": "PHASE4_4_5_UNSEEN_HOLDOUT_V2"
+}

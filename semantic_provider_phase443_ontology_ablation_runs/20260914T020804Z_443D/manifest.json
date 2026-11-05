@@ -1,0 +1,53 @@
+{
+  "ablation_variable": "REMOVE_DOMAIN_ONTOLOGY_FROM_PROVIDER_VISIBLE_PAYLOAD_AND_OUTPUT_ENUMS",
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.0102276,
+    "input_characters": 33356,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.025,
+      "max_input_characters": 180000,
+      "max_output_characters": 90000,
+      "max_requests": 36,
+      "max_total_tokens": 70000
+    },
+    "output_characters": 10613,
+    "requests": 36,
+    "total_tokens": 31133
+  },
+  "causal_interpretation": "STRONG_EVIDENCE_ONTOLOGY_COUPLING_CAUSED_FALSE_NEGATIVES",
+  "fixture_sha256": "4f331539fa876e95e5c153d6194aab6b5b8de59dcf9cd0f39f873c3fa1ce0ba9",
+  "mandatory_stop": "ARCHITECTURE_DECISION_BEFORE_ANY_PROVIDER_RETUNING_OR_NEW_HOLDOUT",
+  "metrics": {
+    "decision_accuracy": 1.0,
+    "decision_match_count": 36,
+    "detected_positive_source_bound_count": 18,
+    "fn": 0,
+    "fp": 0,
+    "new_regressions": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "recovered_original_false_negatives": [
+      "H443_HOME_02_POS",
+      "H443_PHONE_01_POS",
+      "H443_SHIP_01_POS",
+      "H443_WORK_02_POS"
+    ],
+    "specificity": 1.0,
+    "tn": 18,
+    "tp": 18
+  },
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "production_provider_modified": false,
+  "protocol": "PHASE4_4_3_ONTOLOGY_ABLATION_DIAGNOSTIC_V1",
+  "provider_requests": 36,
+  "provider_sha256": "beafafaffc766a6a43c2dcfde94c7e2d29c171c8e088a0aea365a618568f76ad",
+  "run_id": "20260914T020804Z_443D",
+  "schema_version": 1,
+  "scientific_role": "CONTROLLED_DIAGNOSTIC_NOT_HOLDOUT",
+  "source_control_manifest_sha256": "d1a350d175bd321c94ea2df4aa2acd633ef457fdaf4b4a5e0f5692c91b392e84",
+  "source_control_records_sha256": "9d61d20f834cd529f1600694ef3b4f2248e41c4149e21118f9545f8ce1ce3586",
+  "source_control_run_id": "20260914T015709Z_443",
+  "source_control_score": "32/36"
+}

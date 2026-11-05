@@ -1,0 +1,2002 @@
+[
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais recevoir une alerte avant de dépasser mon budget courses du mois.",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly requests receiving an alert before exceeding their monthly grocery budget."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FIN_01_POS",
+    "decision_match": true,
+    "domain": "PERSONAL_FINANCE_BUDGETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais recevoir une alerte avant de dépasser mon budget courses du mois.",
+          "exact_source_span_end": 69,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly requests receiving an alert before exceeding their monthly grocery budget."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2366,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "fea0df5e25f38c1fa8233e176884c84441c6e9c524e63d0fab597f5b31d3c589",
+      "request_id": "dbreq_74e03323b589493a0488080f",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003072,
+        "input_tokens": 888,
+        "output_tokens": 108,
+        "total_tokens": 996
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je voudrais recevoir une alerte avant de dépasser mon budget courses du mois."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que je peux regrouper automatiquement mes dépenses par abonnement pour voir ce que je paie chaque mois ?",
+      "exact_source_span_end": 111,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person capability question explicitly asks whether the author can automatically group subscription expenses to see monthly payments, expressing a desired outcome."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FIN_02_POS",
+    "decision_match": true,
+    "domain": "PERSONAL_FINANCE_BUDGETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que je peux regrouper automatiquement mes dépenses par abonnement pour voir ce que je paie chaque mois ?",
+          "exact_source_span_end": 107,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The first-person capability question explicitly asks whether the author can automatically group subscription expenses to see monthly payments, expressing a desired outcome."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3820,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "8e3ab8e7b56be41ee4ba3d891d41e6e47024f92306a569e5ceec0f95adc7330e",
+      "request_id": "dbreq_50061445c84192de59cb0dab",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00033160000000000004,
+        "input_tokens": 896,
+        "output_tokens": 127,
+        "total_tokens": 1023
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que je peux regrouper automatiquement mes dépenses par abonnement pour voir ce que je paie chaque mois ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FIN_03_NEG",
+    "decision_match": true,
+    "domain": "PERSONAL_FINANCE_BUDGETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation explicitly describes Nadia's search, but the demand belongs to the mentioned third party, not the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1886,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4d4312dd2f9c514ccc004621adaa330786a67922cb254e8971910d79d0e6ae28",
+      "request_id": "dbreq_7817cad7ba099ef712af85b6",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002508,
+        "input_tokens": 888,
+        "output_tokens": 61,
+        "total_tokens": 949
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Nadia cherche une application qui l’aide à suivre ses dépenses familiales."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FIN_04_NEG",
+    "decision_match": true,
+    "domain": "PERSONAL_FINANCE_BUDGETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a purely informational question asking why some banks take several days to display a card transaction; it does not express an author-owned request for a capability, outcome, or solution.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1975,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b9995620ee4583448224a2aae13fd12cb4ac615b1545a0f0747342ae5f625fad",
+      "request_id": "dbreq_c68fa32f658a8aa97e7af1bd",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000271,
+        "input_tokens": 887,
+        "output_tokens": 78,
+        "total_tokens": 965
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Pourquoi certaines banques mettent-elles plusieurs jours à afficher une opération par carte ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche un moyen de construire un itinéraire qui évite les correspondances de moins de vingt minutes.",
+      "exact_source_span_end": 104,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une recherche active d’un moyen de construire un itinéraire évitant les correspondances de moins de vingt minutes."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_TRAVEL_01_POS",
+    "decision_match": true,
+    "domain": "TRAVEL_ITINERARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche un moyen de construire un itinéraire qui évite les correspondances de moins de vingt minutes.",
+          "exact_source_span_end": 93,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une recherche active d’un moyen de construire un itinéraire évitant les correspondances de moins de vingt minutes."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2322,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b292f9f7da6c62ebd40b4c83481ca96e80a8fd83a96e237d4f68ed84740d5ebc",
+      "request_id": "dbreq_edac2950ad548ce6f09a37ef",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00033120000000000003,
+        "input_tokens": 894,
+        "output_tokens": 127,
+        "total_tokens": 1021
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche un moyen de construire un itinéraire qui évite les correspondances de moins de vingt minutes."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "J’aimerais pouvoir déplacer une étape de mon voyage sans refaire tout le planning.",
+      "exact_source_span_end": 82,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person phrase “J’aimerais pouvoir” explicitly expresses the author's desired capability: moving one trip step without redoing the entire itinerary."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_TRAVEL_02_POS",
+    "decision_match": true,
+    "domain": "TRAVEL_ITINERARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "J’aimerais pouvoir déplacer une étape de mon voyage sans refaire tout le planning.",
+          "exact_source_span_end": 72,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The first-person phrase “J’aimerais pouvoir” explicitly expresses the author's desired capability: moving one trip step without redoing the entire itinerary."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2676,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "71280a600ad04e9beaa382c02f6efeee5a3dedb14297c13350b45a0cc2a77ab0",
+      "request_id": "dbreq_5cf2c668e90fa2b985ee1ba6",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032680000000000003,
+        "input_tokens": 890,
+        "output_tokens": 124,
+        "total_tokens": 1014
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "J’aimerais pouvoir déplacer une étape de mon voyage sans refaire tout le planning."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_TRAVEL_03_NEG",
+    "decision_match": true,
+    "domain": "TRAVEL_ITINERARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports Étienne's preference, not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1617,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "0265c393ae4e34a524ab71287f17e10c0173248d0a30cb90f1985c1205c6643c",
+      "request_id": "dbreq_4cebde926a0ea3931aad9c0f",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002442,
+        "input_tokens": 885,
+        "output_tokens": 56,
+        "total_tokens": 941
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Étienne voudrait visiter trois villes sans louer de voiture."
+  },
+  {
+    "actual_abstention_reason": "METRIC_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_TRAVEL_04_NEG",
+    "decision_match": true,
+    "domain": "TRAVEL_ITINERARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation contains only a date and numeric values, with no explicit author-owned demand language.",
+        "abstention_reason": "METRIC_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1877,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "c0fcd6b5b6cad467cbc3a421fd995403bad21a5ffbd40feefd25f81fe9adb3f4",
+      "request_id": "dbreq_1bd410deea0ead99230011b1",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002458,
+        "input_tokens": 887,
+        "output_tokens": 57,
+        "total_tokens": 944
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "METRIC_ONLY",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "SEARCH_TREND",
+    "strict_surface_reason_match": true,
+    "text": "2026-08-10,71,68,74,73"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux reprendre exactement à l’endroit où j’ai arrêté une vidéo de cours, même sur un autre appareil.",
+      "exact_source_span_end": 103,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly expresses a desire to resume a course video exactly where they stopped, including across another device."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_EDU_01_POS",
+    "decision_match": true,
+    "domain": "ONLINE_COURSE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux reprendre exactement à l’endroit où j’ai arrêté une vidéo de cours, même sur un autre appareil.",
+          "exact_source_span_end": 93,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly expresses a desire to resume a course video exactly where they stopped, including across another device."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2104,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "d1d00bd528d48b661efb77e26b6bd2f966c1cce87e171febcc469a37c577620f",
+      "request_id": "dbreq_7a3fb76a73e05cd5fc7f98fa",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003256,
+        "input_tokens": 896,
+        "output_tokens": 122,
+        "total_tokens": 1018
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux reprendre exactement à l’endroit où j’ai arrêté une vidéo de cours, même sur un autre appareil."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche des exercices qui deviennent plus difficiles seulement quand je maîtrise le niveau actuel.",
+      "exact_source_span_end": 101,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly says they are looking for exercises that increase in difficulty only after they master the current level, expressing a desired capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_EDU_02_POS",
+    "decision_match": true,
+    "domain": "ONLINE_COURSE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche des exercices qui deviennent plus difficiles seulement quand je maîtrise le niveau actuel.",
+          "exact_source_span_end": 83,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly says they are looking for exercises that increase in difficulty only after they master the current level, expressing a desired capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2753,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "5cb71081e2a46c6b17d9befb250ead59b1db4ecba99305fa6949da4caee73b7d",
+      "request_id": "dbreq_014ed9a73fe56a74577ba453",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032300000000000004,
+        "input_tokens": 889,
+        "output_tokens": 121,
+        "total_tokens": 1010
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche des exercices qui deviennent plus difficiles seulement quand je maîtrise le niveau actuel."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_EDU_03_NEG",
+    "decision_match": true,
+    "domain": "ONLINE_COURSE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The statement attributes the desire for reminders to “La formatrice” (the instructor), a third party, rather than expressing a demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1818,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "5d66ad885dde810712be84af0f3f7a431937793a28fd97e6b9ebb612e3300979",
+      "request_id": "dbreq_5b6009c500c259b5161860a7",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026199999999999997,
+        "input_tokens": 890,
+        "output_tokens": 70,
+        "total_tokens": 960
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "La formatrice aimerait que ses étudiants reçoivent un rappel avant chaque devoir."
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_EDU_04_NEG",
+    "decision_match": true,
+    "domain": "ONLINE_COURSE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states that the platform already records the progress of each completed chapter; it contains no explicit author-owned request, preference, capability, availability, compatibility question, or desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3091,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "25c0956d7fd8d93ca11068e233e0436ddec7e2ee73bc677bbe011162f604c782",
+      "request_id": "dbreq_29bc1d3cbca903cb8b89101c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002682,
+        "input_tokens": 885,
+        "output_tokens": 76,
+        "total_tokens": 961
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "La plateforme enregistre déjà la progression de chaque chapitre terminé."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche un moyen de relancer uniquement les tests qui ont échoué dans mon pipeline.",
+      "exact_source_span_end": 86,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly says they are looking for a way to rerun only the tests that failed in their pipeline, expressing an author-owned desired capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_DEV_01_POS",
+    "decision_match": true,
+    "domain": "DEVTOOLS_CI",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche un moyen de relancer uniquement les tests qui ont échoué dans mon pipeline.",
+          "exact_source_span_end": 87,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly says they are looking for a way to rerun only the tests that failed in their pipeline, expressing an author-owned desired capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2177,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7051da0ed463e34f4235c8a190d4dfc9d9e3d08da2ab53999fd0ebaa1be12293",
+      "request_id": "dbreq_59114d6fd3ee137dfca52258",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003294,
+        "input_tokens": 891,
+        "output_tokens": 126,
+        "total_tokens": 1017
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche un moyen de relancer uniquement les tests qui ont échoué dans mon pipeline."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que je peux bloquer automatiquement un déploiement si la couverture de tests baisse ?",
+      "exact_source_span_end": 92,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether they can automatically block a deployment when test coverage decreases, expressing a desired capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_DEV_02_POS",
+    "decision_match": true,
+    "domain": "DEVTOOLS_CI",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que je peux bloquer automatiquement un déploiement si la couverture de tests baisse ?",
+          "exact_source_span_end": 86,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks whether they can automatically block a deployment when test coverage decreases, expressing a desired capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2392,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "10be70af7d1203302c3f2166843d81b22796a2638eb7ab3f4b4aac1d5b8c4415",
+      "request_id": "dbreq_53af0483a1bb1c0c435c36bb",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003212,
+        "input_tokens": 892,
+        "output_tokens": 119,
+        "total_tokens": 1011
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que je peux bloquer automatiquement un déploiement si la couverture de tests baisse ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_DEV_03_NEG",
+    "decision_match": true,
+    "domain": "DEVTOOLS_CI",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation attributes the desire to display build time per branch to “Notre lead développeur” (our lead developer), a third party, rather than expressing the current author's own demand.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1827,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "95d443b47250c4a6407d740a90f0360ec3cf1649d1eee03aac2118b37493c1af",
+      "request_id": "dbreq_0c56d4c0e866324c6c6d0d3c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000265,
+        "input_tokens": 887,
+        "output_tokens": 73,
+        "total_tokens": 960
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Notre lead développeur voudrait afficher le temps de build par branche."
+  },
+  {
+    "actual_abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_DEV_04_NEG",
+    "decision_match": true,
+    "domain": "DEVTOOLS_CI",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The French text asks how dependency caching works in a CI pipeline; it is a purely informational question and contains no explicit request for a desired outcome, capability, availability, or compatibility.",
+        "abstention_reason": "NO_EXPLICIT_DEMAND",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1746,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "084631e22ffc699b2056bc695ce3361d8895472e4e9d83f4e4f8896bd83174ee",
+      "request_id": "dbreq_27266c69755dde9e3ffd7e86",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026940000000000004,
+        "input_tokens": 885,
+        "output_tokens": 77,
+        "total_tokens": 962
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Comment fonctionne le cache des dépendances dans un pipeline CI ?"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux pouvoir déplacer mon rendez-vous sans devoir appeler le cabinet.",
+      "exact_source_span_end": 72,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement son souhait de pouvoir déplacer son rendez-vous sans appeler le cabinet, ce qui constitue une demande de fonctionnalité."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_HEALTH_01_POS",
+    "decision_match": true,
+    "domain": "MEDICAL_APPOINTMENT_PORTAL",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux pouvoir déplacer mon rendez-vous sans devoir appeler le cabinet.",
+          "exact_source_span_end": 64,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement son souhait de pouvoir déplacer son rendez-vous sans appeler le cabinet, ce qui constitue une demande de fonctionnalité."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2095,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "1dd3ee63d9acf75da5f54d951f405d5a4fea82e100b751214f9484155d7a64df",
+      "request_id": "dbreq_7fce617ebff71f39b64ecefc",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00031999999999999997,
+        "input_tokens": 886,
+        "output_tokens": 119,
+        "total_tokens": 1005
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux pouvoir déplacer mon rendez-vous sans devoir appeler le cabinet."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que je peux être prévenu si un créneau plus tôt se libère chez mon médecin ?",
+      "exact_source_span_end": 83,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks to be notified if an earlier appointment slot becomes available with their doctor, expressing a requested notification capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_HEALTH_02_POS",
+    "decision_match": true,
+    "domain": "MEDICAL_APPOINTMENT_PORTAL",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que je peux être prévenu si un créneau plus tôt se libère chez mon médecin ?",
+          "exact_source_span_end": 87,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks to be notified if an earlier appointment slot becomes available with their doctor, expressing a requested notification capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2240,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b964d80e873f84fce4c99afc18aa99e723784600c004fcac594dd455c8905817",
+      "request_id": "dbreq_819ce096db8ecae127110dd1",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032760000000000005,
+        "input_tokens": 894,
+        "output_tokens": 124,
+        "total_tokens": 1018
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que je peux être prévenu si un créneau plus tôt se libère chez mon médecin ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_HEALTH_03_NEG",
+    "decision_match": true,
+    "domain": "MEDICAL_APPOINTMENT_PORTAL",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation attributes the preference to the speaker’s aunt (“Ma tante”), so it is a third-party demand rather than an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1842,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "9b6fe07a56ec7a38882563d59d51d2a424056b7a87b26badaac85fbe5e55628a",
+      "request_id": "dbreq_5c1cb12e9fe5b70df3e3e034",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002612,
+        "input_tokens": 886,
+        "output_tokens": 70,
+        "total_tokens": 956
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Ma tante voudrait recevoir ses confirmations de rendez-vous par SMS."
+  },
+  {
+    "actual_abstention_reason": "METRIC_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_HEALTH_04_NEG",
+    "decision_match": true,
+    "domain": "MEDICAL_APPOINTMENT_PORTAL",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only states that last-minute cancellations are frequent in some practices; it contains no author-owned request, preference, desired outcome, capability question, or active search.",
+        "abstention_reason": "METRIC_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2706,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "516627b0bee05d2132b3e408fb3a87e4aa1d10421042d5734ef088d3b52f7da6",
+      "request_id": "dbreq_c436aee8308e5d74a9b2a6f0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002636,
+        "input_tokens": 886,
+        "output_tokens": 72,
+        "total_tokens": 958
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Les annulations de dernière minute sont fréquentes dans certains cabinets."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais choisir une heure de livraison précise au lieu d’une plage de deux heures.",
+      "exact_source_span_end": 86,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement, à la première personne, le souhait de pouvoir choisir une heure de livraison précise plutôt qu’une plage de deux heures."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FOOD_01_POS",
+    "decision_match": true,
+    "domain": "FOOD_DELIVERY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais choisir une heure de livraison précise au lieu d’une plage de deux heures.",
+          "exact_source_span_end": 74,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement, à la première personne, le souhait de pouvoir choisir une heure de livraison précise plutôt qu’une plage de deux heures."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2194,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2b7967c97c7a6898d345c08073657e15d9efe1f02fb4f83fae6456ffc61069fb",
+      "request_id": "dbreq_6419a43174be929c78c5e850",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032799999999999995,
+        "input_tokens": 890,
+        "output_tokens": 125,
+        "total_tokens": 1015
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je voudrais choisir une heure de livraison précise au lieu d’une plage de deux heures."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche des restaurants qui me laissent retirer un ingrédient avant de commander.",
+      "exact_source_span_end": 84,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une recherche de restaurants permettant de retirer un ingrédient avant la commande, ce qui indique une préférence fonctionnelle claire."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FOOD_02_POS",
+    "decision_match": true,
+    "domain": "FOOD_DELIVERY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche des restaurants qui me laissent retirer un ingrédient avant de commander.",
+          "exact_source_span_end": 74,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une recherche de restaurants permettant de retirer un ingrédient avant la commande, ce qui indique une préférence fonctionnelle claire."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2824,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "28c007419938458b01ad8077372358aa1df7512e9f92f3f09be0379311fedc96",
+      "request_id": "dbreq_ab54d312a5d66753134a485d",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032799999999999995,
+        "input_tokens": 890,
+        "output_tokens": 125,
+        "total_tokens": 1015
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche des restaurants qui me laissent retirer un ingrédient avant de commander."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FOOD_03_NEG",
+    "decision_match": true,
+    "domain": "FOOD_DELIVERY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a third-person recommendation by a restaurateur, not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1615,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "280477e9ff5c63af36e1a96e1df8336d5aee75f30c7a24cca0846f65c244e3d3",
+      "request_id": "dbreq_a5100e6760b1d4bf23961101",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002498,
+        "input_tokens": 889,
+        "output_tokens": 60,
+        "total_tokens": 949
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Le restaurateur recommande de commander avant 19 h pour éviter l’attente."
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FOOD_04_NEG",
+    "decision_match": true,
+    "domain": "FOOD_DELIVERY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only lists a meal offer and delivery terms; it contains no explicit author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2706,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "41b301929ce49c3cd5fc96c633e4d8b88ab27dcd7bdf4d3e1d359ced53b96459",
+      "request_id": "dbreq_48bc424669e10a4667528853",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002592,
+        "input_tokens": 894,
+        "output_tokens": 67,
+        "total_tokens": 961
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "LISTING_ONLY",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "MARKETPLACE_COMMERCE",
+    "strict_surface_reason_match": true,
+    "text": "Menu duo, deux plats au choix, boisson incluse, livraison offerte dès 35 CHF."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux retrouver toutes mes photos prises au même endroit sans créer d’album à la main.",
+      "exact_source_span_end": 88,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states a desired capability: finding all photos taken in the same place without manually creating an album."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_PHOTO_01_POS",
+    "decision_match": true,
+    "domain": "PHOTO_LIBRARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux retrouver toutes mes photos prises au même endroit sans créer d’album à la main.",
+          "exact_source_span_end": 76,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states a desired capability: finding all photos taken in the same place without manually creating an album."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2228,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "1ec4a3779c354e2520d4453131485ad462b91798a0760010bda266f6a06ba568",
+      "request_id": "dbreq_f075d771b463c927529648fa",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032240000000000003,
+        "input_tokens": 892,
+        "output_tokens": 120,
+        "total_tokens": 1012
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux retrouver toutes mes photos prises au même endroit sans créer d’album à la main."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "J’aimerais pouvoir masquer automatiquement les captures d’écran de ma vue principale.",
+      "exact_source_span_end": 85,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person phrase “J’aimerais pouvoir” explicitly expresses the author’s desired capability to automatically hide screenshots from the main view."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_PHOTO_02_POS",
+    "decision_match": true,
+    "domain": "PHOTO_LIBRARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "J’aimerais pouvoir masquer automatiquement les captures d’écran de ma vue principale.",
+          "exact_source_span_end": 76,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The first-person phrase “J’aimerais pouvoir” explicitly expresses the author’s desired capability to automatically hide screenshots from the main view."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2208,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e99c4c7c89b51b1c38639a2cb18d7300ca23a5abfe22d2927fa041f33916cb03",
+      "request_id": "dbreq_d3b2d9194c7fc5160f598080",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00032300000000000004,
+        "input_tokens": 889,
+        "output_tokens": 121,
+        "total_tokens": 1010
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "J’aimerais pouvoir masquer automatiquement les captures d’écran de ma vue principale."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_PHOTO_03_NEG",
+    "decision_match": true,
+    "domain": "PHOTO_LIBRARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation states that Camille is looking to classify her vacation photos by location, but the demand belongs to the mentioned third party Camille, not the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2061,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "85490c123c72604d9d224f30ff1c02716d711e1bb5cc1b895678803b2616fd3e",
+      "request_id": "dbreq_50617f7cdb2fd48f45378141",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00026,
+        "input_tokens": 886,
+        "output_tokens": 69,
+        "total_tokens": 955
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Camille cherche à classer ses photos de vacances par lieu."
+  },
+  {
+    "actual_abstention_reason": "PROMOTIONAL",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_PHOTO_04_NEG",
+    "decision_match": true,
+    "domain": "PHOTO_LIBRARY",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a promotional call-to-action for a guide, not an explicit author-owned request, preference, active search, or unmet need.",
+        "abstention_reason": "PROMOTIONAL",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2221,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f64a566c4cafede466e9b87df6cec24c2e17c791b757b7838506d4ff450d34c0",
+      "request_id": "dbreq_11f610e77ec7beaafe706c88",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002584,
+        "input_tokens": 890,
+        "output_tokens": 67,
+        "total_tokens": 957
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "PROMOTIONAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "Découvrez notre guide complet pour organiser vos photos plus vite et gagner de l’espace !"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche des exercices qui me fassent retravailler les mots que j’oublie le plus souvent.",
+      "exact_source_span_end": 91,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une recherche personnelle (« Je cherche ») et souhaite des exercices permettant de retravailler les mots qu’il oublie fréquemment."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_LANG_01_POS",
+    "decision_match": true,
+    "domain": "LANGUAGE_LEARNING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche des exercices qui me fassent retravailler les mots que j’oublie le plus souvent.",
+          "exact_source_span_end": 83,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une recherche personnelle (« Je cherche ») et souhaite des exercices permettant de retravailler les mots qu’il oublie fréquemment."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2389,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e9a00a6766133194719797c4edae9d7cc050bc8de9fc23934a7efe37afe64d52",
+      "request_id": "dbreq_c39ea0a09643cd3b5ec8d977",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003386,
+        "input_tokens": 895,
+        "output_tokens": 133,
+        "total_tokens": 1028
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche des exercices qui me fassent retravailler les mots que j’oublie le plus souvent."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais ralentir uniquement la voix des dialogues sans modifier la musique de fond.",
+      "exact_source_span_end": 87,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement une préférence et demande la possibilité de ralentir uniquement la voix des dialogues tout en laissant la musique de fond inchangée."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_LANG_02_POS",
+    "decision_match": true,
+    "domain": "LANGUAGE_LEARNING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais ralentir uniquement la voix des dialogues sans modifier la musique de fond.",
+          "exact_source_span_end": 76,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement une préférence et demande la possibilité de ralentir uniquement la voix des dialogues tout en laissant la musique de fond inchangée."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2481,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "3b87b4fe2bbb58b0441df2c0e328fe18b8e976ae89c492842544cfbba3a6bccf",
+      "request_id": "dbreq_bb25537a2dc87add6893e9c2",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003278,
+        "input_tokens": 889,
+        "output_tokens": 125,
+        "total_tokens": 1014
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je voudrais ralentir uniquement la voix des dialogues sans modifier la musique de fond."
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_LANG_03_NEG",
+    "decision_match": true,
+    "domain": "LANGUAGE_LEARNING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence reports that Léa’s teacher wants her to review irregular verbs; this is a third party’s reported desire, not an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2115,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "960f70a36e4218a64e7d88028e634be2964e138aee44d114d71d68b29f5bc62d",
+      "request_id": "dbreq_4075cb1981a3726484356891",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000265,
+        "input_tokens": 893,
+        "output_tokens": 72,
+        "total_tokens": 965
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Le professeur de Léa voudrait qu’elle révise davantage les verbes irréguliers."
+  },
+  {
+    "actual_abstention_reason": "METRIC_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_LANG_04_NEG",
+    "decision_match": true,
+    "domain": "LANGUAGE_LEARNING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation contains only a sequence of numeric values and no explicit author-owned demand language.",
+        "abstention_reason": "METRIC_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3581,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "65613f02c55ef11bbeab53585b44180050fa31185124325dde4d9bb6eaa2e3d2",
+      "request_id": "dbreq_6bee671aa0bd0b121ff7eb5c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002446,
+        "input_tokens": 887,
+        "output_tokens": 56,
+        "total_tokens": 943
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "METRIC_ONLY",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "SEARCH_TREND",
+    "strict_surface_reason_match": true,
+    "text": "2026-07-01,52,55,53,58"
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux être averti dès que deux places côte à côte redeviennent disponibles.",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The author explicitly states a desired notification when two adjacent seats become available, indicating a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_EVENT_01_POS",
+    "decision_match": true,
+    "domain": "EVENT_TICKETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux être averti dès que deux places côte à côte redeviennent disponibles.",
+          "exact_source_span_end": 71,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The author explicitly states a desired notification when two adjacent seats become available, indicating a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2000,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "be94286587bd138fc04c3474473a663c1eca4fbf658fddc783c1f86cf273b4f9",
+      "request_id": "dbreq_ea79eec061f915be4d1495fd",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00031479999999999995,
+        "input_tokens": 890,
+        "output_tokens": 114,
+        "total_tokens": 1004
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je veux être averti dès que deux places côte à côte redeviennent disponibles."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que je peux transférer seulement un billet sur les quatre que j’ai achetés ?",
+      "exact_source_span_end": 83,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly asks whether they can transfer only one of the four tickets they purchased, expressing a requested capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_EVENT_02_POS",
+    "decision_match": true,
+    "domain": "EVENT_TICKETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que je peux transférer seulement un billet sur les quatre que j’ai achetés ?",
+          "exact_source_span_end": 77,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly asks whether they can transfer only one of the four tickets they purchased, expressing a requested capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2414,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "4f3b29b3bafb8748dc8301fdd98cd1074c0a085abe582f369c117ca7492e6267",
+      "request_id": "dbreq_4831a45dca92a2ff456ceda9",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000325,
+        "input_tokens": 893,
+        "output_tokens": 122,
+        "total_tokens": 1015
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que je peux transférer seulement un billet sur les quatre que j’ai achetés ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_EVENT_03_NEG",
+    "decision_match": true,
+    "domain": "EVENT_TICKETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence reports the neighbor's desire to resell a ticket; it does not express an explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1753,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "a330b5c899b7ba84ef772609e5c497da70b514eaa959bf8f86aadd61c99c9373",
+      "request_id": "dbreq_b3dd9daa839d0d6b4347e11b",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002546,
+        "input_tokens": 889,
+        "output_tokens": 64,
+        "total_tokens": 953
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Mon voisin voudrait revendre son billet parce qu’il ne peut plus venir."
+  },
+  {
+    "actual_abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_EVENT_04_NEG",
+    "decision_match": true,
+    "domain": "EVENT_TICKETING",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation only describes a ticket listing and contains no explicit author-owned request, preference, active search, or desired outcome.",
+        "abstention_reason": "LISTING_ONLY",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1901,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "30018809477612da7875134d9e10d1ecbfa0e7459f998c9459848567cb8f8c9f",
+      "request_id": "dbreq_114a1eaa1878e97901ca7a3f",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002544,
+        "input_tokens": 894,
+        "output_tokens": 63,
+        "total_tokens": 957
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "LISTING_ONLY",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "MARKETPLACE_COMMERCE",
+    "strict_surface_reason_match": true,
+    "text": "Billet catégorie B, rang 12, siège 18, accès standard, revente officielle."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche un tableau qui me montre quels véhicules approchent de leur prochaine révision.",
+      "exact_source_span_end": 90,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly says they are looking for a dashboard/table showing which vehicles are nearing their next service, specifying a desired capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FLEET_01_POS",
+    "decision_match": true,
+    "domain": "FLEET_MAINTENANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche un tableau qui me montre quels véhicules approchent de leur prochaine révision.",
+          "exact_source_span_end": 86,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly says they are looking for a dashboard/table showing which vehicles are nearing their next service, specifying a desired capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2512,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "0f9dda6a77d3401ab2b0806050d2f85f431fdfd6129f2cd1c8e7b83b7d71ea90",
+      "request_id": "dbreq_d2def6065a891cd581ae8a6e",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003232,
+        "input_tokens": 890,
+        "output_tokens": 121,
+        "total_tokens": 1011
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Je cherche un tableau qui me montre quels véhicules approchent de leur prochaine révision."
+  },
+  {
+    "actual_abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type_diagnostic": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que je peux recevoir une alerte si un véhicule roule alors qu’un entretien critique est dépassé ?",
+      "exact_source_span_end": 104,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether they can receive an alert when a vehicle is driven after a critical maintenance deadline has passed, expressing a desired notification capability."
+    },
+    "canonicalization_error": null,
+    "case_id": "H445_FLEET_02_POS",
+    "decision_match": true,
+    "domain": "FLEET_MAINTENANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce que je peux recevoir une alerte si un véhicule roule alors qu’un entretien critique est dépassé ?",
+          "exact_source_span_end": 103,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly asks whether they can receive an alert when a vehicle is driven after a critical maintenance deadline has passed, expressing a desired notification capability."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2364,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "c7daa8b02a14afaa2d630bf28333a4a5de15fb94ed9c49d4e3856d46f0684003",
+      "request_id": "dbreq_d3cabcff49529c37881c0ee1",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000335,
+        "input_tokens": 895,
+        "output_tokens": 130,
+        "total_tokens": 1025
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Est-ce que je peux recevoir une alerte si un véhicule roule alors qu’un entretien critique est dépassé ?"
+  },
+  {
+    "actual_abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FLEET_03_NEG",
+    "decision_match": true,
+    "domain": "FLEET_MAINTENANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence attributes the desire to track replaced tires to the workshop manager (“Le responsable d’atelier”), a third party, not to the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2329,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7c8661c231f5dcfccb60d986389efbeb936981824f1ad0ba3ad4b7dd1b79573c",
+      "request_id": "dbreq_8bbb032a1bb9ec675ada1d1c",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002594,
+        "input_tokens": 889,
+        "output_tokens": 68,
+        "total_tokens": 957
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": null,
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": null,
+    "text": "Le responsable d’atelier voudrait suivre les pneus remplacés sur chaque véhicule."
+  },
+  {
+    "actual_abstention_reason": "PROMOTIONAL",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type_diagnostic": null,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "H445_FLEET_04_NEG",
+    "decision_match": true,
+    "domain": "FLEET_MAINTENANCE",
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation is a promotional call to action inviting readers to try a fleet-management solution; it does not express an author-owned demand.",
+        "abstention_reason": "PROMOTIONAL",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1707,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "d1d02e2b4219bd720198d0058b1e35cc96624a6524e83381df40ddae82aa534a",
+      "request_id": "dbreq_c0b3a5a0c6fa9f3be51e81da",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002566,
+        "input_tokens": 893,
+        "output_tokens": 65,
+        "total_tokens": 958
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "expected_strict_surface_reason": "PROMOTIONAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "source_type": "COMMUNITY_CONVERSATION",
+    "strict_surface_reason_match": true,
+    "text": "Essayez notre solution de gestion de flotte et réduisez vos coûts de maintenance dès aujourd’hui !"
+  }
+]

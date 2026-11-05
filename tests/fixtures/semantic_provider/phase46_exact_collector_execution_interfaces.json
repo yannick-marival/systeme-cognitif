@@ -1,0 +1,258 @@
+{
+  "all_execution_source_files": [
+    {
+      "path": "agents/collectors/base.py",
+      "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be"
+    },
+    {
+      "path": "agents/collectors/github_collector.py",
+      "sha256": "c52a92479e858a89309570702d4df2eb5cdd06555fe5f3ed77e0fa875b628f73"
+    },
+    {
+      "path": "agents/collectors/hackernews_collector.py",
+      "sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf"
+    },
+    {
+      "path": "agents/collectors/reddit_collector.py",
+      "sha256": "564475451ee05941843b8d68b9e282190fa81cd4a7e4a0022f7bffcdc1f6cbdd"
+    }
+  ],
+  "b1_broad_evidence_is_not_execution_manifest": true,
+  "b2_plan_freeze_sha256": "b5cbd1e272ca5012bf6c753b15578da6c2889964711b81a1d9b387cccda30476",
+  "b2_plan_sha256": "996703cc9879914e8133a6badb51f06b0df222b15db2ff7080051f537caa0351",
+  "collectors_executed": false,
+  "mandatory_stop": "BUILD_C1_OFFLINE_RUNNER_AGAINST_THIS_EXACT_INTERFACE_MANIFEST",
+  "manifest_version": "PHASE4_6_B3_EXACT_COLLECTOR_EXECUTION_INTERFACES_V1",
+  "network_used": false,
+  "platforms": {
+    "GITHUB": {
+      "dependency_closure": [
+        {
+          "classes": [
+            "CollectorError"
+          ],
+          "environment_variables": [],
+          "functions": [
+            "build_provenance(*, intent_id, query_id, query, platform, collection_run_id, collected_at)",
+            "fetch_json(url, *, headers=None, timeout=10.0)",
+            "make_article_id(platform, external_id)",
+            "merge_provenance(existing, incoming)",
+            "normalize_article(*, platform, external_id, title, url, text='', date=None, timestamp=None, source=None, origin=None, content_status=None, provenance=None)",
+            "strip_html(text)"
+          ],
+          "has_collect_entrypoint": false,
+          "imports": [
+            "__future__",
+            "datetime",
+            "hashlib",
+            "html",
+            "json",
+            "re",
+            "typing",
+            "urllib.error",
+            "urllib.request"
+          ],
+          "local_collector_dependencies": [],
+          "path": "agents/collectors/base.py",
+          "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be",
+          "url_literals": []
+        },
+        {
+          "classes": [],
+          "environment_variables": [],
+          "functions": [
+            "_expand_or_query(query)",
+            "_repo_from_url(html_url)",
+            "collect(query, limit=15, provenance=None)"
+          ],
+          "has_collect_entrypoint": true,
+          "imports": [
+            "__future__",
+            "agents.collectors.base",
+            "re",
+            "typing",
+            "urllib.parse"
+          ],
+          "local_collector_dependencies": [
+            "agents/collectors/base.py"
+          ],
+          "path": "agents/collectors/github_collector.py",
+          "sha256": "c52a92479e858a89309570702d4df2eb5cdd06555fe5f3ed77e0fa875b628f73",
+          "url_literals": [
+            "https://api.github.com/search/issues?{params}",
+            "https://docs.github.com/en/rest/search/search#search-issues-and-pull-requests",
+            "https://github.com/owner/repo/issues/12"
+          ]
+        }
+      ],
+      "root_environment_variables": [],
+      "root_functions": [
+        "_expand_or_query(query)",
+        "_repo_from_url(html_url)",
+        "collect(query, limit=15, provenance=None)"
+      ],
+      "root_module": "agents/collectors/github_collector.py",
+      "root_sha256": "c52a92479e858a89309570702d4df2eb5cdd06555fe5f3ed77e0fa875b628f73",
+      "root_url_literals": [
+        "https://api.github.com/search/issues?{params}",
+        "https://docs.github.com/en/rest/search/search#search-issues-and-pull-requests",
+        "https://github.com/owner/repo/issues/12"
+      ]
+    },
+    "HACKER_NEWS": {
+      "dependency_closure": [
+        {
+          "classes": [
+            "CollectorError"
+          ],
+          "environment_variables": [],
+          "functions": [
+            "build_provenance(*, intent_id, query_id, query, platform, collection_run_id, collected_at)",
+            "fetch_json(url, *, headers=None, timeout=10.0)",
+            "make_article_id(platform, external_id)",
+            "merge_provenance(existing, incoming)",
+            "normalize_article(*, platform, external_id, title, url, text='', date=None, timestamp=None, source=None, origin=None, content_status=None, provenance=None)",
+            "strip_html(text)"
+          ],
+          "has_collect_entrypoint": false,
+          "imports": [
+            "__future__",
+            "datetime",
+            "hashlib",
+            "html",
+            "json",
+            "re",
+            "typing",
+            "urllib.error",
+            "urllib.request"
+          ],
+          "local_collector_dependencies": [],
+          "path": "agents/collectors/base.py",
+          "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be",
+          "url_literals": []
+        },
+        {
+          "classes": [],
+          "environment_variables": [],
+          "functions": [
+            "_feed(feed, limit)",
+            "_origin(url, author)",
+            "_search(query, limit, provenance=None)",
+            "collect(query=None, limit=15, feed='newstories', provenance=None)"
+          ],
+          "has_collect_entrypoint": true,
+          "imports": [
+            "__future__",
+            "agents.collectors.base",
+            "typing",
+            "urllib.parse"
+          ],
+          "local_collector_dependencies": [
+            "agents/collectors/base.py"
+          ],
+          "path": "agents/collectors/hackernews_collector.py",
+          "sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf",
+          "url_literals": [
+            "https://github.com/HackerNews/API",
+            "https://hacker-news.firebaseio.com/v0",
+            "https://hn.algolia.com/api",
+            "https://hn.algolia.com/api/v1/search",
+            "https://news.ycombinator.com/item?id={item_id}",
+            "https://news.ycombinator.com/item?id={story_id}"
+          ]
+        }
+      ],
+      "root_environment_variables": [],
+      "root_functions": [
+        "_feed(feed, limit)",
+        "_origin(url, author)",
+        "_search(query, limit, provenance=None)",
+        "collect(query=None, limit=15, feed='newstories', provenance=None)"
+      ],
+      "root_module": "agents/collectors/hackernews_collector.py",
+      "root_sha256": "dd5b2133a89a340b44953a1f08d2571be064f4eec98af84041df68a132d824bf",
+      "root_url_literals": [
+        "https://github.com/HackerNews/API",
+        "https://hacker-news.firebaseio.com/v0",
+        "https://hn.algolia.com/api",
+        "https://hn.algolia.com/api/v1/search",
+        "https://news.ycombinator.com/item?id={item_id}",
+        "https://news.ycombinator.com/item?id={story_id}"
+      ]
+    },
+    "REDDIT": {
+      "dependency_closure": [
+        {
+          "classes": [
+            "CollectorError"
+          ],
+          "environment_variables": [],
+          "functions": [
+            "build_provenance(*, intent_id, query_id, query, platform, collection_run_id, collected_at)",
+            "fetch_json(url, *, headers=None, timeout=10.0)",
+            "make_article_id(platform, external_id)",
+            "merge_provenance(existing, incoming)",
+            "normalize_article(*, platform, external_id, title, url, text='', date=None, timestamp=None, source=None, origin=None, content_status=None, provenance=None)",
+            "strip_html(text)"
+          ],
+          "has_collect_entrypoint": false,
+          "imports": [
+            "__future__",
+            "datetime",
+            "hashlib",
+            "html",
+            "json",
+            "re",
+            "typing",
+            "urllib.error",
+            "urllib.request"
+          ],
+          "local_collector_dependencies": [],
+          "path": "agents/collectors/base.py",
+          "sha256": "92b60f9f98197bf1bd1184ae5ab183e98fa86c9030825c6c7b7eeff631d0c4be",
+          "url_literals": []
+        },
+        {
+          "classes": [],
+          "environment_variables": [],
+          "functions": [
+            "collect(subreddit, limit=15, listing='new')"
+          ],
+          "has_collect_entrypoint": true,
+          "imports": [
+            "__future__",
+            "agents.collectors.base"
+          ],
+          "local_collector_dependencies": [
+            "agents/collectors/base.py"
+          ],
+          "path": "agents/collectors/reddit_collector.py",
+          "sha256": "564475451ee05941843b8d68b9e282190fa81cd4a7e4a0022f7bffcdc1f6cbdd",
+          "url_literals": [
+            "https://www.reddit.com/r/{subreddit}/{listing}.json?limit={limit}",
+            "https://www.reddit.com{permalink}"
+          ]
+        }
+      ],
+      "root_environment_variables": [],
+      "root_functions": [
+        "collect(subreddit, limit=15, listing='new')"
+      ],
+      "root_module": "agents/collectors/reddit_collector.py",
+      "root_sha256": "564475451ee05941843b8d68b9e282190fa81cd4a7e4a0022f7bffcdc1f6cbdd",
+      "root_url_literals": [
+        "https://www.reddit.com/r/{subreddit}/{listing}.json?limit={limit}",
+        "https://www.reddit.com{permalink}"
+      ]
+    }
+  },
+  "production_code_modified": false,
+  "protocol_sha256": "7839ac73386ceabf220ace6bb5dee45eb81771961abafd649bfb995a5ca1ef5e",
+  "provider_calls": 0,
+  "scientific_role": "STATIC_EXECUTION_INTERFACE_FREEZE",
+  "selected_platforms": [
+    "HACKER_NEWS",
+    "GITHUB",
+    "REDDIT"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kernel": [
+    "append_only_journal",
+    "independent_confirmed_requires_positive_rationale",
+    "operational_status_is_not_knowledge_state"
+  ],
+  "discovery": [
+    "no_network",
+    "no_credentials",
+    "base_kernel_unchanged",
+    "allowed_gap_types_only",
+    "no_business_selection"
+  ],
+  "marketplace": [
+    "CROSS_SECTIONAL_ONLY",
+    "no_itemCreationDate_time_series",
+    "no_supply_velocity",
+    "no_offer_growth",
+    "no_timing_gap",
+    "no_market_share",
+    "no_api_total_as_market_volume"
+  ],
+  "compositional": [
+    "same_listing_rule",
+    "no_cross_listing_component_composition",
+    "generic_trait_is_not_full_configuration",
+    "context_constraint_use_case_roles_preserved"
+  ],
+  "triage": [
+    "raw_candidates_unchanged",
+    "dedup_preserves_provenance",
+    "tier_is_not_opportunity",
+    "descriptor_is_not_evidence"
+  ],
+  "investigation": [
+    "investigation_observation_is_not_evidence",
+    "watching_is_not_supported",
+    "downranked_is_not_refuted",
+    "stopped_is_not_refuted",
+    "ready_for_further_research_is_not_opportunity"
+  ]
+}

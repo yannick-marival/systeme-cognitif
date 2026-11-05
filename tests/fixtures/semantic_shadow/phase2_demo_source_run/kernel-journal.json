@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "evt_src_a",
+      "kind": "sources",
+      "record": {
+        "id": "src_a",
+        "canonical_locator": "fixture://a"
+      }
+    },
+    {
+      "id": "evt_obs_a",
+      "kind": "observations",
+      "record": {
+        "id": "obs_a",
+        "source_id": "src_a",
+        "captured_content": "I need a portable product for travel",
+        "content_hash": "4db7431187b637e116f4413f0dc711773235ccc88a1526e7a3036b05186b6603",
+        "published_at": "2026-09-13T00:00:00+00:00",
+        "provenance": {
+          "source_record_id": "fixture-comment:a",
+          "sensor_family": "COMMUNITY_CONVERSATION",
+          "captured_at": "2026-09-13T00:01:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "evt_src_b",
+      "kind": "sources",
+      "record": {
+        "id": "src_b",
+        "canonical_locator": "fixture://b"
+      }
+    },
+    {
+      "id": "evt_obs_b",
+      "kind": "observations",
+      "record": {
+        "id": "obs_b",
+        "source_id": "src_b",
+        "captured_content": "This product is interesting",
+        "content_hash": "abb2e567f1fe9beb6d8ac3cff7f8a56531a12ff26e87d2624eb166aa32d402c8",
+        "published_at": "2026-09-13T00:00:00+00:00",
+        "provenance": {
+          "source_record_id": "fixture-comment:b",
+          "sensor_family": "COMMUNITY_CONVERSATION",
+          "captured_at": "2026-09-13T00:01:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "evt_src_c",
+      "kind": "sources",
+      "record": {
+        "id": "src_c",
+        "canonical_locator": "fixture://c"
+      }
+    },
+    {
+      "id": "evt_obs_c",
+      "kind": "observations",
+      "record": {
+        "id": "obs_c",
+        "source_id": "src_c",
+        "captured_content": "I need this product",
+        "content_hash": "b5ceb9a62688e0e64fe6bd2839c6019ca473fe72c294d1e100847878ef8d53ec",
+        "published_at": "2026-09-13T00:00:00+00:00",
+        "provenance": {
+          "source_record_id": "fixture-comment:c",
+          "sensor_family": "COMMUNITY_CONVERSATION",
+          "captured_at": "2026-09-13T00:01:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "evt_src_d",
+      "kind": "sources",
+      "record": {
+        "id": "src_d",
+        "canonical_locator": "fixture://d"
+      }
+    },
+    {
+      "id": "evt_obs_d",
+      "kind": "observations",
+      "record": {
+        "id": "obs_d",
+        "source_id": "src_d",
+        "captured_content": "A portable product would help",
+        "content_hash": "0053173e00c84d139f647c5eaaa23add798cf3e52cbd9c35439192377a8e1209",
+        "published_at": "2026-09-13T00:00:00+00:00",
+        "provenance": {
+          "source_record_id": "fixture-comment:d",
+          "sensor_family": "COMMUNITY_CONVERSATION",
+          "captured_at": "2026-09-13T00:01:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "evt_src_e",
+      "kind": "sources",
+      "record": {
+        "id": "src_e",
+        "canonical_locator": "fixture://e"
+      }
+    },
+    {
+      "id": "evt_obs_e",
+      "kind": "observations",
+      "record": {
+        "id": "obs_e",
+        "source_id": "src_e",
+        "captured_content": "I need a product",
+        "content_hash": "d500bb382e9a6a6d439561971cd7224da69e600e058bf5f545b5146a05b7474b",
+        "published_at": "2026-09-13T00:00:00+00:00",
+        "provenance": {
+          "source_record_id": "fixture-comment:e",
+          "sensor_family": "COMMUNITY_CONVERSATION",
+          "captured_at": "2026-09-13T00:01:00+00:00"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "phase": "SECOND_MARKET_PROFILE_AND_TEST_READY_REGISTRY",
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "market_profile": {
+    "profile_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES_PROFILE",
+    "profile_version": "1.0.0",
+    "sha256": "64e66c1040be879e806a437d1dc50d9f7a34897ccabe0d260279d607452c904c"
+  },
+  "preflight_status": "GO_PROFILE_READY_FOR_COLLECTION",
+  "preflight_blockers": 0,
+  "test_ready_registry": {
+    "status": "READY_EMPTY",
+    "candidate_count": 0,
+    "experiment_count": 0,
+    "execution_authorized": false
+  },
+  "pytest": "680 passed",
+  "global_reliability_gate": "PASS",
+  "protected_files_changed": 0,
+  "unexpected_differences": 0,
+  "network_used": false,
+  "credential_access": false,
+  "real_data_modified": false,
+  "commercial_action_performed": false
+}

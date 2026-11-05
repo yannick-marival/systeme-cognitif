@@ -1,0 +1,49 @@
+{
+  "protocol_id": "LOW_COST_INTEREST_TEST_V2",
+  "candidate_id": "REPLACE_WITH_CANDIDATE_ID",
+  "hypothesis": "Pre-register one falsifiable behavioral-interest hypothesis before launch.",
+  "behavioral_metric": "WAITLIST_SIGNUP",
+  "duration_days": 7,
+  "max_cost": 50.0,
+  "currency": "EUR",
+  "channel": "LANDING_PAGE",
+  "asset": "One truthful interest-only landing page describing the proposed configuration without claiming stock, delivery, certification, scarcity, or unverified performance.",
+  "stop_condition": {
+    "max_cost": 50.0,
+    "max_duration_days": 7,
+    "on_safety_issue": true
+  },
+  "success_condition": {
+    "metric": "WAITLIST_SIGNUP",
+    "operator": ">=",
+    "value": 5,
+    "minimum_eligible_sessions": 100
+  },
+  "observation_plan": {
+    "metrics": ["ELIGIBLE_SESSIONS", "WAITLIST_SIGNUP"],
+    "data_classification": "LIVE",
+    "result_enters_kernel_as": "OBSERVATION"
+  },
+  "risks": [
+    "traffic quality may not represent the target population",
+    "self-selection and landing-page copy can affect measured interest"
+  ],
+  "truthfulness": {
+    "no_false_stock": true,
+    "no_false_scarcity": true,
+    "no_unverified_delivery_promise": true,
+    "no_unverified_certification": true,
+    "no_unverified_performance_claim": true
+  },
+  "privacy": {
+    "contact_collection": "OPTIONAL_EMAIL_ONLY",
+    "privacy_notice_present": true,
+    "retention_days": 30,
+    "collects_payment_data": false,
+    "collects_unnecessary_sensitive_data": false
+  },
+  "payment_collection": false,
+  "preorder_collection": false,
+  "automatic_publication": false,
+  "automatic_spend": false
+}

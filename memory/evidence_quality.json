@@ -14,8 +14,8 @@
       "EVIDENCE": 96.0,
       "INDEPENDENCE": 100.0,
       "SOURCE_QUALITY": 81.2,
-      "FRESHNESS": 83.9,
-      "EPISTEMIC_STRENGTH": 90.3,
+      "FRESHNESS": 83.3,
+      "EPISTEMIC_STRENGTH": 90.1,
       "OPPORTUNITY": 96.7
     },
     "status": "OPPORTUNITE_FORTE",
@@ -38,8 +38,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 76.7,
-      "EPISTEMIC_STRENGTH": 39.7,
+      "FRESHNESS": 76.1,
+      "EPISTEMIC_STRENGTH": 39.5,
       "OPPORTUNITY": 15.6
     },
     "status": "A_SURVEILLER",
@@ -62,8 +62,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 77.8,
-      "EPISTEMIC_STRENGTH": 40.0,
+      "FRESHNESS": 77.2,
+      "EPISTEMIC_STRENGTH": 39.8,
       "OPPORTUNITY": 30.7
     },
     "status": "A_SURVEILLER",
@@ -86,8 +86,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 78.9,
-      "EPISTEMIC_STRENGTH": 40.2,
+      "FRESHNESS": 78.3,
+      "EPISTEMIC_STRENGTH": 40.1,
       "OPPORTUNITY": 30.7
     },
     "status": "A_SURVEILLER",
@@ -110,9 +110,9 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 79.4,
-      "EPISTEMIC_STRENGTH": 40.4,
-      "OPPORTUNITY": 30.8
+      "FRESHNESS": 78.9,
+      "EPISTEMIC_STRENGTH": 40.2,
+      "OPPORTUNITY": 30.7
     },
     "status": "A_SURVEILLER",
     "reasons": [
@@ -134,8 +134,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 40.0,
-      "FRESHNESS": 80.0,
-      "EPISTEMIC_STRENGTH": 40.5,
+      "FRESHNESS": 79.4,
+      "EPISTEMIC_STRENGTH": 40.4,
       "OPPORTUNITY": 30.8
     },
     "status": "A_SURVEILLER",
@@ -158,8 +158,8 @@
       "EVIDENCE": 36.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 43.3,
-      "FRESHNESS": 81.1,
-      "EPISTEMIC_STRENGTH": 47.6,
+      "FRESHNESS": 80.6,
+      "EPISTEMIC_STRENGTH": 47.5,
       "OPPORTUNITY": 34.8
     },
     "status": "A_SURVEILLER",
@@ -182,8 +182,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 50.0,
-      "FRESHNESS": 81.7,
-      "EPISTEMIC_STRENGTH": 43.4,
+      "FRESHNESS": 81.1,
+      "EPISTEMIC_STRENGTH": 43.3,
       "OPPORTUNITY": 22.1
     },
     "status": "A_SURVEILLER",
@@ -206,8 +206,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 55.0,
-      "FRESHNESS": 82.8,
-      "EPISTEMIC_STRENGTH": 45.0,
+      "FRESHNESS": 82.2,
+      "EPISTEMIC_STRENGTH": 44.8,
       "OPPORTUNITY": 44.9
     },
     "status": "A_SURVEILLER",
@@ -230,8 +230,8 @@
       "EVIDENCE": 12.0,
       "INDEPENDENCE": 30.0,
       "SOURCE_QUALITY": 85.0,
-      "FRESHNESS": 85.0,
-      "EPISTEMIC_STRENGTH": 53.0,
+      "FRESHNESS": 84.4,
+      "EPISTEMIC_STRENGTH": 52.9,
       "OPPORTUNITY": 25.8
     },
     "status": "A_SURVEILLER",

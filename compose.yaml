@@ -1,0 +1,43 @@
+name: systeme-cognitif
+
+x-cognitive-common: &cognitive-common
+  build:
+    context: .
+    args:
+      PYTHON_VERSION: "3.11"
+
+  image: systeme-cognitif:local
+
+  working_dir: /app
+
+  init: true
+
+  volumes:
+    - type: bind
+      source: .
+      target: /app
+
+  tmpfs:
+    - /tmp/sc
+
+  environment:
+    PYTHONDONTWRITEBYTECODE: "1"
+    PYTHONUNBUFFERED: "1"
+    TMPDIR: "/tmp/sc"
+
+
+services:
+
+  # Environnement canonique.
+  # Aucun réseau au runtime.
+  cognitive:
+    <<: *cognitive-common
+    network_mode: none
+
+
+  # Service à utiliser UNIQUEMENT pour une opération
+  # nécessitant explicitement Internet.
+  cognitive-net:
+    <<: *cognitive-common
+    profiles:
+      - network

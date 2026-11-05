@@ -1,0 +1,94 @@
+{
+  "blocking_reasons": [],
+  "checks": [
+    {
+      "blocking": false,
+      "details": {
+        "fingerprint": "64e66c1040be879e806a437d1dc50d9f7a34897ccabe0d260279d607452c904c"
+      },
+      "id": "MARKET_PROFILE_VALID"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_MARKET_ID_MATCH"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_SEEDS_MATCH"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_GEO_MATCH"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_SOURCE_FAMILIES_COMPLETE"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_MARKETPLACE_CROSS_SECTIONAL"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_COMPONENT_RULES_PRESENT"
+    },
+    {
+      "blocking": false,
+      "id": "PROFILE_COMMUNITY_RULES_PRESENT"
+    },
+    {
+      "blocking": false,
+      "details": {
+        "signal_types": [
+          "UNMET_REQUEST"
+        ]
+      },
+      "id": "PROFILED_COMMUNITY_CLASSIFIER_READY"
+    },
+    {
+      "blocking": false,
+      "details": {
+        "components": [
+          "CAR",
+          "FOLDABLE",
+          "LARGE_DOG",
+          "NON_SLIP",
+          "RAMP",
+          "TRUNK"
+        ],
+        "status": "EXTRACTED"
+      },
+      "id": "PROFILED_COMPOSITIONAL_DEMAND_READY"
+    },
+    {
+      "blocking": false,
+      "details": {
+        "comparison_status": "FULL_CONFIGURATION_VISIBLE",
+        "same_listing_rule": true
+      },
+      "id": "PROFILED_SAME_LISTING_COMPARISON_READY"
+    },
+    {
+      "blocking": false,
+      "details": {
+        "legacy_market_constant_present": true
+      },
+      "id": "LEGACY_FIRST_MARKET_RUNNER_ISOLATED"
+    }
+  ],
+  "credential_access": false,
+  "data_modified": false,
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "market_profile": {
+    "path": "market_profiles\\FR_DOG_CAR_TRAVEL_ACCESSORIES.json",
+    "profile_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES_PROFILE",
+    "profile_version": "1.0.0",
+    "sha256": "64e66c1040be879e806a437d1dc50d9f7a34897ccabe0d260279d607452c904c"
+  },
+  "network_used": false,
+  "next_action": "Proceed only to authorized isolated collection for this market, then use the profile-aware demand/compositional path.",
+  "pilot_config": "pilot_dog_car_travel_5_seeds.json",
+  "pilot_config_sha256": "c90fe1fee2224896e504eb5dd87e7bd2fd1b331bc2f99bab7cb22fc73b98e0cc",
+  "schema_version": 2,
+  "status": "GO_PROFILE_READY_FOR_COLLECTION"
+}

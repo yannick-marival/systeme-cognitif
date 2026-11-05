@@ -1,0 +1,119 @@
+{
+  "acceptance_before_replacing_legacy_path": {
+    "fresh_holdout_required_before_generalization_claim": true,
+    "frozen_22_regression_decisions_preserved": "22/22",
+    "full_suite_pass": true,
+    "offline_tests_pass": true,
+    "phase443_ablation_diagnostic_replay_preserved": "36/36",
+    "reliability_gate_pass": true,
+    "stage_a_payload_contains_no_domain_ontology": true,
+    "stage_a_schema_contains_no_components_or_relations": true,
+    "stage_b_cannot_override_stage_a_decision": true,
+    "stage_b_never_invoked_for_no_proposal": true,
+    "unmapped_positive_is_preserved": true
+  },
+  "compatibility": {
+    "historical_artifacts_immutable": true,
+    "legacy_semantic_provider_kept_unchanged_during_parallel_implementation": true,
+    "no_full_corpus_until_new_path_validated": true
+  },
+  "contract_version": "PHASE4_4_4_DECOUPLED_DEMAND_ONTOLOGY_ARCHITECTURE_V1",
+  "evidence_basis": {
+    "causal_interpretation": "STRONG_EVIDENCE_ONTOLOGY_COUPLING_CAUSED_FALSE_NEGATIVES",
+    "holdout_control_score": "32/36",
+    "new_regressions": 0,
+    "ontology_ablation_score": "36/36",
+    "recovered_false_negatives": [
+      "H443_HOME_02_POS",
+      "H443_PHONE_01_POS",
+      "H443_SHIP_01_POS",
+      "H443_WORK_02_POS"
+    ]
+  },
+  "mandatory_stop": "IMPLEMENT_PARALLEL_PATH_OFFLINE_BEFORE_ANY_NEW_PROVIDER_HOLDOUT",
+  "pipeline": [
+    "OBSERVATION",
+    "DEMAND_BOUNDARY",
+    "ONTOLOGY_MAPPING",
+    "DETERMINISTIC_VALIDATION",
+    "SHADOW_STORAGE"
+  ],
+  "shadow_storage": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "store_stage_a_even_if_stage_b_unmapped": true,
+    "store_stage_b_separately": true
+  },
+  "stage_a_demand_boundary": {
+    "allowed_signal_types": [
+      "FEATURE_REQUEST",
+      "UNMET_REQUEST"
+    ],
+    "authority": "PROPOSAL_ONLY",
+    "must_not_output": [
+      "proposed_components",
+      "proposed_relations",
+      "Evidence",
+      "Decision",
+      "Opportunity"
+    ],
+    "offset_policy": "UNIQUE_VERBATIM_SPAN_OFFSETS_MAY_BE_CANONICALIZED_DETERMINISTICALLY",
+    "outputs": {
+      "abstention_fields": [
+        "abstention_reason",
+        "abstention_rationale"
+      ],
+      "decision": [
+        "PROPOSAL",
+        "NO_PROPOSAL"
+      ],
+      "proposal_fields": [
+        "exact_source_span",
+        "exact_source_span_start",
+        "exact_source_span_end",
+        "proposed_signal_type",
+        "semantic_rationale",
+        "language",
+        "diagnostic_confidence"
+      ]
+    },
+    "provider_visible_allowed_components": false,
+    "provider_visible_allowed_relations": false,
+    "provider_visible_domain_ontology": false,
+    "purpose": "Decide whether the observation contains explicit author-attributed demand."
+  },
+  "stage_b_ontology_mapping": {
+    "authority": "MAPPING_PROPOSAL_ONLY",
+    "cannot_change_stage_a_decision": true,
+    "inputs": [
+      "stage_a_proposal",
+      "observation_text",
+      "market_profile_or_domain_ontology"
+    ],
+    "invoked_only_when": "STAGE_A_DECISION_IS_PROPOSAL",
+    "outputs": {
+      "fields": [
+        "proposed_components",
+        "proposed_relations",
+        "mapping_rationale"
+      ],
+      "mapping_status": [
+        "MAPPED",
+        "PARTIALLY_MAPPED",
+        "UNMAPPED"
+      ]
+    },
+    "purpose": "Map an already-detected demand into the selected market/domain ontology.",
+    "unmapped_demand_must_be_preserved": true
+  },
+  "stage_c_deterministic_validation": {
+    "authority": "VALIDATION_ONLY",
+    "cannot_reclassify_explicit_demand_as_no_demand": true,
+    "may_reject_invalid_span_or_invalid_mapping": true,
+    "purpose": "Validate source binding and ontology mapping without semantic promotion authority."
+  },
+  "status": "FROZEN_BEFORE_IMPLEMENTATION"
+}

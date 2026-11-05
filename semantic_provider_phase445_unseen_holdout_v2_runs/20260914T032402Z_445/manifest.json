@@ -1,0 +1,159 @@
+{
+  "adapter_version": "PHASE4_4_4_C_STAGE_A_LIVE_ADAPTER_V1",
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.0116726,
+    "input_characters": 24515,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.035,
+      "max_input_characters": 280000,
+      "max_output_characters": 140000,
+      "max_requests": 40,
+      "max_total_tokens": 100000
+    },
+    "output_characters": 16072,
+    "requests": 40,
+    "total_tokens": 39393
+  },
+  "claim_scope": "FROZEN_40_CASE_10_DOMAIN_SYNTHETIC_HOLDOUT_ONLY",
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "f4_manifest_sha256": "599cc8dd1c3c22324764bd7baa2946b38ed26b320a7025e26de0ab71c94e3e16",
+  "f4_records_sha256": "d3b49ac821a66d9b2708266f19ed5abd8a2f0cc9fef5cc4502e05fb873ea3a7a",
+  "failed_case_ids": [],
+  "fixture_sha256": "9f4de3c9773e50dcebb8f7e77c977145dd63da255c7f8887419ca8128bbeaf66",
+  "freeze_sha256": "f8381d26ff4ab00984746ecd3dbaa3ea403486f70ef0d70f58ed344d1a637e54",
+  "gate": {
+    "all_checks_pass": true,
+    "checks": {
+      "all_20_expected_positive_spans_source_bound": true,
+      "all_40_decisions_match": true,
+      "fn_0": true,
+      "fp_0": true,
+      "provider_error_count_zero": true,
+      "strict_surface_reason_controls_6_of_6": true,
+      "tn_20": true,
+      "tp_20": true
+    }
+  },
+  "generalization_claim_allowed": true,
+  "live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "mandatory_stop": "HUMAN_REVIEW_AND_POST_VERDICT_ANALYSIS_BEFORE_ANY_PHASE_4_6",
+  "metrics": {
+    "by_domain": {
+      "DEVTOOLS_CI": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "EVENT_TICKETING": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "FLEET_MAINTENANCE": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "FOOD_DELIVERY": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "LANGUAGE_LEARNING": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "MEDICAL_APPOINTMENT_PORTAL": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "ONLINE_COURSE": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "PERSONAL_FINANCE_BUDGETING": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "PHOTO_LIBRARY": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      },
+      "TRAVEL_ITINERARY": {
+        "decision_matches": 4,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "total": 4,
+        "tp": 2
+      }
+    },
+    "decision_accuracy": 1.0,
+    "decision_match_count": 40,
+    "fn": 0,
+    "fp": 0,
+    "normalization_count": 20,
+    "positive_source_bound_count": 20,
+    "positive_source_bound_rate": 1.0,
+    "precision": 1.0,
+    "provider_error_count": 0,
+    "recall": 1.0,
+    "specificity": 1.0,
+    "strict_surface_control_count": 6,
+    "strict_surface_reason_match_count": 6,
+    "tn": 20,
+    "total_cases": 40,
+    "tp": 20
+  },
+  "model": "gpt-5.6-luna",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "protocol": "PHASE4_4_5_UNSEEN_HOLDOUT_V2_LIVE_V1",
+  "provider_requests": 40,
+  "run_id": "20260914T032402Z_445",
+  "schema_version": 1,
+  "scientific_role": "FRESH_UNSEEN_HOLDOUT",
+  "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "status": "UNSEEN_HOLDOUT_V2_PASS_HUMAN_REVIEW_REQUIRED"
+}

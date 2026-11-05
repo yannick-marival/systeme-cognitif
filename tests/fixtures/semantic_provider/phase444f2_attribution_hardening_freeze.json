@@ -1,0 +1,29 @@
+{
+  "attribution_fixture_sha256": "572146ba70c43c11da292653c30a5fb06f4c49d15ce43006a6079ecefc801b88",
+  "attribution_freeze_sha256": "972206eb57e39d67531ff6844ff9c4c65dae277203e332c0ccef3cf4553787c4",
+  "baseline_manifest_sha256": "f348e9a970f4c83a0d847dae8609774ab832757ec2df640c7f357d4d7055e83d",
+  "baseline_metrics": {
+    "accuracy": 0.8,
+    "fn": 0,
+    "fp": 4,
+    "recall": 1.0,
+    "specificity": 0.6,
+    "tn": 6,
+    "total": 20,
+    "tp": 10
+  },
+  "baseline_records_sha256": "8c65e903ae9dd4f544d20206bcb402679b8b2c9448a132066f6ccc3967173f6c",
+  "change_scope": "STAGE_A_PROVIDER_INSTRUCTION_ATTRIBUTION_GATE_ONLY",
+  "freeze_version": "PHASE4_4_4_F2_ATTRIBUTION_HARDENING_FREEZE_V1",
+  "legacy_provider_modified": false,
+  "live_adapter_modified": false,
+  "live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "mandatory_stop": "OFFLINE_TESTS_THEN_LIVE_20_CASE_COMPARISON",
+  "network_used": false,
+  "ontology_mapping_modified": false,
+  "provider_execution_occurred": false,
+  "schema_modified": false,
+  "scientific_role": "TARGETED_HARDENING_NOT_HOLDOUT",
+  "stage_a_after_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "stage_a_before_sha256": "c65237090ffb4acabdadc62a0164f779cb19e71e8408e372e5ba41ab0ed23f80"
+}

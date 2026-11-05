@@ -1,0 +1,6227 @@
+{
+  "audit_version": "PHASE4_6_B1_COLLECTION_CAPABILITY_AUDIT_V1",
+  "collectors_executed": false,
+  "compose_evidence": [
+    {
+      "mentions_cognitive": true,
+      "mentions_cognitive_net": true,
+      "mentions_network_mode_none": true,
+      "mentions_networks": false,
+      "path": "compose.yaml"
+    }
+  ],
+  "environment_variables": {
+    "APIFY_ACTOR_ID": [
+      "agents/collectors/apify_collector.py"
+    ],
+    "APIFY_API_TOKEN": [
+      "agents/collectors/apify_collector.py"
+    ],
+    "EBAY_CLIENT_ID": [
+      "opportunity_engine/real_data_exports.py",
+      "opportunity_engine/real_data_validation.py"
+    ],
+    "EBAY_CLIENT_SECRET": [
+      "opportunity_engine/real_data_exports.py",
+      "opportunity_engine/real_data_validation.py",
+      "tests/reliability/test_reliability_core.py"
+    ],
+    "META_AD_LIBRARY_TOKEN": [
+      "agents/collectors/meta_ad_library_collector.py"
+    ],
+    "MY_TEST_TOKEN": [
+      "tests/test_env_loader.py"
+    ],
+    "OPENAI_API_KEY": [
+      "run_semantic_provider_batch100.py",
+      "run_semantic_provider_live_dry_run.py",
+      "run_semantic_provider_live_smoke.py",
+      "run_semantic_provider_phase442_regression.py",
+      "run_semantic_provider_phase443_holdout.py"
+    ],
+    "OTHER": [
+      "tests/test_env_loader.py"
+    ],
+    "YOUTUBE_API_KEY": [
+      "agents/collectors/youtube_collector.py",
+      "opportunity_engine/real_data_exports.py",
+      "opportunity_engine/real_data_validation.py"
+    ]
+  },
+  "frozen_inputs": {
+    "protocol_freeze_sha256": "3d729c52a67c7b4d5d2620a4b6cd4d81cf4bbc449a98c5571e2e70ccc444ab59",
+    "protocol_sha256": "7839ac73386ceabf220ace6bb5dee45eb81771961abafd649bfb995a5ca1ef5e",
+    "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1"
+  },
+  "git_status": {
+    "available": true,
+    "entries": 205,
+    "lines": [
+      "M  .env.example",
+      "M  .gitignore",
+      "M  ARCHITECTURE_COGNITIVE_PERSISTENCE.md",
+      "M  OPPORTUNITY_ENGINE_LIMITATIONS.md",
+      "M  api/main.py",
+      "M  cognitive_kernel/kernel.py",
+      "MM memory/evidence_quality.json",
+      "MM memory/opportunities.json",
+      "M  opportunity_engine/asymmetry.py",
+      "M  opportunity_engine/sensors.py",
+      "M  opportunity_engine/temporal.py",
+      "M  opportunity_imports/README.md",
+      "M  requirements.txt",
+      "M  run_opportunity_engine.py",
+      "?? .dockerignore",
+      "?? CHECKPOINT_PHASE4_3_1.md",
+      "?? COMMERCIAL_PROTOCOL_IMPLEMENTATION_REPORT_20260912.md",
+      "?? CONTROLLED_EVIDENCE_PROMOTION_PROTOCOL.md",
+      "?? CONTROLLED_EVIDENCE_RECOLLECTION_PROTOCOL.md",
+      "?? CORRECTIONS_IMPORT_REEL.md",
+      "?? DEMAND_ONLY_SANITY_RUN_REPORT.md",
+      "?? Dockerfile",
+      "?? EVIDENCE_ACCUMULATION_LAYER_IMPLEMENTATION.md",
+      "?? EVIDENCE_ACCUMULATION_PHASE3_1_PROVENANCE_READINESS.md",
+      "?? FIRST_REAL_MARKET_RUN_REPORT.md",
+      "?? INSTALL_EVIDENCE_ACCUMULATION.md",
+      "?? INSTALL_EVIDENCE_ACCUMULATION_PHASE3_1.md",
+      "?? INSTALL_EVIDENCE_ACCUMULATION_PHASE3_2.md",
+      "?? INSTALL_EVIDENCE_ACCUMULATION_PHASE3_3.md",
+      "?? PATCH_MANIFEST.md",
+      "?? PHASE3_1_VALIDATION_REPORT.md",
+      "?? PHASE3_2_VALIDATION_REPORT.md",
+      "?? PHASE3_3_1_VALIDATION_REPORT.md",
+      "?? PHASE3_3_VALIDATION_REPORT.md",
+      "?? PHASE3_4_CROSS_PLATFORM_RELIABILITY.md",
+      "?? PHASE4_1_SEMANTIC_PROVIDER_CONTRACT.md",
+      "?? PHASE4_2_1_ABSTENTION_AUDITABILITY.md",
+      "?? PHASE4_2_1_STRUCTURED_OUTPUT_SCHEMA_FIX.md",
+      "?? PHASE4_2_REAL_PROVIDER_SHADOW_SMOKE.md",
+      "?? PHASE4_3_1_EXACT_SPAN_OFFSET_CANONICALIZATION.md",
+      "?? PHASE4_3_2_HUMAN_AUDIT_HARDENING.md",
+      "?? PHASE4_3_REAL_PROVIDER_DRY_RUN.md",
+      "?? PHASE4_4_1_PROVIDER_SCHEMA_COMPATIBILITY.md",
+      "?? PHASE4_4_2_EXPLICIT_DEMAND_BOUNDARY_CONTRACT.md",
+      "?? PHASE4_4_2_EXPLICIT_DEMAND_PROVIDER_HARDENING.md",
+      "?? PHASE4_4_2_FROZEN_LIVE_REGRESSION.md",
+      "?? PHASE4_4_3_UNSEEN_HOLDOUT.md",
+      "?? PHASE4_4_4_B_PARALLEL_IMPLEMENTATION.md",
+      "?? PHASE4_4_4_C_STAGE_A_LIVE_ADAPTER.md",
+      "?? PHASE4_4_4_DECOUPLED_DEMAND_ONTOLOGY_ARCHITECTURE.md",
+      "?? PHASE4_4_4_E_ATTRIBUTION_REGRESSION.md",
+      "?? PHASE4_4_4_F2_ATTRIBUTION_HARDENING.md",
+      "?? PHASE4_4_5_UNSEEN_HOLDOUT_V2.md",
+      "?? PHASE4_4_REAL_PROVIDER_BATCH100.md",
+      "?? PHASE4_6_NATURAL_COMMUNITY_VALIDATION_PROTOCOL.md",
+      "?? REAL_DATA_IMPORT_READINESS.md",
+      "?? RELIABILITY_REGRESSION_SAFETY_REPORT.md",
+      "?? SECOND_MARKET_COLLECTION_AND_DISCOVERY_READINESS_20260912.md",
+      "?? SECOND_MARKET_DEMAND_DETECTION_AUDIT.md",
+      "?? SECOND_MARKET_PROFILE_AND_TEST_READY_REGISTRY_REPORT_20260912.md",
+      "?? SECOND_MARKET_PROFILE_REGISTRY_VALIDATION.json",
+      "?? SECOND_MARKET_PROFILE_V1_1_COMPARISON.md",
+      "?? SECOND_MARKET_SETUP_REPORT_20260912.md",
+      "?? SEMANTIC_DEMAND_SHADOW_DESIGN.md",
+      "?? SEMANTIC_DEMAND_SHADOW_PHASE2_IMPLEMENTATION.md",
+      "?? SHA256SUMS.txt",
+      "?? TEST_READY_EXPERIMENT_REGISTRY_REPORT_20260912.md",
+      "?? TRIAGE_CONTEXT_GATE_NO_GO_REPORT.md",
+      "?? api/ebay_account_deletion.py",
+      "?? commercial_test_protocols/",
+      "?? compose.yaml",
+      "?? experiment_registry/",
+      "?? market_profiles/",
+      "?? opportunity_data/",
+      "?? opportunity_engine/business_readiness.py",
+      "?? opportunity_engine/commercial_protocol.py",
+      "?? opportunity_engine/commercial_test.py",
+      "?? opportunity_engine/compositional.py",
+      "?? opportunity_engine/decoupled_semantic_pipeline.py",
+      "?? opportunity_engine/demand_boundary.py",
+      "?? opportunity_engine/demand_boundary_openai.py",
+      "?? opportunity_engine/demand_boundary_openai_live.py",
+      "?? opportunity_engine/evidence_accumulation.py",
+      "?? opportunity_engine/evidence_promotion.py",
+      "?? opportunity_engine/evidence_readiness.py",
+      "?? opportunity_engine/evidence_recollection.py",
+      "?? opportunity_engine/experiment_registry.py",
+      "?? opportunity_engine/investigation.py",
+      "?? opportunity_engine/market_pilot.py",
+      "?? opportunity_engine/market_profile.py",
+      "?? opportunity_engine/marketplace_storage.py",
+      "?? opportunity_engine/model_review.py",
+      "?? opportunity_engine/ontology_mapping.py",
+      "?? opportunity_engine/profiled_demand.py",
+      "?? opportunity_engine/profiled_discovery.py",
+      "?? opportunity_engine/real_data_exports.py",
+      "?? opportunity_engine/real_data_validation.py",
+      "?? opportunity_engine/review_routing.py",
+      "?? opportunity_engine/semantic_abstention_audit.py",
+      "?? opportunity_engine/semantic_batch100.py",
+      "?? opportunity_engine/semantic_dry_run.py",
+      "?? opportunity_engine/semantic_live_dry_run.py",
+      "?? opportunity_engine/semantic_live_shadow.py",
+      "?? opportunity_engine/semantic_phase442_regression.py",
+      "?? opportunity_engine/semantic_phase443_holdout.py",
+      "?? opportunity_engine/semantic_proposal_audit.py",
+      "?? opportunity_engine/semantic_provider.py",
+      "?? opportunity_engine/semantic_provider_openai.py",
+      "?? opportunity_engine/semantic_revalidation.py",
+      "?? opportunity_engine/semantic_shadow.py",
+      "?? opportunity_engine/test_ready.py",
+      "?? opportunity_engine/test_ready_registry.py",
+      "?? opportunity_imports/raw/",
+      "?? pilot_5_seeds.json",
+      "?? pilot_dog_car_travel_5_seeds.json",
+      "?? reliability/",
+      "?? run_commercial_protocol_validation.py",
+      "?? run_controlled_evidence_promotion.py",
+      "?? run_controlled_evidence_recollection.py",
+      "?? run_demand_only_sanity.py",
+      "?? run_evidence_accumulation.py",
+      "?? run_evidence_provenance_readiness.py",
+      "?? run_final_commercial_gate.py",
+      "?? run_first_real_discovery.py",
+      "?? run_model_review_routing.py",
+      "?? run_prepare_second_market_registry.py",
+      "?? run_real_data_imports.py",
+      "?? run_reliability_gate.py",
+      "?? run_second_market_collection.py",
+      "?? run_second_market_discovery.py",
+      "?? run_second_market_preflight.py",
+      "?? run_semantic_provider_batch100.py",
+      "?? run_semantic_provider_dry_run.py",
+      "?? run_semantic_provider_live_dry_run.py",
+      "?? run_semantic_provider_live_smoke.py",
+      "?? run_semantic_provider_phase442_regression.py",
+      "?? run_semantic_provider_phase443_holdout.py",
+      "?? run_semantic_provider_revalidate_dry_run.py",
+      "?? run_semantic_shadow.py",
+      "?? run_test_ready_registry_validation.py",
+      "?? second_market_pilot/",
+      "?? semantic_provider_batch100_runs/",
+      "?? semantic_provider_phase442_regression_runs/",
+      "?? semantic_provider_phase442_revalidations/",
+      "?? semantic_provider_phase443_holdout_runs/",
+      "?? semantic_provider_phase443_ontology_ablation_runs/",
+      "?? semantic_provider_phase444d_controlled_replay_runs/",
+      "?? semantic_provider_phase444f1_attribution_baseline_runs/",
+      "?? semantic_provider_phase444f3_attribution_comparison_runs/",
+      "?? semantic_provider_phase444f4_hardened_58_replay_runs/",
+      "?? semantic_provider_phase445_unseen_holdout_v2_runs/",
+      "?? semantic_provider_plans/",
+      "?? tests/fixtures/",
+      "?? tests/reliability/",
+      "?? tests/test_business_readiness_gate.py",
+      "?? tests/test_candidate_investigation_layer.py",
+      "?? tests/test_commercial_protocol_v2.py",
+      "?? tests/test_commercial_protocol_validation_runner.py",
+      "?? tests/test_compositional_representation.py",
+      "?? tests/test_controlled_evidence_promotion.py",
+      "?? tests/test_controlled_evidence_recollection.py",
+      "?? tests/test_decoupled_semantic_pipeline.py",
+      "?? tests/test_demand_boundary.py",
+      "?? tests/test_demand_boundary_openai.py",
+      "?? tests/test_demand_boundary_openai_live.py",
+      "?? tests/test_demand_only_sanity.py",
+      "?? tests/test_ebay_account_deletion.py",
+      "?? tests/test_evidence_accumulation.py",
+      "?? tests/test_evidence_provenance_readiness.py",
+      "?? tests/test_experiment_registry.py",
+      "?? tests/test_final_commercial_gate.py",
+      "?? tests/test_first_real_discovery.py",
+      "?? tests/test_market_profile.py",
+      "?? tests/test_model_review_layer.py",
+      "?? tests/test_ontology_mapping.py",
+      "?? tests/test_phase442_explicit_demand_boundary_contract.py",
+      "?? tests/test_phase442_explicit_demand_provider_hardening.py",
+      "?? tests/test_phase442_regression_live.py",
+      "?? tests/test_phase443_holdout.py",
+      "?? tests/test_phase444_decoupled_architecture_contract.py",
+      "?? tests/test_phase444_parallel_contract.py",
+      "?? tests/test_phase444e_attribution_regression.py",
+      "?? tests/test_phase444f2_attribution_hardening.py",
+      "?? tests/test_phase445_unseen_holdout_v2.py",
+      "?? tests/test_phase46_natural_community_validation_protocol.py",
+      "?? tests/test_profiled_compositional.py",
+      "?? tests/test_profiled_second_market_discovery.py",
+      "?? tests/test_real_data_imports.py",
+      "?? tests/test_real_import_safety_fixes.py",
+      "?? tests/test_second_market_collection_controller.py",
+      "?? tests/test_second_market_preflight.py",
+      "?? tests/test_second_market_profile_v1_1.py",
+      "?? tests/test_semantic_abstention_audit.py",
+      "?? tests/test_semantic_batch100.py",
+      "?? tests/test_semantic_live_dry_run.py",
+      "?? tests/test_semantic_live_shadow.py",
+      "?? tests/test_semantic_phase432_hardening.py",
+      "?? tests/test_semantic_provider_contract.py",
+      "?? tests/test_semantic_provider_dry_run.py",
+      "?? tests/test_semantic_provider_openai.py"
+    ],
+    "returncode": 0,
+    "truncated": true
+  },
+  "implemented_platform_evidence": [
+    "HACKER_NEWS",
+    "GITHUB",
+    "YOUTUBE",
+    "REDDIT",
+    "APIFY",
+    "GOOGLE_TRENDS"
+  ],
+  "mandatory_stop": "FREEZE_COLLECTION_AND_QUERY_PLAN_BEFORE_ANY_NETWORK_COLLECTION",
+  "network_markers": {
+    "curl": [
+      "benchmark/_p23_harvest.json",
+      "benchmark/phase30bis_corpus/phase34_corpus.json"
+    ],
+    "httpx": [
+      "RELIABILITY_REGRESSION_SAFETY_REPORT.md",
+      "opportunity_engine/demand_boundary_openai_live.py",
+      "opportunity_engine/semantic_provider_openai.py",
+      "reliability/guards.py",
+      "tests/test_first_real_discovery.py"
+    ],
+    "socket": [
+      "RELIABILITY_REGRESSION_SAFETY_REPORT.md",
+      "reliability/guards.py",
+      "tests/reliability/test_reliability_core.py",
+      "tests/test_commercial_protocol_v2.py",
+      "tests/test_first_real_discovery.py",
+      "tests/test_profiled_second_market_discovery.py"
+    ],
+    "urllib": [
+      "agents/collectors/apify_collector.py",
+      "agents/collectors/base.py",
+      "api/ebay_account_deletion.py",
+      "opportunity_engine/real_data_exports.py",
+      "tests/test_first_real_discovery.py"
+    ],
+    "urlopen": [
+      "agents/collectors/apify_collector.py",
+      "agents/collectors/base.py",
+      "api/ebay_account_deletion.py",
+      "opportunity_engine/real_data_exports.py"
+    ]
+  },
+  "network_used": false,
+  "next_action": "Review evidence and freeze exact Phase 4.6-B platform/query collection plan using only collectors proven available; do not collect yet.",
+  "platforms": {
+    "APIFY": {
+      "all_hits": [
+        "README.md",
+        "agents/collectors/apify_collector.py",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/collection_repair_phase23.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase41b_origin_independence_audit.md",
+        "scripts/apify_smoke_test.py",
+        "tests/test_apify_collector.py",
+        "tests/test_opportunity_consolidation.py",
+        "tests/test_provenance.py"
+      ],
+      "callable_code_hits": [
+        "agents/collectors/apify_collector.py",
+        "scripts/apify_smoke_test.py"
+      ],
+      "code_hits": [
+        "agents/collectors/apify_collector.py",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "scripts/apify_smoke_test.py"
+      ],
+      "network_code_hits": [
+        "agents/collectors/apify_collector.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_apify_collector.py",
+        "tests/test_opportunity_consolidation.py",
+        "tests/test_provenance.py"
+      ]
+    },
+    "GITHUB": {
+      "all_hits": [
+        "README.md",
+        "agents/collectors/base.py",
+        "agents/collectors/github_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/evidence_engine.py",
+        "agents/research_engine.py",
+        "benchmark/README.md",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p22_harvest.json",
+        "benchmark/_p22_status.json",
+        "benchmark/_p23_harvest.json",
+        "benchmark/build_benchmark.py",
+        "benchmark/build_real_candidates.py",
+        "benchmark/case_matrix.json",
+        "benchmark/clustering_diagnostic_phase24.md",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/collection_repair_phase23.md",
+        "benchmark/cross_source_diagnosis_phase30.md",
+        "benchmark/independent_validation_phase29.md",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase30bis_corpus/h3_benchmark_v1_candidates.json",
+        "benchmark/phase30bis_corpus/phase31_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_retained_candidates.json",
+        "benchmark/phase30bis_doubtful_pairs.md",
+        "benchmark/phase31_unified_weighting.md",
+        "benchmark/phase32_asymmetric_overlap.md",
+        "benchmark/phase34_corpus_expansion.md",
+        "benchmark/phase34_cycle_closure.md",
+        "benchmark/phase35_h3_family_aggregation.md",
+        "benchmark/phase36_h3_benchmark_construction.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_corpus/intent_plan_frozen.json",
+        "benchmark/phase39_corpus/phase39_controls.json",
+        "benchmark/phase39_corpus/phase39_family_measurements.json",
+        "benchmark/phase39_corpus/phase39_gold_annotation.json",
+        "benchmark/phase39_corpus/phase39_subfamily_candidates.json",
+        "benchmark/phase39_corpus/phase40_closure_audit.md",
+        "benchmark/phase39_corpus/phase40_joined_results.json",
+        "benchmark/phase39_corpus/phase40_raw_h3_output.json",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase40_h3_execution.md",
+        "benchmark/phase41b_origin_independence_audit.md",
+        "benchmark/phase41d_specificity_syndication_specification.md",
+        "benchmark/real_annotation_notes.md",
+        "benchmark/real_candidates.json",
+        "benchmark/relevance_benchmark.json",
+        "benchmark/results.json"
+      ],
+      "callable_code_hits": [
+        "agents/collectors/base.py",
+        "agents/collectors/github_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/research_engine.py",
+        "run_collectors.py"
+      ],
+      "code_hits": [
+        "agents/collectors/base.py",
+        "agents/collectors/github_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/evidence_engine.py",
+        "agents/research_engine.py",
+        "benchmark/build_benchmark.py",
+        "benchmark/build_real_candidates.py",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "run_collectors.py"
+      ],
+      "network_code_hits": [
+        "agents/collectors/base.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_api_ranking_integration.py",
+        "tests/test_apify_collector.py",
+        "tests/test_business_analysis.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_epistemic_state_integration.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_problem_clustering.py",
+        "tests/test_provenance.py",
+        "tests/test_ranking_integration.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py",
+        "tests/test_run_collectors.py"
+      ]
+    },
+    "GOOGLE_TRENDS": {
+      "all_hits": [
+        "DEMAND_ONLY_SANITY_RUN_REPORT.md",
+        "README.md",
+        "SECOND_MARKET_COLLECTION_AND_DISCOVERY_READINESS_20260912.md",
+        "SECOND_MARKET_DEMAND_DETECTION_AUDIT.md",
+        "SECOND_MARKET_PROFILE_V1_1_COMPARISON.md",
+        "SECOND_MARKET_SETUP_REPORT_20260912.md",
+        "SEMANTIC_DEMAND_SHADOW_DESIGN.md",
+        "demand_only_runs/20260910T060000Z/kernel-journal.json",
+        "demand_only_runs/20260910T060100Z/kernel-journal.json",
+        "demand_only_runs/20260910T060200Z/analysis.json",
+        "demand_only_runs/20260910T060300Z/analysis.json",
+        "demand_only_runs/20260911T000709Z/analysis.json",
+        "first_real_discovery_runs/20260911T015601Z/FIRST_REAL_DISCOVERY_ZERO_AUTOPSY.md",
+        "first_real_discovery_runs/20260911T015601Z/analysis.json",
+        "first_real_discovery_runs/20260911T015601Z/report.md",
+        "first_real_discovery_runs/20260911T172216Z/report.md",
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "opportunity_imports/README.md",
+        "opportunity_imports/search.json",
+        "run_demand_only_sanity.py",
+        "run_first_real_discovery.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/GOOGLE_TRENDS_MANUAL_EXPORT.md",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/search.json",
+        "semantic_provider_dry_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/records.json",
+        "semantic_provider_dry_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/replay_pairs.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T191601Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T193242Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T194416Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T220829Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221620Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221855Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T222551Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T223036Z/records.json",
+        "semantic_provider_plans/FR_DOG_CAR_TRAVEL_ACCESSORIES/phase4_1_plan.json",
+        "semantic_provider_revalidations/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/20260913T201959Z/records_revalidated.json",
+        "semantic_provider_revalidations/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/20260913T201959Z/replay_pairs.json",
+        "tests/test_demand_only_sanity.py",
+        "tests/test_first_real_discovery.py",
+        "tests/test_profiled_second_market_discovery.py",
+        "tests/test_real_data_imports.py"
+      ],
+      "callable_code_hits": [
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "run_demand_only_sanity.py",
+        "run_first_real_discovery.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py"
+      ],
+      "code_hits": [
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "run_demand_only_sanity.py",
+        "run_first_real_discovery.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py"
+      ],
+      "network_code_hits": [
+        "opportunity_engine/real_data_exports.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_controlled_evidence_recollection.py",
+        "tests/test_demand_only_sanity.py",
+        "tests/test_first_real_discovery.py",
+        "tests/test_profiled_second_market_discovery.py",
+        "tests/test_real_data_imports.py",
+        "tests/test_second_market_collection_controller.py"
+      ]
+    },
+    "HACKER_NEWS": {
+      "all_hits": [
+        "README.md",
+        "agents/business_analysis.py",
+        "agents/collectors/base.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/research_engine.py",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p22_harvest.json",
+        "benchmark/_p22_status.json",
+        "benchmark/_p23_harvest.json",
+        "benchmark/build_real_candidates.py",
+        "benchmark/clustering_diagnostic_phase24.md",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/collection_repair_phase23.md",
+        "benchmark/cross_source_diagnosis_phase30.md",
+        "benchmark/independent_validation_phase29.md",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase30bis_corpus/h3_benchmark_v1_candidates.json",
+        "benchmark/phase30bis_corpus/phase31_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_retained_candidates.json",
+        "benchmark/phase30bis_corpus/six_doubtful_pairs_sources.json",
+        "benchmark/phase30bis_doubtful_pairs.md",
+        "benchmark/phase31_unified_weighting.md",
+        "benchmark/phase34_corpus_expansion.md",
+        "benchmark/phase35_h3_family_aggregation.md",
+        "benchmark/phase36_h3_benchmark_construction.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_corpus/intent_plan_frozen.json",
+        "benchmark/phase39_corpus/phase39_controls.json",
+        "benchmark/phase39_corpus/phase39_family_measurements.json",
+        "benchmark/phase39_corpus/phase39_gold_annotation.json",
+        "benchmark/phase39_corpus/phase39_subfamily_candidates.json",
+        "benchmark/phase39_corpus/phase40_joined_results.json",
+        "benchmark/phase39_corpus/phase40_raw_h3_output.json",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase40_h3_execution.md",
+        "benchmark/phase41b_origin_independence_audit.md",
+        "benchmark/phase41d_specificity_syndication_specification.md",
+        "benchmark/real_candidates.json",
+        "memory/articles.json",
+        "memory/business_analysis.json",
+        "memory/collected_articles.json",
+        "memory/evidence.json",
+        "memory/knowledge_state.json",
+        "memory/opportunities.json",
+        "run_collectors.py",
+        "scripts/apify_smoke_test.py",
+        "tests/test_apify_collector.py"
+      ],
+      "callable_code_hits": [
+        "agents/collectors/base.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/research_engine.py",
+        "run_collectors.py",
+        "scripts/apify_smoke_test.py"
+      ],
+      "code_hits": [
+        "agents/business_analysis.py",
+        "agents/collectors/base.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/research_engine.py",
+        "benchmark/build_real_candidates.py",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "run_collectors.py",
+        "scripts/apify_smoke_test.py"
+      ],
+      "network_code_hits": [
+        "agents/collectors/base.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_api_ranking_integration.py",
+        "tests/test_business_analysis.py",
+        "tests/test_business_qualification.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_state_integration.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_legacy_score_boundary.py",
+        "tests/test_provenance.py",
+        "tests/test_ranking_integration.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py",
+        "tests/test_run_collectors.py"
+      ]
+    },
+    "REDDIT": {
+      "all_hits": [
+        "README.md",
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/collectors/reddit_collector.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/evidence_engine.py",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p22_status.json",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/collection_repair_phase23.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase41b_origin_independence_audit.md",
+        "memory/articles.json",
+        "memory/business_analysis.json",
+        "memory/evidence.json",
+        "memory/opportunities.json",
+        "run_collectors.py",
+        "tests/test_business_analysis.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_epistemic_business_separation.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_quality_gate.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_legacy_score_boundary.py",
+        "tests/test_opportunity_validation.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_source_reputation.py"
+      ],
+      "callable_code_hits": [
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/collectors/reddit_collector.py",
+        "agents/collectors/youtube_collector.py",
+        "run_collectors.py"
+      ],
+      "code_hits": [
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/collectors/reddit_collector.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/evidence_engine.py",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "run_collectors.py"
+      ],
+      "network_code_hits": [
+        "agents/collectors/apify_collector.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_apify_collector.py",
+        "tests/test_business_analysis.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_opportunity_consolidation.py",
+        "tests/test_problem_clustering.py",
+        "tests/test_provenance.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py",
+        "tests/test_run_collectors.py"
+      ]
+    },
+    "STACK_OVERFLOW": {
+      "all_hits": [
+        "agents/evidence_engine.py",
+        "memory/articles.json",
+        "memory/business_analysis.json",
+        "memory/evidence.json",
+        "memory/opportunities.json",
+        "tests/test_business_analysis.py",
+        "tests/test_epistemic_business_separation.py",
+        "tests/test_evidence_quality_gate.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_legacy_score_boundary.py",
+        "tests/test_opportunity_validation.py"
+      ],
+      "callable_code_hits": [],
+      "code_hits": [
+        "agents/evidence_engine.py"
+      ],
+      "network_code_hits": [],
+      "status": "CODE_REFERENCE_ONLY",
+      "test_refs": [
+        "tests/test_apify_collector.py",
+        "tests/test_business_analysis.py",
+        "tests/test_collection_repair.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_problem_clustering.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py"
+      ]
+    },
+    "YOUTUBE": {
+      "all_hits": [
+        "CONTROLLED_EVIDENCE_RECOLLECTION_PROTOCOL.md",
+        "EVIDENCE_ACCUMULATION_LAYER_IMPLEMENTATION.md",
+        "EVIDENCE_ACCUMULATION_PHASE3_1_PROVENANCE_READINESS.md",
+        "INSTALL_EVIDENCE_ACCUMULATION_PHASE3_1.md",
+        "PHASE3_2_VALIDATION_REPORT.md",
+        "PHASE4_2_1_ABSTENTION_AUDITABILITY.md",
+        "README.md",
+        "SECOND_MARKET_COLLECTION_AND_DISCOVERY_READINESS_20260912.md",
+        "SECOND_MARKET_DEMAND_DETECTION_AUDIT.md",
+        "SECOND_MARKET_PROFILE_V1_1_COMPARISON.md",
+        "SECOND_MARKET_SETUP_REPORT_20260912.md",
+        "agents/collectors/base.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/evidence_engine.py",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p22_harvest.json",
+        "benchmark/_p22_status.json",
+        "benchmark/_p23_harvest.json",
+        "benchmark/clustering_diagnostic_phase24.md",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/collection_repair_phase23.md",
+        "benchmark/cross_source_diagnosis_phase30.md",
+        "benchmark/false_negative_autopsy_phase26.md",
+        "benchmark/independent_validation_phase29.md",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase30bis_corpus/h3_benchmark_v1_candidates.json",
+        "benchmark/phase30bis_corpus/phase31_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_retained_candidates.json",
+        "benchmark/phase30bis_corpus/six_doubtful_pairs_sources.json",
+        "benchmark/phase30bis_doubtful_pairs.md",
+        "benchmark/phase31_unified_weighting.md",
+        "benchmark/phase33_fragmentation_generalization.md",
+        "benchmark/phase34_corpus_expansion.md",
+        "benchmark/phase35_h3_family_aggregation.md",
+        "benchmark/phase36_h3_benchmark_construction.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_corpus/intent_plan_frozen.json",
+        "benchmark/phase39_corpus/phase39_controls.json",
+        "benchmark/phase39_corpus/phase39_family_measurements.json",
+        "benchmark/phase39_corpus/phase39_gold_annotation.json",
+        "benchmark/phase39_corpus/phase39_subfamily_candidates.json",
+        "benchmark/phase39_corpus/phase40_closure_audit.md",
+        "benchmark/phase39_corpus/phase40_joined_results.json",
+        "benchmark/phase39_corpus/phase40_raw_h3_output.json",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase40_h3_execution.md",
+        "benchmark/phase41b_origin_independence_audit.md"
+      ],
+      "callable_code_hits": [
+        "agents/collectors/base.py",
+        "agents/collectors/youtube_collector.py",
+        "opportunity_engine/evidence_recollection.py",
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "run_collectors.py",
+        "run_demand_only_sanity.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py"
+      ],
+      "code_hits": [
+        "agents/collectors/base.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/evidence_engine.py",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "opportunity_engine/evidence_recollection.py",
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "run_collectors.py",
+        "run_demand_only_sanity.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py"
+      ],
+      "network_code_hits": [
+        "agents/collectors/base.py",
+        "opportunity_engine/real_data_exports.py"
+      ],
+      "status": "IMPLEMENTATION_EVIDENCE",
+      "test_refs": [
+        "tests/test_apify_collector.py",
+        "tests/test_business_analysis.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_controlled_evidence_promotion.py",
+        "tests/test_controlled_evidence_recollection.py",
+        "tests/test_demand_only_sanity.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_update.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_first_real_discovery.py",
+        "tests/test_problem_clustering.py",
+        "tests/test_profiled_second_market_discovery.py",
+        "tests/test_provenance.py",
+        "tests/test_real_data_imports.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py",
+        "tests/test_run_collectors.py",
+        "tests/test_second_market_collection_controller.py"
+      ]
+    }
+  },
+  "production_code_modified": false,
+  "provenance": {
+    "field_hits": {
+      "collected_at": [
+        "agents/collectors/base.py",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_h3_benchmark.md",
+        "run_collectors.py",
+        "tests/test_provenance.py"
+      ],
+      "collection_run_id": [
+        "agents/collectors/base.py",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_h3_benchmark.md",
+        "controlled_recollection_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T022918Z/exit_control/exit_control.json",
+        "opportunity_engine/evidence_recollection.py",
+        "run_collectors.py",
+        "tests/test_provenance.py"
+      ],
+      "intent_id": [
+        "ARCHITECTURE_COGNITIVE_TARGET.md",
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/base.py",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan_frozen.json",
+        "benchmark/phase39_corpus/phase39_controls.json",
+        "benchmark/phase39_corpus/phase39_family_measurements.json",
+        "benchmark/phase39_corpus/phase39_subfamily_candidates.json",
+        "benchmark/phase39_corpus/phase40_joined_results.json",
+        "benchmark/phase39_corpus/phase40_raw_h3_output.json",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase41a_metric_specification.md",
+        "run_collectors.py",
+        "tests/test_cognitive_kernel.py",
+        "tests/test_provenance.py"
+      ],
+      "platform": [
+        "ARCHITECTURE_COGNITIVE_PERSISTENCE.md",
+        "EVIDENCE_ACCUMULATION_LAYER_IMPLEMENTATION.md",
+        "FIRST_REAL_MARKET_RUN_REPORT.md",
+        "MIGRATION_COGNITIVE_KERNEL.md",
+        "PHASE3_4_CROSS_PLATFORM_RELIABILITY.md",
+        "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_PROTOCOL.md",
+        "agents/business_analysis.py",
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/base.py",
+        "agents/collectors/github_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/collectors/meta_ad_library_collector.py",
+        "agents/collectors/reddit_collector.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/evidence_engine.py",
+        "agents/evidence_quality_gate.py",
+        "agents/evidence_update.py",
+        "agents/opportunity_consolidation.py",
+        "agents/opportunity_object.py",
+        "agents/research_engine.py",
+        "agents/source_reputation.py",
+        "api/ebay_account_deletion.py",
+        "api/main.py",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p22_harvest.json",
+        "benchmark/_p23_harvest.json",
+        "benchmark/annotation_schema.json",
+        "benchmark/build_real_candidates.py",
+        "benchmark/collection_funnel_phase22.md",
+        "benchmark/epistemic_contamination_phase21.md",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase30bis_corpus/phase31_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_retained_candidates.json",
+        "benchmark/phase30bis_corpus/six_doubtful_pairs_sources.json",
+        "benchmark/phase30bis_doubtful_pairs.md",
+        "benchmark/phase36_h3_benchmark_construction.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_corpus/intent_plan_frozen.json",
+        "benchmark/phase39_corpus/phase39_gold_annotation.json",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/phase41a_metric_specification.md",
+        "benchmark/phase41b_origin_independence_audit.md",
+        "benchmark/phase41c_candidate_metric_design.md",
+        "benchmark/real_candidates.json",
+        "benchmark/relevance_benchmark.json",
+        "benchmark/results.json",
+        "benchmark/semantic_architecture_audit.md",
+        "cognitive_kernel/adapters.py",
+        "cognitive_kernel/kernel.py",
+        "cognitive_kernel/research.py",
+        "controlled_promotion_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/review_20260913T025753Z/promotion_20260913T172142Z/community_before.json",
+        "controlled_recollection_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T022918Z/community_candidate.json",
+        "demand_only_runs/20260910T060000Z/kernel-journal.json",
+        "demand_only_runs/20260910T060100Z/kernel-journal.json",
+        "first_real_discovery_runs/20260911T015601Z/FIRST_REAL_DISCOVERY_ZERO_AUTOPSY.md",
+        "first_real_discovery_runs/20260911T015601Z/human_review/annotation_schema.json",
+        "first_real_discovery_runs/20260911T015601Z/human_review/review_items.json",
+        "memory/articles.json",
+        "memory/business_analysis.json",
+        "memory/collected_articles.json",
+        "memory/evidence.json",
+        "memory/knowledge_state.json",
+        "memory/opportunities.json",
+        "memory/validation.json",
+        "opportunity_engine/experiments.py",
+        "opportunity_engine/imports.py",
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "opportunity_engine/sensors.py",
+        "opportunity_imports/README.md",
+        "opportunity_imports/marketplace.json",
+        "opportunity_imports/search.json",
+        "reliability/fingerprint.py",
+        "reliability/gate.py",
+        "reliability_runs/20260913T183207Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T183534Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T184032Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T185133Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T190319Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T194209Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T195900Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T201957Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T224717Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T224913Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T230621Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T231034Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260913T232521Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T000509Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T003144Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T005343Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T012321Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T013031Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T013932Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T015503Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T021607Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T022313Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T022858Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T025201Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T030213Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T032143Z/RELIABILITY_REPORT.md",
+        "reliability_runs/20260914T033519Z/RELIABILITY_REPORT.md",
+        "run_collectors.py",
+        "run_demand_only_sanity.py",
+        "run_first_real_discovery.py",
+        "scripts/apify_smoke_test.py",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/community.json",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/search.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T220829Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221620Z/records.json",
+        "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221855Z/records.json",
+        "tests/test_api.py",
+        "tests/test_apify_collector.py",
+        "tests/test_business_analysis.py",
+        "tests/test_cognitive_adapters.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_demand_only_sanity.py",
+        "tests/test_ebay_account_deletion.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_epistemic_business_separation.py",
+        "tests/test_epistemic_isolation_from_relevance.py",
+        "tests/test_evidence_accumulation.py",
+        "tests/test_evidence_engine.py",
+        "tests/test_evidence_provenance_readiness.py",
+        "tests/test_evidence_quality_gate.py",
+        "tests/test_experiment_validation.py",
+        "tests/test_first_real_discovery.py",
+        "tests/test_legacy_score_boundary.py",
+        "tests/test_opportunity_consolidation.py",
+        "tests/test_opportunity_validation.py",
+        "tests/test_profiled_second_market_discovery.py",
+        "tests/test_provenance.py",
+        "tests/test_real_import_safety_fixes.py",
+        "tests/test_relevance_axis_isolation.py",
+        "tests/test_research_engine.py",
+        "tests/test_run_collectors.py",
+        "tests/test_second_market_profile_v1_1.py",
+        "tests/test_semantic_shadow.py",
+        "tests/test_source_reputation.py"
+      ],
+      "query": [
+        "CONTROLLED_EVIDENCE_RECOLLECTION_PROTOCOL.md",
+        "DEMAND_ONLY_SANITY_RUN_REPORT.md",
+        "FIRST_REAL_MARKET_RUN_REPORT.md",
+        "INSTALL_EVIDENCE_ACCUMULATION_PHASE3_2.md",
+        "MIGRATION_COGNITIVE_KERNEL.md",
+        "OPPORTUNITY_ENGINE_OPERATIONS.md",
+        "PHASE3_2_VALIDATION_REPORT.md",
+        "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_PROTOCOL.md",
+        "README.md",
+        "SECOND_MARKET_COLLECTION_AND_DISCOVERY_READINESS_20260912.md",
+        "SECOND_MARKET_DEMAND_DETECTION_AUDIT.md",
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/base.py",
+        "agents/collectors/github_collector.py",
+        "agents/collectors/hackernews_collector.py",
+        "agents/collectors/meta_ad_library_collector.py",
+        "agents/collectors/youtube_collector.py",
+        "agents/research_engine.py",
+        "benchmark/_harvest_raw.json",
+        "benchmark/_p23_harvest.json",
+        "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json",
+        "benchmark/phase30bis_corpus/phase31_corpus.json",
+        "benchmark/phase30bis_corpus/phase34_corpus.json",
+        "benchmark/phase36_h3_benchmark_construction.md",
+        "benchmark/phase37_provenance_audit.md",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_corpus/intent_plan.py",
+        "benchmark/phase39_h3_benchmark.md",
+        "benchmark/real_candidates.json",
+        "demand_only_runs/20260910T060000Z/kernel-journal.json",
+        "demand_only_runs/20260910T060100Z/kernel-journal.json",
+        "first_real_discovery_runs/20260911T015601Z/FIRST_REAL_DISCOVERY_ZERO_AUTOPSY.md",
+        "first_real_discovery_runs/20260911T015601Z/analysis.json",
+        "first_real_discovery_runs/20260911T015601Z/human_review/annotation_schema.json",
+        "memory/collected_articles.json",
+        "opportunity_engine/profiled_discovery.py",
+        "opportunity_engine/real_data_exports.py",
+        "opportunity_engine/real_data_validation.py",
+        "opportunity_imports/README.md",
+        "opportunity_imports/marketplace.json",
+        "opportunity_imports/search.json",
+        "run_collectors.py",
+        "run_controlled_evidence_recollection.py",
+        "run_demand_only_sanity.py",
+        "run_real_data_imports.py",
+        "run_second_market_collection.py",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/GOOGLE_TRENDS_MANUAL_EXPORT.md",
+        "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/search.json",
+        "tests/test_cognitive_kernel_red_team.py",
+        "tests/test_cognitive_research.py",
+        "tests/test_collection_repair.py",
+        "tests/test_collectors.py",
+        "tests/test_controlled_evidence_promotion.py",
+        "tests/test_controlled_evidence_recollection.py",
+        "tests/test_demand_only_sanity.py",
+        "tests/test_end_to_end_chain.py",
+        "tests/test_evidence_update.py",
+        "tests/test_first_real_discovery.py",
+        "tests/test_profiled_second_market_discovery.py",
+        "tests/test_provenance.py",
+        "tests/test_real_data_imports.py",
+        "tests/test_research_engine.py"
+      ],
+      "query_id": [
+        "ARCHITECTURE_COGNITIVE_TARGET.md",
+        "agents/collectors/apify_collector.py",
+        "agents/collectors/base.py",
+        "benchmark/phase38_provenance_implementation.md",
+        "benchmark/phase39_h3_benchmark.md",
+        "run_collectors.py",
+        "tests/test_provenance.py"
+      ]
+    },
+    "files_with_all_required_fields": [
+      "agents/collectors/base.py",
+      "benchmark/phase38_provenance_implementation.md",
+      "benchmark/phase39_h3_benchmark.md",
+      "run_collectors.py",
+      "tests/test_provenance.py"
+    ],
+    "required_fields": [
+      "intent_id",
+      "query_id",
+      "query",
+      "platform",
+      "collection_run_id",
+      "collected_at"
+    ]
+  },
+  "provider_calls": 0,
+  "relevant_files": {
+    "ARCHITECTURE_COGNITIVE_PERSISTENCE.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "ARCHITECTURE_COGNITIVE_TARGET.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "intent_id",
+        "query_id"
+      ],
+      "python": null
+    },
+    "CONTROLLED_EVIDENCE_RECOLLECTION_PROTOCOL.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "DEMAND_ONLY_SANITY_RUN_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "EVIDENCE_ACCUMULATION_LAYER_IMPLEMENTATION.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "EVIDENCE_ACCUMULATION_PHASE3_1_PROVENANCE_READINESS.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "FIRST_REAL_MARKET_RUN_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "INSTALL_EVIDENCE_ACCUMULATION_PHASE3_1.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "INSTALL_EVIDENCE_ACCUMULATION_PHASE3_2.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "MIGRATION_COGNITIVE_KERNEL.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "OPPORTUNITY_ENGINE_OPERATIONS.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "PHASE3_2_VALIDATION_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "PHASE3_4_CROSS_PLATFORM_RELIABILITY.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "PHASE4_2_1_ABSTENTION_AUDITABILITY.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_PROTOCOL.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "README.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "GOOGLE_TRENDS",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "RELIABILITY_REGRESSION_SAFETY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "httpx",
+        "socket"
+      ],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": null
+    },
+    "SECOND_MARKET_COLLECTION_AND_DISCOVERY_READINESS_20260912.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "SECOND_MARKET_DEMAND_DETECTION_AUDIT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "SECOND_MARKET_PROFILE_V1_1_COMPARISON.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "SECOND_MARKET_SETUP_REPORT_20260912.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "SEMANTIC_DEMAND_SHADOW_DESIGN.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "agents/business_analysis.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "re",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/collectors/apify_collector.py": {
+      "environment_variables": [
+        "APIFY_ACTOR_ID",
+        "APIFY_API_TOKEN"
+      ],
+      "is_test": false,
+      "network_markers": [
+        "urllib",
+        "urlopen"
+      ],
+      "platforms": [
+        "APIFY",
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": {
+        "classes": [
+          "ApifyClient"
+        ],
+        "functions": [
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base",
+          "json",
+          "os",
+          "typing",
+          "urllib.error",
+          "urllib.parse",
+          "urllib.request"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "agents/collectors/base.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "urllib",
+        "urlopen"
+      ],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "collection_run_id",
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": {
+        "classes": [
+          "CollectorError"
+        ],
+        "functions": [
+          "fetch_json"
+        ],
+        "imports": [
+          "__future__",
+          "datetime",
+          "hashlib",
+          "html",
+          "json",
+          "re",
+          "typing",
+          "urllib.error",
+          "urllib.request"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "agents/collectors/github_collector.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_expand_or_query",
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base",
+          "re",
+          "typing",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/collectors/hackernews_collector.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search",
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base",
+          "typing",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/collectors/meta_ad_library_collector.py": {
+      "environment_variables": [
+        "META_AD_LIBRARY_TOKEN"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base",
+          "os",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/collectors/reddit_collector.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/collectors/youtube_collector.py": {
+      "environment_variables": [
+        "YOUTUBE_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search",
+          "_trending",
+          "collect"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.base",
+          "os",
+          "typing",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/evidence_engine.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.opportunity_engine",
+          "collections",
+          "dataclasses",
+          "difflib",
+          "re"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/evidence_quality_gate.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "datetime"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/evidence_update.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.evidence_engine",
+          "agents.research_engine",
+          "dataclasses",
+          "datetime",
+          "json",
+          "pathlib",
+          "typing",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "agents/opportunity_consolidation.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.evidence_update",
+          "agents.experiment_validation",
+          "collections",
+          "dataclasses",
+          "datetime",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/opportunity_object.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "datetime"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/ranking_engine.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_research_reason"
+        ],
+        "imports": [
+          "__future__",
+          "agents.business_qualification",
+          "agents.evidence_update",
+          "agents.opportunity_consolidation",
+          "dataclasses",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/research_engine.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [
+          "QuestionResearch",
+          "ResearchFinding",
+          "ResearchPlan",
+          "SearchStrategy"
+        ],
+        "functions": [
+          "_query_terms",
+          "build_research_plan",
+          "default_search_backend",
+          "search"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors",
+          "agents.collectors.base",
+          "agents.evidence_engine",
+          "dataclasses",
+          "datetime",
+          "re",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "agents/source_reputation.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.evidence_engine",
+          "json",
+          "pathlib",
+          "threading",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "api/ebay_account_deletion.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "urllib",
+        "urlopen"
+      ],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_fetch_ebay_public_key"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.env",
+          "base64",
+          "binascii",
+          "collections",
+          "cryptography.exceptions",
+          "cryptography.hazmat.primitives",
+          "cryptography.hazmat.primitives.asymmetric",
+          "dataclasses",
+          "datetime",
+          "fastapi",
+          "fastapi.responses",
+          "hashlib",
+          "ipaddress",
+          "json",
+          "opportunity_engine.marketplace_storage",
+          "opportunity_engine.real_data_exports",
+          "os",
+          "pathlib",
+          "re",
+          "starlette.concurrency",
+          "threading",
+          "time",
+          "typing",
+          "urllib.error",
+          "urllib.parse",
+          "urllib.request"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open"
+        ]
+      }
+    },
+    "api/main.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.opportunity_object",
+          "agents.ranking_engine",
+          "agents.source_reputation",
+          "api",
+          "api.ebay_account_deletion",
+          "fastapi",
+          "fastapi.responses",
+          "fastapi.staticfiles",
+          "pathlib",
+          "pydantic",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "benchmark/README.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/_harvest_raw.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/_p22_harvest.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/_p22_status.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/_p23_harvest.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "curl"
+      ],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/annotation_schema.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/build_benchmark.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "benchmark/build_real_candidates.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_engine",
+          "agents.research_engine",
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib",
+          "re",
+          "sys"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "benchmark/case_matrix.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/clustering_diagnostic_phase24.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/collection_funnel_phase22.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/collection_repair_phase23.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/cross_source_diagnosis_phase30.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/epistemic_contamination_phase21.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/false_negative_autopsy_phase26.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/independent_validation_phase29.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/h3_benchmark_gold_free_v1.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id",
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/h3_benchmark_v1_candidates.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/phase31_corpus.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/phase34_corpus.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "curl"
+      ],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/phase34_retained_candidates.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase30bis_corpus/six_doubtful_pairs_sources.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase30bis_doubtful_pairs.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase31_unified_weighting.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase32_asymmetric_overlap.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase33_fragmentation_generalization.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase34_corpus_expansion.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase34_cycle_closure.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase35_h3_family_aggregation.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase36_h3_benchmark_construction.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/phase37_provenance_audit.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "intent_id",
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/phase38_provenance_implementation.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "collection_run_id",
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/intent_plan.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "benchmark/phase39_corpus/intent_plan_frozen.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id",
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase39_controls.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase39_family_measurements.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase39_gold_annotation.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase39_subfamily_candidates.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase40_closure_audit.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase40_joined_results.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_corpus/phase40_raw_h3_output.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase39_h3_benchmark.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "collection_run_id",
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": null
+    },
+    "benchmark/phase40_h3_execution.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/phase41a_metric_specification.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "intent_id",
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase41b_origin_independence_audit.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase41c_candidate_metric_design.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/phase41d_specificity_syndication_specification.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/real_annotation_notes.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/real_candidates.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "benchmark/relevance_benchmark.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/residual_autopsy_phase28.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "benchmark/results.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "benchmark/semantic_architecture_audit.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "candidate_investigation_runs/20260911T172216Z/candidate-investigation-journal.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "candidate_investigation_runs/20260911T172216Z/candidate_investigation_records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "cognitive_kernel/adapters.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "kernel"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "cognitive_kernel/kernel.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "contextlib",
+          "copy",
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib",
+          "uuid"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "cognitive_kernel/research.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [
+          "ResearchResult"
+        ],
+        "functions": [
+          "run_research"
+        ],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "kernel",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "controlled_promotion_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/review_20260913T025753Z/promotion_20260913T172142Z/community_before.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "controlled_recollection_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T022918Z/community_candidate.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "controlled_recollection_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T022918Z/exit_control/exit_control.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "collection_run_id"
+      ],
+      "python": null
+    },
+    "demand_only_runs/20260910T060000Z/kernel-journal.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "demand_only_runs/20260910T060100Z/kernel-journal.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "demand_only_runs/20260910T060200Z/analysis.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "demand_only_runs/20260910T060300Z/analysis.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "demand_only_runs/20260911T000709Z/analysis.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T015601Z/FIRST_REAL_DISCOVERY_ZERO_AUTOPSY.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T015601Z/analysis.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T015601Z/human_review/annotation_schema.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T015601Z/human_review/review_items.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T015601Z/report.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T172216Z/candidate_triage/candidate_triage.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T172216Z/candidate_triage/tier_a_investigation_cards.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "first_real_discovery_runs/20260911T172216Z/report.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "memory/articles.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "memory/business_analysis.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "memory/collected_articles.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "memory/evidence.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "memory/knowledge_state.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "memory/opportunities.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "memory/validation.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "model_review_runs/20260911T172216Z/model_review.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "model_review_runs/20260911T172216Z/routing_overlay.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "opportunity_engine/adaptive.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "plan_research"
+        ],
+        "imports": [
+          "__future__",
+          "engine"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "opportunity_engine/demand_boundary_openai_live.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "httpx"
+      ],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "demand_boundary",
+          "demand_boundary_openai",
+          "hashlib",
+          "httpx",
+          "json",
+          "time",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "opportunity_engine/engine.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "add_research_directive",
+          "create_trend_candidate"
+        ],
+        "imports": [
+          "__future__",
+          "cognitive_kernel",
+          "copy",
+          "datetime",
+          "json",
+          "pathlib",
+          "uuid"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "opportunity_engine/evidence_recollection.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collection_run_id"
+      ],
+      "python": {
+        "classes": [
+          "ControlledRecollectionError"
+        ],
+        "functions": [
+          "collect_controlled_community_candidate",
+          "run_recollection_exit_control"
+        ],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "datetime",
+          "hashlib",
+          "json",
+          "opportunity_engine.evidence_readiness",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.profiled_discovery",
+          "opportunity_engine.real_data_exports",
+          "opportunity_engine.real_data_validation",
+          "pathlib",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "opportunity_engine/experiments.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "cognitive_kernel"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "opportunity_engine/imports.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "json",
+          "pathlib",
+          "sensors"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "opportunity_engine/profiled_discovery.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "add_profiled_search_signals",
+          "build_profiled_search_temporal_analysis"
+        ],
+        "imports": [
+          "__future__",
+          "cognitive_kernel",
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "math",
+          "opportunity_engine.compositional",
+          "opportunity_engine.engine",
+          "opportunity_engine.imports",
+          "opportunity_engine.kernel_bridge",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.profiled_demand",
+          "opportunity_engine.real_data_validation",
+          "opportunity_engine.sensors",
+          "opportunity_engine.temporal",
+          "pathlib",
+          "statistics",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open",
+          "write_text"
+        ]
+      }
+    },
+    "opportunity_engine/real_data_exports.py": {
+      "environment_variables": [
+        "EBAY_CLIENT_ID",
+        "EBAY_CLIENT_SECRET",
+        "YOUTUBE_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [
+        "urllib",
+        "urlopen"
+      ],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [
+          "ApiCollectionError",
+          "TrendsCsv",
+          "YouTubeCommentsClient"
+        ],
+        "functions": [
+          "_find_trends_header",
+          "_trends_number",
+          "_youtube_author_fingerprint",
+          "_youtube_base_provenance",
+          "_youtube_http_json",
+          "_youtube_text",
+          "build_youtube_comment_import_records",
+          "collect_ebay_import_records",
+          "collect_youtube_comment_import_records",
+          "convert_google_trends_csv",
+          "read_google_trends_csv",
+          "search",
+          "search_videos"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.env",
+          "base64",
+          "collections",
+          "csv",
+          "dataclasses",
+          "datetime",
+          "hashlib",
+          "json",
+          "market_pilot",
+          "marketplace_storage",
+          "os",
+          "pathlib",
+          "re",
+          "real_data_validation",
+          "typing",
+          "urllib.error",
+          "urllib.parse",
+          "urllib.request"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "opportunity_engine/real_data_validation.py": {
+      "environment_variables": [
+        "EBAY_CLIENT_ID",
+        "EBAY_CLIENT_SECRET",
+        "YOUTUBE_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_validate_search"
+        ],
+        "imports": [
+          "__future__",
+          "agents.collectors.env",
+          "dataclasses",
+          "datetime",
+          "json",
+          "market_pilot",
+          "os",
+          "pathlib",
+          "re",
+          "typing",
+          "urllib.parse"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "write_text"
+        ]
+      }
+    },
+    "opportunity_engine/semantic_provider_openai.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "httpx"
+      ],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "httpx",
+          "json",
+          "semantic_provider",
+          "time",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "opportunity_engine/sensors.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [
+          "SensorIngestResult"
+        ],
+        "functions": [
+          "ingest"
+        ],
+        "imports": [
+          "__future__",
+          "cognitive_kernel",
+          "dataclasses",
+          "hashlib",
+          "json",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "opportunity_imports/README.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "opportunity_imports/marketplace.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "opportunity_imports/search.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "reliability/contracts.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "validate_controlled_recollection_exit_control"
+        ],
+        "imports": [
+          "__future__",
+          "collections",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "reliability/fingerprint.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "hashlib",
+          "json",
+          "math",
+          "re",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "reliability/gate.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "baseline",
+          "contracts",
+          "datetime",
+          "fingerprint",
+          "json",
+          "pathlib",
+          "replay",
+          "typing"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "reliability/guards.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [
+        "httpx",
+        "socket"
+      ],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "contextlib",
+          "httpx",
+          "os",
+          "requests",
+          "socket",
+          "typing",
+          "unittest.mock"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "reliability_runs/20260913T183207Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T183534Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T184032Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T185133Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T190319Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T194209Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T195900Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T201957Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T224717Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T224913Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T230621Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T231034Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260913T232521Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T000509Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T003144Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T005343Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T012321Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T013031Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T013932Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T015503Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T021607Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T022313Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T022858Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T025201Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T030213Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T032143Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "reliability_runs/20260914T033519Z/RELIABILITY_REPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "run_collectors.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "collection_run_id",
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.collectors",
+          "agents.collectors.base",
+          "agents.collectors.env",
+          "argparse",
+          "datetime",
+          "json",
+          "logging",
+          "pathlib",
+          "sys",
+          "typing",
+          "uuid"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_commercial_protocol_validation.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "datetime",
+          "hashlib",
+          "json",
+          "opportunity_engine.business_readiness",
+          "opportunity_engine.commercial_protocol",
+          "opportunity_engine.commercial_test",
+          "pathlib",
+          "run_final_commercial_gate"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open",
+          "write_text"
+        ]
+      }
+    },
+    "run_controlled_evidence_promotion.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.evidence_promotion",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_controlled_evidence_recollection.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.evidence_recollection",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_demand_only_sanity.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_add_search_acceleration_signals",
+          "_create_trend_candidates",
+          "_strict_search_preflight",
+          "build_search_temporal_analysis"
+        ],
+        "imports": [
+          "__future__",
+          "argparse",
+          "cognitive_kernel",
+          "collections",
+          "dataclasses",
+          "datetime",
+          "hashlib",
+          "json",
+          "math",
+          "opportunity_engine.engine",
+          "opportunity_engine.imports",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_validation",
+          "opportunity_engine.sensors",
+          "opportunity_engine.temporal",
+          "pathlib",
+          "re",
+          "typing",
+          "unicodedata"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_evidence_accumulation.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.evidence_accumulation",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_evidence_provenance_readiness.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.evidence_readiness",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_first_real_discovery.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "cognitive_kernel",
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "opportunity_engine.compositional",
+          "opportunity_engine.engine",
+          "opportunity_engine.imports",
+          "opportunity_engine.kernel_bridge",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_validation",
+          "opportunity_engine.sensors",
+          "pathlib",
+          "run_demand_only_sanity",
+          "statistics",
+          "typing"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open",
+          "write_text"
+        ]
+      }
+    },
+    "run_opportunity_engine.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "cognitive_kernel",
+          "json",
+          "opportunity_engine.imports",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_validation",
+          "opportunity_engine.sensors",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_pipeline.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "agents.business_analysis",
+          "agents.business_qualification",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "agents.experiment_validation",
+          "agents.opportunity_consolidation",
+          "agents.opportunity_engine",
+          "agents.opportunity_object",
+          "agents.opportunity_validation",
+          "agents.problem_clustering",
+          "agents.ranking_engine",
+          "agents.source_reputation",
+          "argparse",
+          "collections",
+          "json",
+          "logging",
+          "pathlib",
+          "sys",
+          "typing"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_prepare_second_market_registry.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.test_ready_registry",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_real_data_imports.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_exports",
+          "opportunity_engine.real_data_validation",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "run_reliability_gate.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "pathlib",
+          "reliability.gate"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_second_market_collection.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "hashlib",
+          "json",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_exports",
+          "opportunity_engine.real_data_validation",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_second_market_discovery.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "datetime",
+          "json",
+          "opportunity_engine.profiled_discovery",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_second_market_preflight.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "hashlib",
+          "json",
+          "opportunity_engine.compositional",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.profiled_demand",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_semantic_provider_batch100.py": {
+      "environment_variables": [
+        "OPENAI_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "collections",
+          "hashlib",
+          "json",
+          "opportunity_engine.semantic_batch100",
+          "opportunity_engine.semantic_live_shadow",
+          "opportunity_engine.semantic_provider",
+          "opportunity_engine.semantic_provider_openai",
+          "opportunity_engine.semantic_shadow",
+          "os",
+          "pathlib",
+          "tempfile",
+          "typing"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_semantic_provider_dry_run.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_dry_run",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "run_semantic_provider_live_dry_run.py": {
+      "environment_variables": [
+        "OPENAI_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_live_dry_run",
+          "opportunity_engine.semantic_provider",
+          "opportunity_engine.semantic_provider_openai",
+          "os",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_semantic_provider_live_smoke.py": {
+      "environment_variables": [
+        "OPENAI_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_live_shadow",
+          "opportunity_engine.semantic_provider",
+          "opportunity_engine.semantic_provider_openai",
+          "os",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_semantic_provider_phase442_regression.py": {
+      "environment_variables": [
+        "OPENAI_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_phase442_regression",
+          "opportunity_engine.semantic_provider",
+          "opportunity_engine.semantic_provider_openai",
+          "os",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_semantic_provider_phase443_holdout.py": {
+      "environment_variables": [
+        "OPENAI_API_KEY"
+      ],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_phase443_holdout",
+          "opportunity_engine.semantic_provider",
+          "opportunity_engine.semantic_provider_openai",
+          "os",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_semantic_provider_revalidate_dry_run.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_revalidation",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "run_semantic_shadow.py": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "argparse",
+          "json",
+          "opportunity_engine.semantic_shadow",
+          "pathlib"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "scripts/apify_smoke_test.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.collectors.apify_collector",
+          "agents.collectors.base",
+          "agents.collectors.env",
+          "pathlib",
+          "sys"
+        ],
+        "main_guard": true,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/GOOGLE_TRENDS_MANUAL_EXPORT.md": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": null
+    },
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/community.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/search.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": null
+    },
+    "semantic_provider_dry_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_dry_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/replay_pairs.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T191601Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T193242Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T194416Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T220829Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221620Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T221855Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T222551Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_live_runs/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T223036Z/records.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_phase442_revalidations/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260914T013637Z_442/20260914T014731Z/records_revalidated.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_plans/FR_DOG_CAR_TRAVEL_ACCESSORIES/phase4_1_plan.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_revalidations/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/20260913T201959Z/records_revalidated.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "semantic_provider_revalidations/FR_DOG_CAR_TRAVEL_ACCESSORIES/20260913T200317Z/20260913T201959Z/replay_pairs.json": {
+      "environment_variables": [],
+      "is_test": false,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "tests/fixtures/semantic_provider/phase442_explicit_demand_boundary.json": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": null
+    },
+    "tests/reliability/test_reliability_core.py": {
+      "environment_variables": [
+        "EBAY_CLIENT_SECRET"
+      ],
+      "is_test": true,
+      "network_markers": [
+        "socket"
+      ],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_failure_injection_ready_for_research_cannot_create_opportunity"
+        ],
+        "imports": [
+          "__future__",
+          "copy",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "pytest",
+          "reliability.baseline",
+          "reliability.contracts",
+          "reliability.fingerprint",
+          "reliability.guards",
+          "reliability.replay",
+          "socket"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_api.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents",
+          "api",
+          "api.main",
+          "fastapi.testclient",
+          "pytest",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_api_ranking_integration.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_7_the_api_triggers_no_research_and_no_recomputation"
+        ],
+        "imports": [
+          "agents.ranking_engine",
+          "api",
+          "api.main",
+          "fastapi.testclient",
+          "inspect",
+          "json",
+          "pathlib",
+          "pytest",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_apify_collector.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "HACKER_NEWS"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [
+          "MockApifyClient"
+        ],
+        "functions": [
+          "test_a2_collect_without_token_fails_before_any_network_call",
+          "test_architecture_an_apify_page_is_an_observation_not_evidence",
+          "test_architecture_the_cognitive_engines_never_learn_the_data_came_from_apify",
+          "test_h_the_same_item_twice_is_collected_once",
+          "test_j_articles_match_the_existing_collector_contract",
+          "test_origin_is_the_real_publisher_never_apify"
+        ],
+        "imports": [
+          "agents.collectors",
+          "agents.collectors.apify_collector",
+          "agents.collectors.base",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "agents.opportunity_engine",
+          "json",
+          "pytest",
+          "urllib.error"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "open"
+        ]
+      }
+    },
+    "tests/test_business_analysis.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.business_analysis",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "agents.opportunity_engine",
+          "agents.opportunity_validation",
+          "json",
+          "pathlib",
+          "re"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_business_qualification.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_5_an_unresearched_dimension_is_unknown_never_zero"
+        ],
+        "imports": [
+          "agents",
+          "agents.business_qualification",
+          "agents.evidence_quality_gate",
+          "inspect",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_cognitive_adapters.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "cognitive_kernel",
+          "cognitive_kernel.adapters"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_cognitive_kernel.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "intent_id"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_claim_without_research_is_unknown_not_refuted"
+        ],
+        "imports": [
+          "cognitive_kernel",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_cognitive_kernel_red_team.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "cognitive_kernel",
+          "cognitive_kernel.research"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_cognitive_research.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_research_creates_observations_and_candidates_but_no_decision",
+          "test_research_rejects_a_question_not_targeting_the_claim"
+        ],
+        "imports": [
+          "cognitive_kernel",
+          "cognitive_kernel.research"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_collection_repair.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_a_query_without_or_is_left_untouched",
+          "test_a_search_snippet_is_upgraded_to_the_full_description",
+          "test_an_or_query_is_split_into_one_simple_query_per_term",
+          "test_github_never_fabricates_results_on_failure",
+          "test_one_failing_query_does_not_lose_the_others",
+          "test_when_every_query_fails_the_error_is_raised_not_swallowed"
+        ],
+        "imports": [
+          "agents.collectors",
+          "agents.collectors.base",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "agents.research_engine",
+          "pytest",
+          "run_collectors"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_collectors.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_github_collect_maps_issues_to_articles",
+          "test_github_collect_respects_limit",
+          "test_hackernews_collect_filters_non_story_and_dead_items",
+          "test_hackernews_collect_raises_collector_error_on_network_failure",
+          "test_hackernews_collect_respects_limit",
+          "test_hackernews_search_mode_maps_hits_to_articles",
+          "test_hackernews_search_skips_hits_without_id",
+          "test_reddit_collect_maps_posts_to_articles",
+          "test_reddit_collect_raises_collector_error_on_blocked_request",
+          "test_youtube_raises_on_api_error_payload",
+          "test_youtube_requires_an_api_key",
+          "test_youtube_search_maps_videos_to_articles",
+          "test_youtube_search_skips_items_without_video_id",
+          "test_youtube_trending_mode_when_no_query"
+        ],
+        "imports": [
+          "agents.collectors",
+          "agents.collectors.base",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_commercial_protocol_v2.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [
+        "socket"
+      ],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "copy",
+          "json",
+          "opportunity_engine.business_readiness",
+          "opportunity_engine.commercial_protocol",
+          "opportunity_engine.commercial_test",
+          "pathlib",
+          "pytest",
+          "run_final_commercial_gate",
+          "socket"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_controlled_evidence_promotion.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [
+          "FakeYouTubeClient"
+        ],
+        "functions": [
+          "_prepared_collection",
+          "search_videos"
+        ],
+        "imports": [
+          "__future__",
+          "hashlib",
+          "json",
+          "opportunity_engine.evidence_promotion",
+          "opportunity_engine.evidence_recollection",
+          "pathlib",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_bytes",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_controlled_evidence_recollection.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [
+          "FakeYouTubeClient"
+        ],
+        "functions": [
+          "search_videos",
+          "test_real_collection_requires_explicit_network_confirmation"
+        ],
+        "imports": [
+          "__future__",
+          "hashlib",
+          "json",
+          "opportunity_engine.evidence_recollection",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_exports",
+          "pathlib",
+          "pytest",
+          "reliability.contracts"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_bytes"
+        ]
+      }
+    },
+    "tests/test_demand_only_sanity.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search_rows"
+        ],
+        "imports": [
+          "__future__",
+          "datetime",
+          "json",
+          "run_demand_only_sanity"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_demand_supply_opportunity_engine.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_adaptive_research_uses_diagnostic_and_can_stop_when_budget_is_exhausted"
+        ],
+        "imports": [
+          "cognitive_kernel",
+          "opportunity_engine",
+          "opportunity_engine.adaptive",
+          "opportunity_engine.asymmetry",
+          "opportunity_engine.business",
+          "opportunity_engine.demand",
+          "opportunity_engine.experiments",
+          "opportunity_engine.fulfillment",
+          "opportunity_engine.kernel_bridge",
+          "opportunity_engine.portfolio",
+          "opportunity_engine.sensors",
+          "opportunity_engine.temporal"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_ebay_account_deletion.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_public_key_cache_and_fetches_are_bounded"
+        ],
+        "imports": [
+          "api",
+          "api.main",
+          "base64",
+          "cryptography.hazmat.primitives",
+          "cryptography.hazmat.primitives.asymmetric",
+          "fastapi.testclient",
+          "hashlib",
+          "json",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_end_to_end_chain.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_never_researched_is_reported_per_claim_not_per_opportunity"
+        ],
+        "imports": [
+          "agents.business_qualification",
+          "agents.evidence_engine",
+          "agents.evidence_update",
+          "agents.opportunity_consolidation",
+          "agents.ranking_engine",
+          "agents.research_engine",
+          "itertools",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_env_loader.py": {
+      "environment_variables": [
+        "MY_TEST_TOKEN",
+        "OTHER"
+      ],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.collectors.env",
+          "os"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_epistemic_business_separation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_quality_gate",
+          "agents.evidence_update",
+          "agents.opportunity_consolidation",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_epistemic_isolation_from_relevance.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "copy",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_epistemic_state_integration.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_5_not_researched_is_distinguishable_from_researched_and_unknown",
+          "test_5b_the_pipeline_reports_that_no_research_was_performed",
+          "test_7b_the_pipeline_does_not_run_the_research_engine"
+        ],
+        "imports": [
+          "agents.evidence_update",
+          "agents.opportunity_consolidation",
+          "inspect",
+          "json",
+          "pathlib",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_evidence_accumulation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_youtube_video_id_counts_as_container_but_comment_thread_is_not_fallback"
+        ],
+        "imports": [
+          "__future__",
+          "copy",
+          "datetime",
+          "hashlib",
+          "json",
+          "opportunity_engine.evidence_accumulation",
+          "pathlib",
+          "pytest",
+          "reliability.contracts"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_evidence_engine.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_engine",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_evidence_provenance_readiness.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "datetime",
+          "hashlib",
+          "json",
+          "opportunity_engine.evidence_readiness",
+          "pathlib",
+          "reliability.contracts"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_evidence_quality_gate.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "HACKER_NEWS",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_quality_gate",
+          "datetime"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_evidence_update.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_2_to_5_local_research_statuses_never_move_the_knowledge_state"
+        ],
+        "imports": [
+          "agents.evidence_engine",
+          "agents.evidence_update",
+          "agents.research_engine",
+          "json",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_experiment_validation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents",
+          "agents.business_analysis",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "agents.experiment_validation",
+          "agents.opportunity_engine",
+          "agents.opportunity_validation",
+          "json",
+          "pathlib",
+          "re"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_first_real_discovery.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [
+        "httpx",
+        "socket",
+        "urllib"
+      ],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search_rows"
+        ],
+        "imports": [
+          "__future__",
+          "cognitive_kernel",
+          "datetime",
+          "httpx",
+          "json",
+          "pathlib",
+          "pytest",
+          "requests",
+          "run_demand_only_sanity",
+          "run_first_real_discovery",
+          "socket",
+          "urllib.request"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_bytes",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_legacy_score_boundary.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents",
+          "agents.business_qualification",
+          "agents.evidence_quality_gate",
+          "inspect",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_opportunity_consolidation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "APIFY"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_11_a_question_never_researched_is_reported_as_such",
+          "test_13_an_apify_sourced_finding_consolidates_like_any_other",
+          "test_13b_no_special_cognitive_branch_for_apify"
+        ],
+        "imports": [
+          "agents",
+          "agents.collectors.apify_collector",
+          "agents.evidence_update",
+          "agents.experiment_validation",
+          "agents.opportunity_consolidation",
+          "json",
+          "pathlib",
+          "tests.test_apify_collector"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open"
+        ]
+      }
+    },
+    "tests/test_opportunity_validation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT",
+        "STACK_OVERFLOW"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents.evidence_quality_gate",
+          "agents.opportunity_validation",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_profiled_second_market_discovery.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [
+        "socket"
+      ],
+      "platforms": [
+        "GOOGLE_TRENDS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search_rows"
+        ],
+        "imports": [
+          "__future__",
+          "datetime",
+          "json",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.profiled_discovery",
+          "pathlib",
+          "pytest",
+          "socket"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_provenance.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "APIFY",
+        "GITHUB",
+        "HACKER_NEWS",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "collected_at",
+        "collection_run_id",
+        "intent_id",
+        "platform",
+        "query",
+        "query_id"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_github_with",
+          "test_t7_github_records_the_sub_query_not_the_caller_query",
+          "test_t8_github_keeps_both_provenances_for_one_issue",
+          "test_t8_github_without_provenance_behaves_exactly_as_before",
+          "test_t9_apify_merges_into_one_provenance_list_not_two_mechanisms",
+          "test_t9_hackernews_provenance_matches_the_real_platform",
+          "test_t9_youtube_provenance_survives_the_full_description_upgrade"
+        ],
+        "imports": [
+          "agents.collectors",
+          "agents.collectors.base",
+          "json",
+          "pytest",
+          "re",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "open",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_ranking_engine.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_case_E_never_researched_carries_its_own_reason",
+          "test_case_F_inconclusive_research_carries_a_different_reason"
+        ],
+        "imports": [
+          "agents",
+          "agents.ranking_engine",
+          "inspect",
+          "json",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_ranking_integration.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_8_the_integration_did_not_enable_automatic_research",
+          "test_the_real_high_value_unresearched_case_is_investigated"
+        ],
+        "imports": [
+          "agents",
+          "agents.ranking_engine",
+          "inspect",
+          "json",
+          "pathlib",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_ranking_prerequisites.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_no_research_performed_stays_distinguishable_from_absence_of_state"
+        ],
+        "imports": [
+          "agents.business_qualification",
+          "agents.opportunity_consolidation",
+          "inspect",
+          "json",
+          "pathlib",
+          "run_pipeline"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_real_data_imports.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GOOGLE_TRENDS"
+      ],
+      "provenance_fields": [
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "_search_records",
+          "_trends_csv",
+          "_youtube_discovery",
+          "test_google_trends_conversion_preserves_index_and_common_reference",
+          "test_google_trends_converter_refuses_an_unseen_reference_query",
+          "test_google_trends_time_header_does_not_alias_distinct_belt_queries",
+          "test_google_trends_time_header_preserves_official_values_and_reference",
+          "test_google_trends_time_header_refuses_a_missing_requested_term",
+          "test_youtube_builder_keeps_individual_comment_without_author_profile_data",
+          "test_youtube_comments_disabled_is_explicit_and_not_a_zero_or_secret_leak"
+        ],
+        "imports": [
+          "__future__",
+          "datetime",
+          "json",
+          "opportunity_engine",
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_exports",
+          "opportunity_engine.real_data_validation",
+          "pytest",
+          "run_opportunity_engine"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_real_import_safety_fixes.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_ingest_batch_persists_once_for_many_new_captures",
+          "test_ingest_exact_rerun_is_idempotent_after_reload",
+          "test_ingest_exact_rerun_is_idempotent_in_same_kernel",
+          "test_ingest_reuses_legacy_real_observation_without_stored_fingerprint"
+        ],
+        "imports": [
+          "cognitive_kernel",
+          "json",
+          "opportunity_engine.asymmetry",
+          "opportunity_engine.engine",
+          "opportunity_engine.sensors",
+          "opportunity_engine.temporal",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_relevance_axis_isolation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "REDDIT",
+        "YOUTUBE"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents",
+          "agents.evidence_engine",
+          "agents.evidence_quality_gate",
+          "inspect",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_research_engine.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB"
+      ],
+      "provenance_fields": [
+        "platform",
+        "query"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "search",
+          "test_a_blocked_investigation_produces_no_research",
+          "test_end_to_end_chain_reaches_research_without_inventing_anything",
+          "test_every_finding_is_traceable_to_its_question_and_query",
+          "test_high_priority_questions_become_search_strategies",
+          "test_query_uses_real_words_from_the_problem_not_stems",
+          "test_regression_executed_plan_does_not_claim_nothing_was_searched",
+          "test_regression_query_terms_drop_phrasing_artefacts",
+          "test_the_research_path_no_longer_uses_the_symmetric_jaccard",
+          "test_without_a_backend_nothing_is_searched_and_it_is_stated"
+        ],
+        "imports": [
+          "agents.business_analysis",
+          "agents.evidence_engine",
+          "agents.experiment_validation",
+          "agents.opportunity_engine",
+          "agents.opportunity_validation",
+          "agents.research_engine",
+          "json",
+          "pathlib",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps"
+        ]
+      }
+    },
+    "tests/test_run_collectors.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_collected_file_is_a_plain_list_compatible_with_run_pipeline"
+        ],
+        "imports": [
+          "agents.collectors.base",
+          "json",
+          "run_collectors"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_second_market_collection_controller.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "YOUTUBE"
+      ],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_collection_paths_are_market_isolated",
+          "test_manual_trends_instructions_are_versioned",
+          "test_youtube_requires_explicit_network_confirmation"
+        ],
+        "imports": [
+          "opportunity_engine.market_pilot",
+          "opportunity_engine.real_data_validation",
+          "pathlib",
+          "run_second_market_collection"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_second_market_profile_v1_1.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "hashlib",
+          "opportunity_engine.compositional",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.profiled_demand",
+          "pathlib"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_semantic_abstention_audit.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [],
+      "python": {
+        "classes": [],
+        "functions": [
+          "test_real_promotional_youtube_comment_is_promotional",
+          "test_search_trend_is_deterministically_metric_only"
+        ],
+        "imports": [
+          "opportunity_engine.semantic_abstention_audit"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    },
+    "tests/test_semantic_shadow.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "__future__",
+          "dataclasses",
+          "hashlib",
+          "json",
+          "opportunity_engine.market_profile",
+          "opportunity_engine.semantic_shadow",
+          "pathlib",
+          "pytest",
+          "reliability.contracts"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": [
+          "dumps",
+          "write_text"
+        ]
+      }
+    },
+    "tests/test_source_reputation.py": {
+      "environment_variables": [],
+      "is_test": true,
+      "network_markers": [],
+      "platforms": [
+        "GITHUB",
+        "REDDIT"
+      ],
+      "provenance_fields": [
+        "platform"
+      ],
+      "python": {
+        "classes": [],
+        "functions": [],
+        "imports": [
+          "agents",
+          "pytest"
+        ],
+        "main_guard": false,
+        "parse_ok": true,
+        "write_calls": []
+      }
+    }
+  },
+  "root": "/mnt/c/Users/travail/systeme-cognitif",
+  "scan": {
+    "candidate_text_files_scanned": 565,
+    "excluded_directories": [
+      ".git",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".venv",
+      "__pycache__",
+      "build",
+      "dist",
+      "node_modules",
+      "phase46_collection_capability_audits",
+      "semantic_provider_batch100_runs",
+      "semantic_provider_phase442_regression_runs",
+      "semantic_provider_phase443_holdout_runs",
+      "semantic_provider_phase443_ontology_ablation_runs",
+      "semantic_provider_phase444d_controlled_replay_runs",
+      "semantic_provider_phase444f1_attribution_baseline_runs",
+      "semantic_provider_phase444f3_attribution_comparison_runs",
+      "semantic_provider_phase444f4_hardened_58_replay_runs",
+      "semantic_provider_phase445_unseen_holdout_v2_runs",
+      "venv"
+    ],
+    "max_file_bytes": 1500000,
+    "relevant_files": 259
+  },
+  "scientific_role": "READ_ONLY_REPOSITORY_CAPABILITY_AUDIT"
+}

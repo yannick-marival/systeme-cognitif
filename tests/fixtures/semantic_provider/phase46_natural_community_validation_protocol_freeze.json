@@ -1,0 +1,14 @@
+{
+  "freeze_version": "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_PROTOCOL_FREEZE_V1",
+  "live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "mandatory_stop": "AUDIT_REPO_COLLECTION_CAPABILITIES_BEFORE_ANY_NATURAL_DATA_COLLECTION",
+  "natural_collection_occurred": false,
+  "network_used": false,
+  "post_verdict_review_sha256": "92f18bc5c5d4f85de250e287ba64a4d86fbc8319f66e29f9cebeacaf89ae2775",
+  "prompt_change_after_freeze_allowed": false,
+  "protocol_sha256": "7839ac73386ceabf220ace6bb5dee45eb81771961abafd649bfb995a5ca1ef5e",
+  "provider_execution_occurred": false,
+  "scientific_role": "PROSPECTIVE_NATURAL_DATA_VALIDATION",
+  "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "synthetic_holdout_manifest_sha256": "ae0ac4fd15003bc19657eebb3561aba4eca47e391e44bf7ef2414c2b69e3715b"
+}

@@ -1,0 +1,126 @@
+{
+  "baseline_id": "20260911T172216Z",
+  "investigation_artifact": null,
+  "limitations": [
+    "Candidate triage is protected as a historical artifact because no reusable triage runner exists in this snapshot.",
+    "Candidate Investigation Layer is absent and therefore NOT_APPLICABLE for replay."
+  ],
+  "no_write_files": [
+    "opportunity_data/kernel-journal.json"
+  ],
+  "normalization": {
+    "excluded_opaque_reference_keys": "see reliability/fingerprint.py::_DYNAMIC_KEYS",
+    "excluded_runtime_keys": [
+      "created_at",
+      "retrieved_at",
+      "updated_at"
+    ],
+    "opaque_id_strings": "normalized to <OPAQUE_ID>",
+    "source_timestamps_retained": true,
+    "stable_source_ids_retained": [
+      "source_record_id",
+      "listing_id"
+    ]
+  },
+  "protected_files": [
+    {
+      "immutability": "immutable",
+      "path": "opportunity_imports/search.json",
+      "replay_input": true,
+      "role": "real_input_search",
+      "sha256": "dec633cf911df435e9afd3091bb8f2d3709d16f146c5368686d2a13bcefaca84",
+      "size": 410023
+    },
+    {
+      "immutability": "immutable",
+      "path": "opportunity_imports/marketplace.json",
+      "replay_input": true,
+      "role": "real_input_marketplace",
+      "sha256": "cac273f6abdb2515ee6043e6efe52f7eb1111228c28c5ecc9a5adef42375b3f5",
+      "size": 1327433
+    },
+    {
+      "immutability": "immutable",
+      "path": "opportunity_imports/community.json",
+      "replay_input": true,
+      "role": "real_input_community",
+      "sha256": "5b5bccecc2970461134e46035e3945f755573eff109bfacdf28b837f0d407531",
+      "size": 2451880
+    },
+    {
+      "immutability": "immutable",
+      "path": "pilot_5_seeds.json",
+      "replay_input": true,
+      "role": "pilot_config",
+      "sha256": "4e8ddf6f9cd6b1501f22e2382efa31e104c9fd1f24567e3d02f775e044f8dd6b",
+      "size": 659
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/analysis.json",
+      "replay_input": false,
+      "role": "historical_run_analysis",
+      "sha256": "a27b129b51743ffea30e19d0acd5a02e6ed1e54d6f641df02b8c9060f04d3844",
+      "size": 4245985
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/kernel-journal.json",
+      "replay_input": false,
+      "role": "historical_run_kernel",
+      "sha256": "74c5fa4833e8ea974c8b612a606af93dff520e8e7eb26490e0f255b1ad580dd5",
+      "size": 6989067
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/opportunity-journal.json",
+      "replay_input": false,
+      "role": "historical_run_opportunity",
+      "sha256": "cd1fff09f6a8c2bf625fb086f064d86f6efc0a49ed1a3f63c0a2dca2ed0ca603",
+      "size": 6032876
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/report.md",
+      "replay_input": false,
+      "role": "historical_run_report",
+      "sha256": "0979b2d954512957178450ce89a1198d710d6adb6a5ebf11271a24d783e43a1a",
+      "size": 5849
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/candidate_triage/candidate_triage.json",
+      "replay_input": false,
+      "role": "historical_triage",
+      "sha256": "227a94a681965bffc148753d22502b6841de73f0d59816c42137c38443fe09ab",
+      "size": 236672
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/candidate_triage/CANDIDATE_TRIAGE_REPORT.md",
+      "replay_input": false,
+      "role": "historical_triage_report",
+      "sha256": "b8e56ba83ba7bca78c4bfcab5ecf85e2574d8ba809fd1e5191b448a8e5dc1438",
+      "size": 9215
+    },
+    {
+      "immutability": "immutable",
+      "path": "first_real_discovery_runs/20260911T172216Z/candidate_triage/tier_a_investigation_cards.json",
+      "replay_input": false,
+      "role": "historical_investigation_cards",
+      "sha256": "998a82b0a50e2fe0ee9b18b93d260d366799d4d5b77899df933d9d3e5855acf8",
+      "size": 29897
+    },
+    {
+      "immutability": "immutable",
+      "path": "TRIAGE_CONTEXT_GATE_NO_GO_REPORT.md",
+      "replay_input": false,
+      "role": "architecture_no_go_decision",
+      "sha256": "16c921f794b7a86c84678322a24de158bb319163c983ef45d07e1821bf337bb3",
+      "size": 6959
+    }
+  ],
+  "reference_run": "first_real_discovery_runs/20260911T172216Z",
+  "schema_version": 1,
+  "triage_artifact": "first_real_discovery_runs/20260911T172216Z/candidate_triage/candidate_triage.json"
+}

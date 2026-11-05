@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "profile_id": "GENERIC_PHASE2_FIXTURE_PROFILE",
+    "profile_version": "1.0.0",
+    "market_id": "GENERIC_PHASE2_FIXTURE_MARKET",
+    "territory": "Fixture",
+    "geo": "XX",
+    "language": "en"
+  },
+  "seed_topics": [
+    "generic product"
+  ],
+  "source_families": [
+    "SEARCH_TREND",
+    "MARKETPLACE_COMMERCE",
+    "COMMUNITY_CONVERSATION"
+  ],
+  "community": {
+    "context_terms": [
+      "product"
+    ],
+    "signal_rules": [
+      {
+        "signal_type": "UNMET_REQUEST",
+        "persisted": true,
+        "rationale": "generic unmet request",
+        "patterns": [
+          "need"
+        ],
+        "requires_context": true
+      },
+      {
+        "signal_type": "GENERAL_INTEREST",
+        "persisted": false,
+        "rationale": "diagnostic interest only",
+        "patterns": [
+          "interesting"
+        ],
+        "requires_context": true
+      }
+    ]
+  },
+  "compositional": {
+    "components": [
+      {
+        "canonical": "PRODUCT",
+        "role": "required",
+        "variants": [
+          "product"
+        ]
+      },
+      {
+        "canonical": "PORTABLE",
+        "role": "constraint",
+        "variants": [
+          "portable"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_type": "FOR_TRAVEL",
+        "variants": [
+          "for travel"
+        ]
+      }
+    ],
+    "ambiguous_configuration_phrases": []
+  },
+  "marketplace": {
+    "temporal_mode": "CROSS_SECTIONAL_ONLY"
+  }
+}

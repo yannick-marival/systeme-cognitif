@@ -1,0 +1,24 @@
+{
+  "files": {
+    "community": {
+      "exists": true,
+      "path": "second_market_pilot\\FR_DOG_CAR_TRAVEL_ACCESSORIES\\opportunity_imports\\community.json",
+      "sha256": "1e65b277586c92275bec594800c4fd9ef15307a9d39e888610f86e28e8531392"
+    },
+    "marketplace": {
+      "exists": true,
+      "path": "second_market_pilot\\FR_DOG_CAR_TRAVEL_ACCESSORIES\\opportunity_imports\\marketplace.json",
+      "sha256": "355362abc21c5eb1b20f474bc889a6773fce029c294143cf25714fc967ca29b9"
+    },
+    "search": {
+      "exists": true,
+      "path": "second_market_pilot\\FR_DOG_CAR_TRAVEL_ACCESSORIES\\opportunity_imports\\search.json",
+      "sha256": "d2605825cde253ad44bbca024509ea868a644d540e877d57cb55d1020d7b86fb"
+    }
+  },
+  "first_market_imports_modified": false,
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "network_used": false,
+  "schema_version": 1,
+  "status": "READY"
+}

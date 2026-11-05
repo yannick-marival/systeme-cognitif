@@ -1,0 +1,114 @@
+{
+  "adapter_version": "PHASE4_4_4_C_STAGE_A_LIVE_ADAPTER_V1",
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.0166846,
+    "input_characters": 34988,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.05,
+      "max_input_characters": 400000,
+      "max_output_characters": 200000,
+      "max_requests": 58,
+      "max_total_tokens": 140000
+    },
+    "output_characters": 22037,
+    "requests": 58,
+    "total_tokens": 56828
+  },
+  "comparison": {
+    "corrected_pre_hardening_errors": [
+      "H443_WORK_04_NEG"
+    ],
+    "new_regressions": [],
+    "post_hardening_58": {
+      "decision_accuracy": 1.0,
+      "decision_match_count": 58,
+      "fn": 0,
+      "fp": 0,
+      "tn": 30,
+      "tp": 28
+    },
+    "pre_hardening_58": {
+      "decision_accuracy": 0.9827586206896551,
+      "decision_match_count": 57,
+      "fn": 0,
+      "fp": 1,
+      "status": "CONTROLLED_REPLAY_FAIL_REVIEW_REQUIRED",
+      "tn": 29,
+      "tp": 28
+    }
+  },
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "f3_manifest_sha256": "e8a0ed4900b36283a8e83f6885eb62285ec723e9f605104a3d1200b69639969a",
+  "f3_records_sha256": "414ef0e34cc13134bd3dc932711c3b45f63cb8f5ec1752f727807afab1e97182",
+  "f3_status": "ATTRIBUTION_HARDENING_PASS_REVIEW_REQUIRED",
+  "gate": {
+    "all_checks_pass": true,
+    "checks": {
+      "all_28_expected_positive_spans_source_bound": true,
+      "all_58_decisions_match": true,
+      "fn_0": true,
+      "fp_0": true,
+      "known_pre_hardening_false_positive_corrected": true,
+      "new_decision_regressions_zero": true,
+      "provider_error_count_zero": true,
+      "strict_surface_reason_controls_6_of_6": true,
+      "tn_30": true,
+      "tp_28": true
+    }
+  },
+  "generalization_claim_allowed": false,
+  "hardening_freeze_sha256": "1f66185d3f6c9b9ec24752c02a83fe44f57b50fff6dc9e53defcf8f95a210897",
+  "mandatory_stop": "HUMAN_REVIEW_BEFORE_FRESH_UNSEEN_HOLDOUT",
+  "metrics": {
+    "by_suite": {
+      "PHASE442": {
+        "decision_matches": 22,
+        "total": 22
+      },
+      "PHASE443": {
+        "decision_matches": 36,
+        "total": 36
+      }
+    },
+    "changed_from_pre_hardening_count": 1,
+    "decision_accuracy": 1.0,
+    "decision_match_count": 58,
+    "fn": 0,
+    "fp": 0,
+    "normalization_count": 27,
+    "positive_source_bound_count": 28,
+    "positive_source_bound_rate": 1.0,
+    "precision": 1.0,
+    "provider_error_count": 0,
+    "recall": 1.0,
+    "specificity": 1.0,
+    "strict_surface_control_count": 6,
+    "strict_surface_reason_match_count": 6,
+    "tn": 30,
+    "total_cases": 58,
+    "tp": 28
+  },
+  "model": "gpt-5.6-luna",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "phase442_sha256": "16a2d90fc93d8c9f9023481e758493a5e6a5aa20dc1fe3d13b9e706dd3d2e391",
+  "phase443_sha256": "4f331539fa876e95e5c153d6194aab6b5b8de59dcf9cd0f39f873c3fa1ce0ba9",
+  "pre_hardening_58_manifest_sha256": "8f9b7575e2842709176cd8f694977855282b1c34df02153f6cefc3fcde2086fd",
+  "pre_hardening_58_records_sha256": "7ab6d0c09c2b10a31ff5ba2b68b0191ef990f986b25e78118b44f20994cf69f3",
+  "protocol": "PHASE4_4_4_F4_HARDENED_CONTROLLED_58_REPLAY_V1",
+  "provider_requests": 58,
+  "run_id": "20260914T031141Z_444F4",
+  "schema_version": 1,
+  "scientific_role": "CONTROLLED_REGRESSION_REPLAY_NOT_HOLDOUT",
+  "stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "status": "HARDENED_58_REPLAY_PASS_HUMAN_REVIEW_REQUIRED"
+}

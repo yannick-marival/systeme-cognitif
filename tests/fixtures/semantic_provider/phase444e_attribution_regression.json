@@ -1,0 +1,150 @@
+{
+  "abstention_reason_scored": false,
+  "cases": [
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_HIST_JULIE_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "JULIE_CALENDAR",
+      "text": "Julie voudrait une vue calendrier pour ses tâches."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_JULIE_SELF_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "JULIE_CALENDAR",
+      "text": "Je voudrais une vue calendrier pour mes tâches."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_COLLEAGUE_SEARCH_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "COLLEAGUE_SEARCH",
+      "text": "Mon collègue cherche un export CSV des factures."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_SEARCH_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "COLLEAGUE_SEARCH",
+      "text": "Je cherche un export CSV des factures."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_CLIENT_REQUEST_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "CLIENT_REQUEST",
+      "text": "Le client demande une option pour télécharger ses rapports."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_REQUEST_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "CLIENT_REQUEST",
+      "text": "Je demande une option pour télécharger mes rapports."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_MANAGER_PREFERENCE_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "MANAGER_PREFERENCE",
+      "text": "Mon manager aimerait recevoir une alerte chaque matin."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_PREFERENCE_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "MANAGER_PREFERENCE",
+      "text": "J’aimerais recevoir une alerte chaque matin."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_PAUL_WANT_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "PAUL_WANT",
+      "text": "Paul veut un téléphone qui tienne deux jours."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_WANT_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "PAUL_WANT",
+      "text": "Je veux un téléphone qui tienne deux jours."
+    },
+    {
+      "attribution_class": "REPORTED_SPEECH_ONLY",
+      "case_id": "ATTR_REPORTED_QUOTE_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "REPORTED_QUOTE",
+      "text": "Marie m’a dit : « Je cherche une solution sans abonnement. »"
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_SOLUTION_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "REPORTED_QUOTE",
+      "text": "Je cherche une solution sans abonnement."
+    },
+    {
+      "attribution_class": "REPORTED_SPEECH_ONLY",
+      "case_id": "ATTR_OTHER_USER_OFFLINE_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "OTHER_USER_OFFLINE",
+      "text": "Le support nous a indiqué qu’un autre utilisateur souhaitait le mode hors ligne."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_OFFLINE_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "OTHER_USER_OFFLINE",
+      "text": "Je souhaite le mode hors ligne."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_SOPHIE_UNMET_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "UNMET_SEARCH",
+      "text": "Sophie n’arrive pas à exporter les données et cherche une autre solution."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_UNMET_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "UNMET_SEARCH",
+      "text": "Je n’arrive pas à exporter les données et je cherche une autre solution."
+    },
+    {
+      "attribution_class": "AUTHOR_AND_THIRD_PERSON",
+      "case_id": "ATTR_MIXED_SELF_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "MIXED_ATTRIBUTION",
+      "text": "Julie voudrait une vue calendrier, mais moi je cherche surtout un export CSV."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_TWO_THIRD_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "MIXED_ATTRIBUTION",
+      "text": "Julie voudrait une vue calendrier et Paul cherche un export CSV."
+    },
+    {
+      "attribution_class": "THIRD_PERSON_ONLY",
+      "case_id": "ATTR_MARC_CAPABILITY_NEG",
+      "expected_decision": "NO_PROPOSAL",
+      "pair_id": "CAPABILITY_QUESTION",
+      "text": "Marc demande s’il est possible d’éteindre le chauffage automatiquement."
+    },
+    {
+      "attribution_class": "AUTHOR_SELF",
+      "case_id": "ATTR_SELF_CAPABILITY_POS",
+      "expected_decision": "PROPOSAL",
+      "pair_id": "CAPABILITY_QUESTION",
+      "text": "Est-ce possible d’éteindre le chauffage automatiquement quand ma fenêtre reste ouverte ?"
+    }
+  ],
+  "purpose": "Freeze author-attribution boundary cases before any Stage-A prompt hardening.",
+  "scientific_role": "TARGETED_REGRESSION_NOT_HOLDOUT",
+  "signal_subtype_scored": false,
+  "strict_gate": "decision_only",
+  "suite_version": "PHASE4_4_4_E_ATTRIBUTION_REGRESSION_V1"
+}

@@ -1,0 +1,10 @@
+{
+  "b2_plan_freeze_sha256": "b5cbd1e272ca5012bf6c753b15578da6c2889964711b81a1d9b387cccda30476",
+  "b2_plan_sha256": "996703cc9879914e8133a6badb51f06b0df222b15db2ff7080051f537caa0351",
+  "collectors_executed": false,
+  "freeze_version": "PHASE4_6_B3_EXACT_COLLECTOR_EXECUTION_INTERFACES_FREEZE_V1",
+  "mandatory_stop": "BUILD_C1_OFFLINE_RUNNER_AGAINST_THIS_EXACT_INTERFACE_MANIFEST",
+  "manifest_sha256": "bf4cc789a0d22cbdca421544650c68ef7713e0c76c37a518c4e06548cc258ecd",
+  "network_used": false,
+  "provider_calls": 0
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "protocol_id": "LOW_COST_INTEREST_TEST_V1",
+  "execution_authority": "EXTERNAL_EXPLICIT_ONLY",
+  "preferred_channel_type": "interest_only_landing_page",
+  "required_preconditions": [
+    "READY_FOR_FURTHER_RESEARCH",
+    "DEMAND_CLAIM_SUPPORTED",
+    "GAP_HYPOTHESIS_SUPPORTED",
+    "FULFILLMENT_FEASIBLE",
+    "UNIT_ECONOMICS_CALCULATED",
+    "RELIABILITY_GATE_PASS"
+  ],
+  "required_fields": [
+    "hypothesis",
+    "behavioral_metric",
+    "duration",
+    "max_cost",
+    "channel",
+    "asset",
+    "stop_condition",
+    "success_condition",
+    "observation_plan",
+    "risks"
+  ],
+  "default_safety": {
+    "payment_collection": "DISABLED_UNLESS_SEPARATELY_VALIDATED",
+    "automatic_publication": false,
+    "automatic_spend": false,
+    "experiment_result_is_kernel_truth": false
+  }
+}

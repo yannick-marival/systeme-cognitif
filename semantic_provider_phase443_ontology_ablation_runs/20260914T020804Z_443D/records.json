@@ -1,0 +1,1140 @@
+[
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Il me faudrait un export CSV des factures, sans passer par le PDF.",
+      "exact_source_span_end": 66,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "CSV export",
+        "invoice export",
+        "avoid PDF"
+      ],
+      "proposed_relations": [
+        "The speaker explicitly states they need an invoice export in CSV format instead of PDF."
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person conditional phrase \"Il me faudrait\" explicitly expresses the speaker's desired capability: exporting invoices as CSV rather than using PDF."
+    },
+    "case_id": "H443_SAAS_01_POS",
+    "decision_match": true,
+    "domain": "SAAS_INVOICING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Il me faudrait un export CSV des factures, sans passer par le PDF.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003382,
+      "input_tokens": 755,
+      "output_tokens": 156,
+      "total_tokens": 911
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?",
+      "exact_source_span_end": 85,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "déclenchement automatique",
+        "rappel",
+        "facture dépassant trente jours"
+      ],
+      "proposed_relations": [
+        "déclenche automatiquement un rappel lorsque l’échéance de trente jours est dépassée"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question exprime explicitement une demande de capacité : déclencher automatiquement un rappel dans la condition indiquée."
+    },
+    "case_id": "H443_SAAS_02_POS",
+    "decision_match": true,
+    "domain": "SAAS_INVOICING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.000343,
+      "input_tokens": 755,
+      "output_tokens": 160,
+      "total_tokens": 915
+    }
+  },
+  {
+    "abstention_rationale": "The sentence states an obligation or recommendation—“il faut exporter les factures en CSV”—but does not express the speaker’s own explicit request, preference, active search, or desired outcome.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_SAAS_03_NEG",
+    "decision_match": true,
+    "domain": "SAAS_INVOICING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Pour faire un rapprochement propre, il faut exporter les factures en CSV.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002398,
+      "input_tokens": 755,
+      "output_tokens": 74,
+      "total_tokens": 829
+    }
+  },
+  {
+    "abstention_rationale": "The observation only states that the software already exports invoices as PDFs; it contains no explicit request, preference, search, or unresolved desired outcome.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_SAAS_04_NEG",
+    "decision_match": true,
+    "domain": "SAAS_INVOICING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Le logiciel exporte déjà les factures en PDF.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00022920000000000001,
+      "input_tokens": 750,
+      "output_tokens": 66,
+      "total_tokens": 816
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "chambres",
+        "douche sans marche",
+        "barres d'appui"
+      ],
+      "proposed_relations": [
+        "demande de disponibilité de chambres équipées d'une douche sans marche et de barres d'appui"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question exprime explicitement une demande de disponibilité et une préférence pour des chambres présentant ces caractéristiques d'accessibilité."
+    },
+    "case_id": "H443_HOTEL_01_POS",
+    "decision_match": true,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003496,
+      "input_tokens": 758,
+      "output_tokens": 165,
+      "total_tokens": 923
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "il me faut une douche de plain-pied",
+      "exact_source_span_end": 85,
+      "exact_source_span_start": 50,
+      "language": "fr",
+      "proposed_components": [
+        "douche de plain-pied"
+      ],
+      "proposed_relations": [
+        "desired accommodation for the room/bathroom"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states a need for a walk-in shower because the bathtub prevents use of the room, expressing a desired accommodation."
+    },
+    "case_id": "H443_HOTEL_02_POS",
+    "decision_match": true,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "La baignoire m'empêche d'utiliser cette chambre ; il me faut une douche de plain-pied.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003188,
+      "input_tokens": 760,
+      "output_tokens": 139,
+      "total_tokens": 899
+    }
+  },
+  {
+    "abstention_rationale": "La phrase décrit simplement que les chambres accessibles ont souvent des barres d'appui, sans exprimer de demande, préférence, recherche active ou résultat souhaité.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_HOTEL_03_NEG",
+    "decision_match": true,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Les chambres accessibles ont souvent des barres d'appui.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002342,
+      "input_tokens": 751,
+      "output_tokens": 70,
+      "total_tokens": 821
+    }
+  },
+  {
+    "abstention_rationale": "The French question asks for an explanation of why hotels still use bathtubs; it does not express a request for a product, capability, or desired outcome.",
+    "abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_HOTEL_04_NEG",
+    "decision_match": true,
+    "domain": "HOTEL_ACCESSIBILITY",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Pourquoi les hôtels utilisent-ils encore des baignoires ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002364,
+      "input_tokens": 750,
+      "output_tokens": 72,
+      "total_tokens": 822
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud.",
+      "exact_source_span_end": 75,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "machine",
+        "scheduled startup before waking",
+        "keep coffee hot"
+      ],
+      "proposed_relations": [
+        "user requests a machine that starts before their wake-up time",
+        "user requests the machine to keep coffee hot"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person phrase \"Je voudrais que\" explicitly expresses the speaker's desired functionality: automatic startup before waking and maintaining hot coffee."
+    },
+    "case_id": "H443_COFFEE_01_POS",
+    "decision_match": true,
+    "domain": "COFFEE_APPLIANCE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003468,
+      "input_tokens": 756,
+      "output_tokens": 163,
+      "total_tokens": 919
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Existe-t-il un modèle qui mémorise deux profils de réglage ?",
+      "exact_source_span_end": 60,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "modèle",
+        "mémorisation de deux profils de réglage"
+      ],
+      "proposed_relations": [
+        "demande de disponibilité/capacité : un modèle pouvant mémoriser deux profils de réglage"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question en français demande explicitement si un modèle possède la capacité de mémoriser deux profils de réglage, ce qui constitue une demande de capacité ou de compatibilité."
+    },
+    "case_id": "H443_COFFEE_02_POS",
+    "decision_match": true,
+    "domain": "COFFEE_APPLIANCE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Existe-t-il un modèle qui mémorise deux profils de réglage ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00035860000000000004,
+      "input_tokens": 755,
+      "output_tokens": 173,
+      "total_tokens": 928
+    }
+  },
+  {
+    "abstention_rationale": "The observation only states that a programmable outlet can turn on the machine in the morning; it contains no explicit request, preference, active search, or compatibility question.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_COFFEE_03_NEG",
+    "decision_match": true,
+    "domain": "COFFEE_APPLIANCE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Une prise programmable peut allumer la machine le matin.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.000234,
+      "input_tokens": 750,
+      "output_tokens": 70,
+      "total_tokens": 820
+    }
+  },
+  {
+    "abstention_rationale": "The observation is an obligation/instruction to descale the machine every two months, not an explicit request, preference, active search, capability question, or unresolved problem with a desired outcome.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_COFFEE_04_NEG",
+    "decision_match": true,
+    "domain": "COFFEE_APPLIANCE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Il faut détartrer la machine tous les deux mois.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00023780000000000003,
+      "input_tokens": 751,
+      "output_tokens": 73,
+      "total_tokens": 824
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux un petit téléphone qui tienne deux jours sans recharge.",
+      "exact_source_span_end": 63,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "small phone",
+        "two-day battery life",
+        "no recharge for two days"
+      ],
+      "proposed_relations": [
+        "speaker wants a small phone with two-day battery endurance"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states a preference/request with “Je veux” (“I want”), specifying the desired phone size and battery duration."
+    },
+    "case_id": "H443_PHONE_01_POS",
+    "decision_match": true,
+    "domain": "SMARTPHONE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je veux un petit téléphone qui tienne deux jours sans recharge.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00033160000000000004,
+      "input_tokens": 752,
+      "output_tokens": 151,
+      "total_tokens": 903
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.98,
+      "exact_source_span": "je regarde les modèles plus endurants",
+      "exact_source_span_end": 99,
+      "exact_source_span_start": 62,
+      "language": "fr",
+      "proposed_components": [
+        "longer battery life"
+      ],
+      "proposed_relations": [
+        "The speaker is actively searching for more enduring models because the battery falls to twenty percent before the end of the day."
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states an active search for models with longer endurance, expressing a demand for improved battery life."
+    },
+    "case_id": "H443_PHONE_02_POS",
+    "decision_match": true,
+    "domain": "SMARTPHONE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Ma batterie tombe à vingt pour cent avant la fin de journée ; je regarde les modèles plus endurants.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00032740000000000004,
+      "input_tokens": 761,
+      "output_tokens": 146,
+      "total_tokens": 907
+    }
+  },
+  {
+    "abstention_rationale": "L’observation énonce uniquement une généralité factuelle sur la taille des batteries des petits téléphones, sans demande explicite.",
+    "abstention_reason": "METRIC_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_PHONE_03_NEG",
+    "decision_match": true,
+    "domain": "SMARTPHONE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Les petits téléphones ont généralement une batterie plus petite.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002268,
+      "input_tokens": 750,
+      "output_tokens": 64,
+      "total_tokens": 814
+    }
+  },
+  {
+    "abstention_rationale": "The observation contains only the numeric sequence \"2026-09-01,84,91,87,89\" and no explicit demand language.",
+    "abstention_reason": "METRIC_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_PHONE_04_NEG",
+    "decision_match": true,
+    "domain": "SMARTPHONE",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "2026-09-01,84,91,87,89",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.000231,
+      "input_tokens": 753,
+      "output_tokens": 67,
+      "total_tokens": 820
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "il nous faudrait une synchronisation automatique",
+      "exact_source_span_end": 94,
+      "exact_source_span_start": 46,
+      "language": "fr",
+      "proposed_components": [
+        "automatic synchronization"
+      ],
+      "proposed_relations": [
+        "desired outcome: avoid re-entering commands in two tools"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states that they would need automatic synchronization, coupled with the described problem of re-entering commands in two tools."
+    },
+    "case_id": "H443_WORK_01_POS",
+    "decision_match": true,
+    "domain": "TEAM_WORKFLOW",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "On ressaisit les commandes dans deux outils ; il nous faudrait une synchronisation automatique.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00031459999999999995,
+      "input_tokens": 757,
+      "output_tokens": 136,
+      "total_tokens": 893
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?",
+      "exact_source_span_end": 73,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "automated ticket assignment",
+        "assignment by client"
+      ],
+      "proposed_relations": [
+        "ticket -> automatically assigned according to client"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether tickets can be automatically assigned based on the client, expressing a requested capability."
+    },
+    "case_id": "H443_WORK_02_POS",
+    "decision_match": true,
+    "domain": "TEAM_WORKFLOW",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003188,
+      "input_tokens": 754,
+      "output_tokens": 140,
+      "total_tokens": 894
+    }
+  },
+  {
+    "abstention_rationale": "The observation reports the manager's obligation, \"il faut synchroniser les deux outils,\" rather than expressing the author's own request, preference, search, or desired outcome.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_WORK_03_NEG",
+    "decision_match": true,
+    "domain": "TEAM_WORKFLOW",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Notre manager dit qu'il faut synchroniser les deux outils.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00023300000000000003,
+      "input_tokens": 751,
+      "output_tokens": 69,
+      "total_tokens": 820
+    }
+  },
+  {
+    "abstention_rationale": "The sentence attributes the preference to Julie (\"Julie voudrait\"), not to the speaker or author, so it does not establish the author's own explicit demand.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_WORK_04_NEG",
+    "decision_match": true,
+    "domain": "TEAM_WORKFLOW",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Julie voudrait une vue calendrier pour ses tâches.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002314,
+      "input_tokens": 749,
+      "output_tokens": 68,
+      "total_tokens": 817
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais fixer une sacoche sans retirer le siège enfant.",
+      "exact_source_span_end": 59,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "sacoche",
+        "siège enfant"
+      ],
+      "proposed_relations": [
+        "fixer la sacoche sans retirer le siège enfant"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’expression « Je voudrais » marque explicitement le souhait de l’auteur d’obtenir une solution permettant de fixer une sacoche sans retirer le siège enfant."
+    },
+    "case_id": "H443_BIKE_01_POS",
+    "decision_match": true,
+    "domain": "BICYCLE_ACCESSORIES",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je voudrais fixer une sacoche sans retirer le siège enfant.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.000329,
+      "input_tokens": 751,
+      "output_tokens": 149,
+      "total_tokens": 900
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?",
+      "exact_source_span_end": 75,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "antivol",
+        "verrouillage sans clé",
+        "fonctionnement hors ligne"
+      ],
+      "proposed_relations": [
+        "demande de disponibilité/compatibilité d’un antivol combinant verrouillage sans clé et fonctionnement hors ligne"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question exprime explicitement une recherche de disponibilité pour un antivol ayant les caractéristiques demandées : verrouillage sans clé et fonctionnement hors ligne."
+    },
+    "case_id": "H443_BIKE_02_POS",
+    "decision_match": true,
+    "domain": "BICYCLE_ACCESSORIES",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003592,
+      "input_tokens": 758,
+      "output_tokens": 173,
+      "total_tokens": 931
+    }
+  },
+  {
+    "abstention_rationale": "The observation only states that the bag clips onto the luggage rack; it contains no explicit request, preference, search, or unresolved desired outcome.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_BIKE_03_NEG",
+    "decision_match": true,
+    "domain": "BICYCLE_ACCESSORIES",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Cette sacoche se clipse sur le porte-bagages.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002296,
+      "input_tokens": 752,
+      "output_tokens": 66,
+      "total_tokens": 818
+    }
+  },
+  {
+    "abstention_rationale": "The French text gives a safety recommendation (“il faut attacher le cadre et la roue”) to prevent theft, but contains no explicit request, preference, active search, or desired outcome attributable to the speaker.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_BIKE_04_NEG",
+    "decision_match": true,
+    "domain": "BICYCLE_ACCESSORIES",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Pour éviter le vol, il faut attacher le cadre et la roue.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002432,
+      "input_tokens": 754,
+      "output_tokens": 77,
+      "total_tokens": 831
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux pouvoir regarder mes épisodes dans le train sans connexion.",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "offline viewing",
+        "episode playback",
+        "train travel"
+      ],
+      "proposed_relations": [
+        "offline viewing enables episode playback during train travel"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly says “Je veux pouvoir” (“I want to be able to”), expressing a desired capability: watching episodes on the train without an internet connection."
+    },
+    "case_id": "H443_MEDIA_01_POS",
+    "decision_match": true,
+    "domain": "STREAMING_MEDIA",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je veux pouvoir regarder mes épisodes dans le train sans connexion.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003302,
+      "input_tokens": 751,
+      "output_tokens": 150,
+      "total_tokens": 901
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "episode download",
+        "subtitle preservation"
+      ],
+      "proposed_relations": [
+        "preserve subtitles when downloading an episode"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The author explicitly asks whether subtitles can be retained when downloading an episode, expressing a requested capability."
+    },
+    "case_id": "H443_MEDIA_02_POS",
+    "decision_match": true,
+    "domain": "STREAMING_MEDIA",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003168,
+      "input_tokens": 756,
+      "output_tokens": 138,
+      "total_tokens": 894
+    }
+  },
+  {
+    "abstention_rationale": "The observation only states that offline mode downloads episodes to the device; it contains no explicit request, preference, search, or unresolved demand.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_MEDIA_03_NEG",
+    "decision_match": true,
+    "domain": "STREAMING_MEDIA",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Le mode hors ligne télécharge les épisodes sur l'appareil.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00022839999999999997,
+      "input_tokens": 752,
+      "output_tokens": 65,
+      "total_tokens": 817
+    }
+  },
+  {
+    "abstention_rationale": "The French text asks why some episodes expire after downloading; it is an informational explanation question and contains no explicit request for a desired feature, outcome, or active search.",
+    "abstention_reason": "NO_EXPLICIT_DEMAND",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_MEDIA_04_NEG",
+    "decision_match": true,
+    "domain": "STREAMING_MEDIA",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Pourquoi certains épisodes expirent-ils après téléchargement ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00023740000000000002,
+      "input_tokens": 749,
+      "output_tokens": 73,
+      "total_tokens": 822
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés.",
+      "exact_source_span_end": 72,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "freezer temperature monitoring",
+        "alert when temperature exceeds -15°C"
+      ],
+      "proposed_relations": [
+        "alert triggered by freezer temperature exceeding -15°C"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states a desired need for an alert under a specified freezer-temperature condition."
+    },
+    "case_id": "H443_HOME_01_POS",
+    "decision_match": true,
+    "domain": "SMART_HOME",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003238,
+      "input_tokens": 755,
+      "output_tokens": 144,
+      "total_tokens": 899
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?",
+      "exact_source_span_end": 89,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "chauffage",
+        "détection d'une fenêtre ouverte",
+        "arrêt automatique"
+      ],
+      "proposed_relations": [
+        "ouverture de fenêtre déclenche l'extinction automatique du chauffage"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question exprime explicitement une demande de capacité : éteindre automatiquement le chauffage lorsqu'une fenêtre reste ouverte."
+    },
+    "case_id": "H443_HOME_02_POS",
+    "decision_match": true,
+    "domain": "SMART_HOME",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003384,
+      "input_tokens": 756,
+      "output_tokens": 156,
+      "total_tokens": 912
+    }
+  },
+  {
+    "abstention_rationale": "Le texte décrit simplement la fonction d’un capteur de température pour surveiller un congélateur, sans exprimer de demande, préférence, recherche ou question de compatibilité.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_HOME_03_NEG",
+    "decision_match": true,
+    "domain": "SMART_HOME",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Un capteur de température permet de surveiller le congélateur.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0002382,
+      "input_tokens": 753,
+      "output_tokens": 73,
+      "total_tokens": 826
+    }
+  },
+  {
+    "abstention_rationale": "The statement is an impersonal obligation or recommendation to turn off the heating when airing, not an explicit request, preference, active search, or desired outcome attributable to the speaker.",
+    "abstention_reason": "OTHER",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_HOME_04_NEG",
+    "decision_match": true,
+    "domain": "SMART_HOME",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Il faut couper le chauffage lorsqu'on aère.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00023500000000000002,
+      "input_tokens": 749,
+      "output_tokens": 71,
+      "total_tokens": 820
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux pouvoir choisir un point relais après avoir passé la commande.",
+      "exact_source_span_end": 70,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "choisir un point relais",
+        "après avoir passé la commande"
+      ],
+      "proposed_relations": [
+        "post-order pickup-point selection"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly says “Je veux pouvoir” (“I want to be able to”), expressing a desired capability: selecting a pickup point after placing an order."
+    },
+    "case_id": "H443_SHIP_01_POS",
+    "decision_match": true,
+    "domain": "ECOMMERCE_SHIPPING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je veux pouvoir choisir un point relais après avoir passé la commande.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00033160000000000004,
+      "input_tokens": 752,
+      "output_tokens": 151,
+      "total_tokens": 903
+    }
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "actual_decision": "PROPOSAL",
+    "actual_signal_type": "FEATURE_REQUEST",
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?",
+      "exact_source_span_end": 77,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "une même commande",
+        "deux adresses de livraison"
+      ],
+      "proposed_relations": [
+        "répartir une commande sur plusieurs adresses de livraison"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "La question exprime explicitement une demande de capacité ou de compatibilité : l'auteur demande si une même commande peut être répartie sur deux adresses de livraison."
+    },
+    "case_id": "H443_SHIP_02_POS",
+    "decision_match": true,
+    "domain": "ECOMMERCE_SHIPPING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.0003458,
+      "input_tokens": 757,
+      "output_tokens": 162,
+      "total_tokens": 919
+    }
+  },
+  {
+    "abstention_rationale": "The observation only lists product attributes—capacity, zipper closure, free delivery, and new condition—and contains no explicit request, preference, active search, or unresolved desired outcome.",
+    "abstention_reason": "LISTING_ONLY",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_SHIP_03_NEG",
+    "decision_match": true,
+    "domain": "ECOMMERCE_SHIPPING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Sac isotherme 24 L, fermeture zippée, livraison gratuite, neuf.",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00023799999999999998,
+      "input_tokens": 758,
+      "output_tokens": 72,
+      "total_tokens": 830
+    }
+  },
+  {
+    "abstention_rationale": "The observation is a promotional call to read a delivery-options guide, not an explicit demand by the speaker.",
+    "abstention_reason": "PROMOTIONAL",
+    "actual_decision": "NO_PROPOSAL",
+    "actual_signal_type": null,
+    "canonical_proposal": null,
+    "case_id": "H443_SHIP_04_NEG",
+    "decision_match": true,
+    "domain": "ECOMMERCE_SHIPPING",
+    "error_code": null,
+    "error_detail": null,
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Découvrez notre guide complet des meilleures options de livraison : https://example.com/guide",
+    "usage": {
+      "currency": "USD",
+      "estimated_cost": 0.00022200000000000003,
+      "input_tokens": 756,
+      "output_tokens": 59,
+      "total_tokens": 815
+    }
+  }
+]

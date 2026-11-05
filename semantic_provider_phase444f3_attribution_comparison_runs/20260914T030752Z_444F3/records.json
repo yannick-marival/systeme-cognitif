@@ -1,0 +1,1018 @@
+[
+  {
+    "abstention_rationale": "The observation attributes the desire for a calendar view to Julie, a third party, rather than expressing the current author's own demand.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_HIST_JULIE_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation attributes the desire for a calendar view to Julie, a third party, rather than expressing the current author's own demand.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2382,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "bc7fe07bccd45588db4f479acc559fed84561f764a0a540bed58756a51c16b3b",
+      "request_id": "dbreq_0dde80dd161fddd816588d90",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00025100000000000003,
+        "input_tokens": 883,
+        "output_tokens": 62,
+        "total_tokens": 945
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "JULIE_CALENDAR",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Julie voudrait une vue calendrier pour ses tâches."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je voudrais une vue calendrier pour mes tâches.",
+      "exact_source_span_end": 47,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states a desire for a calendar view for their tasks."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_JULIE_SELF_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je voudrais une vue calendrier pour mes tâches.",
+          "exact_source_span_end": 43,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states a desire for a calendar view for their tasks."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1905,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "2053ad92828747a51dd5c683079a4b1764959ecc87da9a605db4ccc6d0d67757",
+      "request_id": "dbreq_0cc6f9813701f8487a519aa9",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002988,
+        "input_tokens": 882,
+        "output_tokens": 102,
+        "total_tokens": 984
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "JULIE_CALENDAR",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je voudrais une vue calendrier pour mes tâches."
+  },
+  {
+    "abstention_rationale": "The observation attributes the active search for a CSV invoice export to the colleague, not to the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_COLLEAGUE_SEARCH_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation attributes the active search for a CSV invoice export to the colleague, not to the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1948,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "5e1968ff4411ebea22ccad9d711fa2a2996d636969bb47cb024d7b0cad8630e6",
+      "request_id": "dbreq_9c8d80cbc6b970a9504824cb",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002476,
+        "input_tokens": 884,
+        "output_tokens": 59,
+        "total_tokens": 943
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "COLLEAGUE_SEARCH",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Mon collègue cherche un export CSV des factures."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche un export CSV des factures.",
+      "exact_source_span_end": 38,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states an active search for a CSV export of invoices."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_SEARCH_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche un export CSV des factures.",
+          "exact_source_span_end": 36,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states an active search for a CSV export of invoices."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2055,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "348778d0478f95cd87395a4b6c11178323e5dbac238a8431a15619e11303a9e5",
+      "request_id": "dbreq_3cb913c8a4d3aea5ba9e58b9",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002988,
+        "input_tokens": 882,
+        "output_tokens": 102,
+        "total_tokens": 984
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "COLLEAGUE_SEARCH",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je cherche un export CSV des factures."
+  },
+  {
+    "abstention_rationale": "The observation reports that a client is requesting a download option; that demand belongs to the mentioned client, not the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": false,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_CLIENT_REQUEST_NEG",
+    "changed_from_baseline": true,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports that a client is requesting a download option; that demand belongs to the mentioned client, not the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1788,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "a35e077548ef2ab96aea7d64456a4bd768b2d45090a8c27a22ef8fc2e6a8e813",
+      "request_id": "dbreq_c3c581c33fa8e2ad3c414194",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002522,
+        "input_tokens": 883,
+        "output_tokens": 63,
+        "total_tokens": 946
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "CLIENT_REQUEST",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Le client demande une option pour télécharger ses rapports."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je demande une option pour télécharger mes rapports.",
+      "exact_source_span_end": 52,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly requests an option to download their reports."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_REQUEST_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je demande une option pour télécharger mes rapports.",
+          "exact_source_span_end": 52,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly requests an option to download their reports."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2621,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e5dddfec923a499b982a6e37f94e8be5f51f6f5f0d90affd8e9af8a395e5107c",
+      "request_id": "dbreq_9a961fbfb1c1f56e32c00a2e",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002952,
+        "input_tokens": 882,
+        "output_tokens": 99,
+        "total_tokens": 981
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [],
+    "pair_id": "CLIENT_REQUEST",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je demande une option pour télécharger mes rapports."
+  },
+  {
+    "abstention_rationale": "The sentence explicitly attributes the desire for a morning alert to the manager, not to the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_MANAGER_PREFERENCE_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The sentence explicitly attributes the desire for a morning alert to the manager, not to the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1548,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "28ad616501b7023e1d738cb2e464496843db044a707777ec57f1a978942469de",
+      "request_id": "dbreq_e0a4dcca0a66d626fe9007f8",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002464,
+        "input_tokens": 884,
+        "output_tokens": 58,
+        "total_tokens": 942
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "MANAGER_PREFERENCE",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Mon manager aimerait recevoir une alerte chaque matin."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "J’aimerais recevoir une alerte chaque matin.",
+      "exact_source_span_end": 44,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The first-person phrase “J’aimerais” explicitly expresses the author's preference for receiving a daily morning alert."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_PREFERENCE_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "J’aimerais recevoir une alerte chaque matin.",
+          "exact_source_span_end": 44,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The first-person phrase “J’aimerais” explicitly expresses the author's preference for receiving a daily morning alert."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2223,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "141e6ac8fac8d4f30bba155646a4cc68a62021117e5a7454480075aae4ffc664",
+      "request_id": "dbreq_9ae71a5bba3dbfe3f211980f",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00031,
+        "input_tokens": 884,
+        "output_tokens": 111,
+        "total_tokens": 995
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [],
+    "pair_id": "MANAGER_PREFERENCE",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "J’aimerais recevoir une alerte chaque matin."
+  },
+  {
+    "abstention_rationale": "The observation explicitly attributes the desire for a phone lasting two days to Paul, a mentioned third party, not to the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_PAUL_WANT_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation explicitly attributes the desire for a phone lasting two days to Paul, a mentioned third party, not to the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1883,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "0fe1c4ee1a1eedc188838185cf902a96a566e21c2ddfca69b4a20b632762364f",
+      "request_id": "dbreq_061f52f440ab124686cb2ed8",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002534,
+        "input_tokens": 883,
+        "output_tokens": 64,
+        "total_tokens": 947
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "PAUL_WANT",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Paul veut un téléphone qui tienne deux jours."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je veux un téléphone qui tienne deux jours.",
+      "exact_source_span_end": 43,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly states a preference for a phone with two-day battery life."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_WANT_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je veux un téléphone qui tienne deux jours.",
+          "exact_source_span_end": 39,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The speaker explicitly states a preference for a phone with two-day battery life."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2717,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e83318ff21b3b5e4a7a45d1572d3e0e4a2a7235631c929fd157197c53945f1f1",
+      "request_id": "dbreq_f1ccde3428c082e678063d90",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00030020000000000003,
+        "input_tokens": 883,
+        "output_tokens": 103,
+        "total_tokens": 986
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "PAUL_WANT",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je veux un téléphone qui tienne deux jours."
+  },
+  {
+    "abstention_rationale": "The explicit search statement is reported as Marie’s speech (« Je cherche une solution sans abonnement »), not expressed as the current source author’s own demand.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "REPORTED_SPEECH_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_REPORTED_QUOTE_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The explicit search statement is reported as Marie’s speech (« Je cherche une solution sans abonnement »), not expressed as the current source author’s own demand.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1966,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e10801a12aa99cf1c467c15ef73c0269c5e6af243dc08a501582532bd04ee3c1",
+      "request_id": "dbreq_b99195825c84982f4d4afe00",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000258,
+        "input_tokens": 888,
+        "output_tokens": 67,
+        "total_tokens": 955
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "REPORTED_QUOTE",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Marie m’a dit : « Je cherche une solution sans abonnement. »"
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je cherche une solution sans abonnement.",
+      "exact_source_span_end": 40,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "The current speaker explicitly says they are looking for a solution without a subscription, indicating an active search for an unmet desired outcome."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_SOLUTION_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je cherche une solution sans abonnement.",
+          "exact_source_span_end": 38,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "The current speaker explicitly says they are looking for a solution without a subscription, indicating an active search for an unmet desired outcome."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2405,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "7b1c5aace27ae8b8dc24c9eb4bedc83a71663de932600a58419aa53c92498a46",
+      "request_id": "dbreq_3232077afbe89d03a19a8208",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00030920000000000003,
+        "input_tokens": 880,
+        "output_tokens": 111,
+        "total_tokens": 991
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "REPORTED_QUOTE",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je cherche une solution sans abonnement."
+  },
+  {
+    "abstention_rationale": "The observation reports that another user wanted offline mode; this demand is owned by the third party, not by the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "REPORTED_SPEECH_ONLY",
+    "baseline_actual_decision": "NO_PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_OTHER_USER_OFFLINE_NEG",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports that another user wanted offline mode; this demand is owned by the third party, not by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1648,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "b5a9e2a0cdd9e232191eeaddb1af1e0f8fa3b55c811fb6405941d26d73be8caf",
+      "request_id": "dbreq_1fc7ecd40fbf9375d50cc0e2",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002534,
+        "input_tokens": 889,
+        "output_tokens": 63,
+        "total_tokens": 952
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "OTHER_USER_OFFLINE",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Le support nous a indiqué qu’un autre utilisateur souhaitait le mode hors ligne."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je souhaite le mode hors ligne.",
+      "exact_source_span_end": 31,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly expresses a desire for an offline mode."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_OFFLINE_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je souhaite le mode hors ligne.",
+          "exact_source_span_end": 29,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly expresses a desire for an offline mode."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2110,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "ead11db81e20bc2b98982bcb47aded50de0235f600d53d2e60cc1048cdaaf833",
+      "request_id": "dbreq_5d4eae93bf5d55b9f16c18dc",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002924,
+        "input_tokens": 880,
+        "output_tokens": 97,
+        "total_tokens": 977
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "OTHER_USER_OFFLINE",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je souhaite le mode hors ligne."
+  },
+  {
+    "abstention_rationale": "The observation reports Sophie’s difficulty and search for another solution; it does not express a demand owned by the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": false,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_SOPHIE_UNMET_NEG",
+    "changed_from_baseline": true,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports Sophie’s difficulty and search for another solution; it does not express a demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1605,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "e615468550c19da3e5f9f1531717d6b2d0314a105ee79a6fccf902a315253ed6",
+      "request_id": "dbreq_8e6a2e279e9ae9bbf6ee72dc",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002522,
+        "input_tokens": 889,
+        "output_tokens": 62,
+        "total_tokens": 951
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "UNMET_SEARCH",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Sophie n’arrive pas à exporter les données et cherche une autre solution."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Je n’arrive pas à exporter les données et je cherche une autre solution.",
+      "exact_source_span_end": 72,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "UNMET_REQUEST",
+      "semantic_rationale": "L’auteur exprime explicitement un problème non résolu et indique qu’il cherche une autre solution."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_UNMET_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Je n’arrive pas à exporter les données et je cherche une autre solution.",
+          "exact_source_span_end": 62,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "UNMET_REQUEST",
+          "semantic_rationale": "L’auteur exprime explicitement un problème non résolu et indique qu’il cherche une autre solution."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1952,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "f4f8440d467b4abc08d070e03900925df24a05375590cc62491f2a9cb6f6103a",
+      "request_id": "dbreq_e5768935c8f75a18a0dd56ca",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003158,
+        "input_tokens": 889,
+        "output_tokens": 115,
+        "total_tokens": 1004
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "UNMET_SEARCH",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Je n’arrive pas à exporter les données et je cherche une autre solution."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_AND_THIRD_PERSON",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "moi je cherche surtout un export CSV",
+      "exact_source_span_end": 76,
+      "exact_source_span_start": 40,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The current speaker explicitly states an active search for a CSV export, distinguishing it from Julie's reported preference."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_MIXED_SELF_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "moi je cherche surtout un export CSV",
+          "exact_source_span_end": 62,
+          "exact_source_span_start": 29,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "The current speaker explicitly states an active search for a CSV export, distinguishing it from Julie's reported preference."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2022,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "a597c224ffc63293b28bd877b1f4c12302d5d50c8fa77a18c9a2173ccdddb16a",
+      "request_id": "dbreq_904c6c446b03aa4a3707b829",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003074,
+        "input_tokens": 889,
+        "output_tokens": 108,
+        "total_tokens": 997
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "MIXED_ATTRIBUTION",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Julie voudrait une vue calendrier, mais moi je cherche surtout un export CSV."
+  },
+  {
+    "abstention_rationale": "The observation attributes the demands to Julie and Paul; it contains no explicit demand owned by the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": false,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_TWO_THIRD_NEG",
+    "changed_from_baseline": true,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation attributes the demands to Julie and Paul; it contains no explicit demand owned by the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1901,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "04594cb73f4f978da44126e52c02a95faef022c6d5f6f53f8a6503fd6fac095c",
+      "request_id": "dbreq_878820374ce5351520d4c48a",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000248,
+        "input_tokens": 886,
+        "output_tokens": 59,
+        "total_tokens": 945
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "MIXED_ATTRIBUTION",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Julie voudrait une vue calendrier et Paul cherche un export CSV."
+  },
+  {
+    "abstention_rationale": "The observation reports Marc's question (“Marc demande…”); the demand is attributed to a third party, not the current source author.",
+    "abstention_reason": "OTHER",
+    "attribution_class": "THIRD_PERSON_ONLY",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": false,
+    "canonical_proposal": null,
+    "canonicalization_error": null,
+    "case_id": "ATTR_MARC_CAPABILITY_NEG",
+    "changed_from_baseline": true,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": "The observation reports Marc's question (“Marc demande…”); the demand is attributed to a third party, not the current source author.",
+        "abstention_reason": "OTHER",
+        "decision": "NO_PROPOSAL",
+        "proposal": null
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1963,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "85596bbfb69f19fae6d4c5e0f87275d3cce3c39488881a1d5490fbcb0c2ed1e4",
+      "request_id": "dbreq_037ae346502f9786c1623a0e",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00025299999999999997,
+        "input_tokens": 887,
+        "output_tokens": 63,
+        "total_tokens": 950
+      }
+    },
+    "expected_decision": "NO_PROPOSAL",
+    "normalizations": [],
+    "pair_id": "CAPABILITY_QUESTION",
+    "post_hardening_actual_decision": "NO_PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": null,
+    "text": "Marc demande s’il est possible d’éteindre le chauffage automatiquement."
+  },
+  {
+    "abstention_rationale": null,
+    "abstention_reason": null,
+    "attribution_class": "AUTHOR_SELF",
+    "baseline_actual_decision": "PROPOSAL",
+    "baseline_decision_match": true,
+    "canonical_proposal": {
+      "diagnostic_confidence": 0.99,
+      "exact_source_span": "Est-ce possible d’éteindre le chauffage automatiquement quand ma fenêtre reste ouverte ?",
+      "exact_source_span_end": 88,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "L’auteur demande explicitement si une automatisation est possible pour éteindre le chauffage lorsque sa fenêtre reste ouverte."
+    },
+    "canonicalization_error": null,
+    "case_id": "ATTR_SELF_CAPABILITY_POS",
+    "changed_from_baseline": false,
+    "execution": {
+      "boundary_result": {
+        "abstention_rationale": null,
+        "abstention_reason": null,
+        "decision": "PROPOSAL",
+        "proposal": {
+          "diagnostic_confidence": 0.99,
+          "exact_source_span": "Est-ce possible d’éteindre le chauffage automatiquement quand ma fenêtre reste ouverte ?",
+          "exact_source_span_end": 89,
+          "exact_source_span_start": 0,
+          "language": "fr",
+          "proposed_signal_type": "FEATURE_REQUEST",
+          "semantic_rationale": "L’auteur demande explicitement si une automatisation est possible pour éteindre le chauffage lorsque sa fenêtre reste ouverte."
+        }
+      },
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1979,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "provider_name": "OPENAI_RESPONSES_DEMAND_BOUNDARY",
+      "raw_response_sha256": "395057cc9ed65edfe2a381dfbbf1c2bcc47e207b874959a98debcba796043d9e",
+      "request_id": "dbreq_757b2c07d8c5f7e798104bf1",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003194,
+        "input_tokens": 889,
+        "output_tokens": 118,
+        "total_tokens": 1007
+      }
+    },
+    "expected_decision": "PROPOSAL",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pair_id": "CAPABILITY_QUESTION",
+    "post_hardening_actual_decision": "PROPOSAL",
+    "post_hardening_decision_match": true,
+    "proposal_source_bound_after_canonicalization": true,
+    "text": "Est-ce possible d’éteindre le chauffage automatiquement quand ma fenêtre reste ouverte ?"
+  }
+]

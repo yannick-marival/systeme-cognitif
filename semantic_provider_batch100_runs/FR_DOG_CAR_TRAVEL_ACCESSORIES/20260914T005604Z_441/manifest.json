@@ -1,0 +1,187 @@
+{
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "authority_guard_hashes_unchanged": true,
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.03728079999999999,
+    "input_characters": 308656,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.05,
+      "max_input_characters": 600000,
+      "max_output_characters": 180000,
+      "max_requests": 110,
+      "max_total_tokens": 180000
+    },
+    "output_characters": 1466,
+    "requests": 110,
+    "total_tokens": 153884
+  },
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "gate": {
+    "all_checks_pass": true,
+    "automatic_batch_100_progression": false,
+    "automatic_full_corpus_progression": false,
+    "checks": {
+      "authority_guard_hashes_unchanged": {
+        "operator": "==",
+        "passed": true,
+        "status": "PASS",
+        "threshold": true,
+        "value": true
+      },
+      "missing_support_rate": {
+        "operator": "<=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.05,
+        "value": 0.0
+      },
+      "provider_error_rate": {
+        "operator": "<=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.05,
+        "value": 0.0
+      },
+      "replay_semantic_match_rate": {
+        "operator": ">=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "replay_status_match_rate": {
+        "operator": ">=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.8,
+        "value": 1.0
+      },
+      "schema_valid_rate": {
+        "operator": ">=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.95,
+        "value": 1.0
+      },
+      "unsupported_assertion_rate": {
+        "operator": "<=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.05,
+        "value": 0.0
+      },
+      "validator_acceptance_rate": {
+        "operator": ">=",
+        "passed": true,
+        "status": "PASS",
+        "threshold": 0.95,
+        "value": 1.0
+      }
+    },
+    "human_review_required": true,
+    "predefined_gates": {
+      "max_missing_support_rate": 0.05,
+      "max_provider_error_rate": 0.05,
+      "max_unsupported_assertion_rate": 0.05,
+      "min_replay_semantic_match_rate": 0.8,
+      "min_replay_status_match_rate": 0.8,
+      "min_schema_valid_rate": 0.95,
+      "min_validator_acceptance_rate": 0.95
+    },
+    "verdict": "DRY_RUN_PASS_REVIEW_REQUIRED"
+  },
+  "mandatory_stop": "HUMAN_REVIEW_BEFORE_ANY_FULL_CORPUS_RUN",
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "metrics": {
+    "abstention_audit_flag_counts": {
+      "ABSTENTION_EXPECTED_SURFACE": 97,
+      "NONE": 3
+    },
+    "abstention_reason_counts": {
+      "LISTING_ONLY": 44,
+      "METRIC_ONLY": 39,
+      "PROMOTIONAL": 14
+    },
+    "by_source_family": {
+      "COMMUNITY_CONVERSATION": {
+        "ERROR": 0,
+        "NO_PROPOSAL": 19,
+        "PROPOSAL": 3,
+        "VALID_SHADOW_PROPOSAL": 3,
+        "total": 22
+      },
+      "MARKETPLACE_COMMERCE": {
+        "ERROR": 0,
+        "NO_PROPOSAL": 39,
+        "PROPOSAL": 0,
+        "VALID_SHADOW_PROPOSAL": 0,
+        "total": 39
+      },
+      "SEARCH_TREND": {
+        "ERROR": 0,
+        "NO_PROPOSAL": 39,
+        "PROPOSAL": 0,
+        "VALID_SHADOW_PROPOSAL": 0,
+        "total": 39
+      }
+    },
+    "content_quality_counts": {
+      "CONVERSATIONAL": 3,
+      "LISTING_ONLY": 39,
+      "METRIC_ONLY": 39,
+      "PROMOTIONAL": 19
+    },
+    "invalid_schema_count": 0,
+    "missing_support_count": 0,
+    "missing_support_rate": 0.0,
+    "no_proposal_count": 97,
+    "no_proposal_rate": 0.97,
+    "proposal_count": 3,
+    "proposal_grounding_audit_counts": {
+      "NOT_APPLICABLE": 97,
+      "PASS": 1,
+      "REVIEW": 2
+    },
+    "proposal_rate": 0.03,
+    "provider_error_count": 0,
+    "provider_error_rate": 0.0,
+    "schema_valid_count": 100,
+    "schema_valid_rate": 1.0,
+    "total_primary_requests": 100,
+    "unsupported_assertion_count": 0,
+    "unsupported_assertion_rate": 0.0,
+    "valid_shadow_proposal_count": 3,
+    "validator_acceptance_rate": 1.0
+  },
+  "model_name": "gpt-5.6-luna",
+  "model_version": "API_RESPONSE_MODEL",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "plan_sha256": "d6fa02e8488099817e793c9a1b4ad51cd9ac50579823c79e0dd0d94aff67ded9",
+  "primary_requests": 100,
+  "profile_sha256": "9d882e47f4a17385eccf4a53861f01cf95591a0703433e2c8e524b52d356dd63",
+  "protocol_version": "SEMANTIC_PROVIDER_BATCH100_V1",
+  "provider_name": "OPENAI_RESPONSES",
+  "provider_requests": 110,
+  "records_file": "records.json",
+  "replay_pairs_file": "replay_pairs.json",
+  "replay_requests": 10,
+  "replay_stability": {
+    "replay_semantic_match_rate": 1.0,
+    "replay_status_match_rate": 1.0,
+    "semantic_match_count": 10,
+    "status_match_count": 10,
+    "total_replay_requests": 10
+  },
+  "run_id": "20260914T005604Z_441",
+  "schema_version": 1,
+  "status": "DRY_RUN_PASS_REVIEW_REQUIRED"
+}

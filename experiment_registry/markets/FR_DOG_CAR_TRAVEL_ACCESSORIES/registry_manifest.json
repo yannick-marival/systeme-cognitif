@@ -1,0 +1,20 @@
+{
+  "admission_rule": "TEST_READY_DOSSIER_COMPLETE_ONLY",
+  "candidate_count": 0,
+  "commercial_action_performed": false,
+  "commercial_protocol_id": "LOW_COST_INTEREST_TEST_V2",
+  "creates_candidate": false,
+  "creates_experiment": false,
+  "execution_authority": "EXTERNAL_EXPLICIT_ONLY",
+  "execution_authorized": false,
+  "experiment_count": 0,
+  "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+  "market_profile_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES_PROFILE",
+  "market_profile_sha256": "64e66c1040be879e806a437d1dc50d9f7a34897ccabe0d260279d607452c904c",
+  "market_profile_version": "1.0.0",
+  "registry_id": "trreg_df28c4b614aef6394ff42b24",
+  "required_reliability_status": "PASS",
+  "runtime_registry_path": "experiment_registry/runtime/FR_DOG_CAR_TRAVEL_ACCESSORIES/experiments.jsonl",
+  "schema_version": 1,
+  "state": "READY_EMPTY"
+}

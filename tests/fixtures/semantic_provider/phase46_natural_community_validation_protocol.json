@@ -1,0 +1,126 @@
+{
+  "data_requirements": {
+    "collection_plan_must_be_frozen_before_collection": true,
+    "enrichment_allowed_only_if_primary_gold_positive_count_below": 20,
+    "enrichment_max_additional_records": 60,
+    "enrichment_reported_separately": true,
+    "exact_duplicate_removal": true,
+    "exact_platform_set_must_be_frozen_before_collection": true,
+    "maximum_fraction_from_single_platform": 0.5,
+    "maximum_provider_records": 180,
+    "minimum_independent_platforms": 3,
+    "must_be_collected_after_protocol_freeze": true,
+    "must_be_natural_user_generated_text": true,
+    "near_duplicate_token_jaccard_threshold": 0.9,
+    "normalized_duplicate_removal": true,
+    "previous_benchmark_text_excluded": true,
+    "previous_provider_evaluated_text_excluded": true,
+    "primary_sample_is_prevalence_preserving": true,
+    "primary_sample_size": 120,
+    "primary_sampling": "deterministic SHA256 ordering from the complete eligible pool; no model score, semantic score, or demand keyword may influence primary selection",
+    "query_plan_must_be_frozen_before_collection": true,
+    "raw_text_preserved": true,
+    "typos_slang_emoji_preserved": true
+  },
+  "diagnostics": [
+    "metrics_by_platform",
+    "metrics_by_language",
+    "metrics_by_text_length_bucket",
+    "third_party_attribution_false_positives",
+    "informational_question_false_positives",
+    "pain_without_desired_outcome_false_positives",
+    "capability_question_false_negatives",
+    "offset_normalization_count",
+    "signal_type_distribution",
+    "abstention_reason_distribution",
+    "human_gold_confidence_distribution"
+  ],
+  "eligibility": {
+    "exclude": [
+      "synthetic or model-generated text",
+      "provider outputs or benchmark fixtures",
+      "empty or non-text records",
+      "records whose visible text is solely an automatically generated system message",
+      "records already evaluated by the Stage-A provider in earlier phases"
+    ],
+    "include": [
+      "natural authored community posts/comments/issues/discussions supported by frozen collection plan",
+      "questions, complaints, requests, recommendations, descriptions, advice, promotions, listings, and noise if naturally sampled"
+    ],
+    "maximum_text_characters": 2000,
+    "minimum_text_characters": 8
+  },
+  "frozen_live_adapter_sha256": "db0e4e987ecf35113fc16bc076b6521eca53ade7a2b7c3015793f75bd882d58c",
+  "frozen_stage_a_payload_sha256": "456b5d1fea22176ee33ad91583e2f6563bef4591ea0663fc25b2fb4a534ea4c1",
+  "full_corpus_execution_allowed": false,
+  "gold_protocol": {
+    "abstention_reason_is_not_gold_scored": true,
+    "allowed_confidence": [
+      "HIGH",
+      "MEDIUM",
+      "LOW"
+    ],
+    "allowed_gold_decisions": [
+      "PROPOSAL",
+      "NO_PROPOSAL"
+    ],
+    "attribution_rule": "PROPOSAL only when explicit demand belongs to the current source author/speaker; third-party-only or reported demand is NO_PROPOSAL",
+    "explicit_demand_rule": "Direct request, active search, explicit preference/capability/availability/compatibility request, or unresolved author-owned problem coupled to a desired outcome/search. Mere pain, advice, facts, listings, promotion, metrics, or informational questions are NO_PROPOSAL.",
+    "gold_fields": [
+      "gold_decision",
+      "gold_rationale",
+      "gold_confidence",
+      "annotation_flags"
+    ],
+    "gold_must_be_frozen_before_provider_execution": true,
+    "low_confidence_cases_must_be_adjudicated_before_gold_freeze": true,
+    "provider_output_hidden_during_annotation": true,
+    "signal_subtype_is_not_gold_scored": true
+  },
+  "mandatory_stop": "AUDIT_REPO_COLLECTION_CAPABILITIES_BEFORE_ANY_NATURAL_DATA_COLLECTION",
+  "phase_sequence": [
+    "4.6-A_PROTOCOL_FREEZE",
+    "4.6-B_COLLECTION_CAPABILITY_AND_QUERY_PLAN_FREEZE",
+    "4.6-C_NATURAL_CORPUS_COLLECTION_AND_HASH_FREEZE",
+    "4.6-D_BLINDED_HUMAN_GOLD_AND_GOLD_FREEZE",
+    "4.6-E_LIVE_PROVIDER_EVALUATION",
+    "4.6-F_POST_VERDICT_HUMAN_ERROR_ANALYSIS"
+  ],
+  "post_verdict_review_sha256": "92f18bc5c5d4f85de250e287ba64a4d86fbc8319f66e29f9cebeacaf89ae2775",
+  "preregistered_verdict": {
+    "fail_does_not_authorize_retuning_on_same_evaluation_set": true,
+    "if_inconclusive": "execute only the preregistered enrichment path after its corpus and gold labels are frozen; do not alter the Stage-A prompt",
+    "pass_requires": {
+      "accuracy_min": 0.9,
+      "critical_third_party_attribution_false_positives_max": 1,
+      "precision_min": 0.9,
+      "provider_error_count": 0,
+      "recall_min": 0.85,
+      "source_binding_rate": 1.0,
+      "specificity_min": 0.9
+    },
+    "post_verdict_human_error_analysis_required": true,
+    "primary_recall_is_inconclusive_if_gold_positive_count_below": 20
+  },
+  "primary_metrics": [
+    "precision",
+    "recall",
+    "specificity",
+    "accuracy",
+    "tp",
+    "fn",
+    "tn",
+    "fp",
+    "provider_error_count",
+    "source_binding_rate"
+  ],
+  "prompt_change_after_protocol_freeze_allowed": false,
+  "protocol_version": "PHASE4_6_NATURAL_COMMUNITY_VALIDATION_V1",
+  "provider_execution_before_gold_freeze_allowed": false,
+  "purpose": "Test the frozen Stage-A explicit-demand classifier on prospectively collected natural community text, without prompt retuning or ontology coupling.",
+  "scientific_role": "PROSPECTIVE_NATURAL_DATA_VALIDATION",
+  "scope": "STAGE_A_EXPLICIT_DEMAND_BOUNDARY_ONLY",
+  "stage_b_ontology_mapping_in_scope": false,
+  "synthetic_holdout_manifest_sha256": "ae0ac4fd15003bc19657eebb3561aba4eca47e391e44bf7ef2414c2b69e3715b",
+  "synthetic_holdout_records_sha256": "fe1636ac97095723aa544fc21d89e6991dac6943b52a6e805c442c1200f4a007"
+}

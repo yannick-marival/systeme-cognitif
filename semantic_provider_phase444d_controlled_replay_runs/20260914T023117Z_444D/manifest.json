@@ -1,0 +1,81 @@
+{
+  "adapter_version": "PHASE4_4_4_C_STAGE_A_LIVE_ADAPTER_V1",
+  "authority": {
+    "automatic_promotion": false,
+    "decision_creation": false,
+    "evidence_creation": false,
+    "kernel_mutation": false,
+    "opportunity_creation": false,
+    "shadow_only": true
+  },
+  "budget_ledger": {
+    "currency": "USD",
+    "estimated_cost": 0.015467799999999999,
+    "input_characters": 34930,
+    "limits": {
+      "currency": "USD",
+      "max_estimated_cost": 0.04,
+      "max_input_characters": 350000,
+      "max_output_characters": 180000,
+      "max_requests": 58,
+      "max_total_tokens": 120000
+    },
+    "output_characters": 22669,
+    "requests": 58,
+    "total_tokens": 50159
+  },
+  "credential_access": "PROCESS_ENVIRONMENT_ONLY",
+  "gate": {
+    "all_checks_pass": false,
+    "checks": {
+      "all_28_expected_positive_spans_source_bound": true,
+      "all_58_decisions_match": false,
+      "all_defined_abstention_reason_controls_match": false,
+      "fn_0": true,
+      "fp_0": false,
+      "provider_error_count_zero": true,
+      "tn_30": false,
+      "tp_28": true
+    }
+  },
+  "generalization_claim_allowed": false,
+  "mandatory_stop": "HUMAN_REVIEW_BEFORE_FRESH_HOLDOUT",
+  "metrics": {
+    "abstention_reason_match_count": 8,
+    "by_suite": {
+      "PHASE442": {
+        "decision_matches": 22,
+        "total": 22
+      },
+      "PHASE443": {
+        "decision_matches": 35,
+        "total": 36
+      }
+    },
+    "decision_accuracy": 0.9827586206896551,
+    "decision_match_count": 57,
+    "defined_abstention_reason_controls": 15,
+    "fn": 0,
+    "fp": 1,
+    "normalization_count": 27,
+    "positive_source_bound_count": 28,
+    "positive_source_bound_rate": 1.0,
+    "precision": 0.9655172413793104,
+    "provider_error_count": 0,
+    "recall": 1.0,
+    "specificity": 0.9666666666666667,
+    "tn": 29,
+    "total_cases": 58,
+    "tp": 28
+  },
+  "model": "gpt-5.6-luna",
+  "network_access": "EXPLICIT_PROVIDER_ONLY",
+  "phase442_sha256": "16a2d90fc93d8c9f9023481e758493a5e6a5aa20dc1fe3d13b9e706dd3d2e391",
+  "phase443_sha256": "4f331539fa876e95e5c153d6194aab6b5b8de59dcf9cd0f39f873c3fa1ce0ba9",
+  "protocol": "PHASE4_4_4_D_CONTROLLED_STAGE_A_REPLAY_V1",
+  "provider_requests": 58,
+  "run_id": "20260914T023117Z_444D",
+  "schema_version": 1,
+  "scientific_role": "CONTROLLED_REPLAY_NOT_HOLDOUT",
+  "status": "CONTROLLED_REPLAY_FAIL_REVIEW_REQUIRED"
+}

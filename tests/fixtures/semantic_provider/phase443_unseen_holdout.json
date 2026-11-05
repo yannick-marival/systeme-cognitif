@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case_id": "H443_SAAS_01_POS",
+      "domain": "SAAS_INVOICING",
+      "expected_decision": "PROPOSAL",
+      "text": "Il me faudrait un export CSV des factures, sans passer par le PDF."
+    },
+    {
+      "case_id": "H443_SAAS_02_POS",
+      "domain": "SAAS_INVOICING",
+      "expected_decision": "PROPOSAL",
+      "text": "Peut-on déclencher automatiquement un rappel quand une facture dépasse trente jours ?"
+    },
+    {
+      "case_id": "H443_SAAS_03_NEG",
+      "domain": "SAAS_INVOICING",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Pour faire un rapprochement propre, il faut exporter les factures en CSV."
+    },
+    {
+      "case_id": "H443_SAAS_04_NEG",
+      "domain": "SAAS_INVOICING",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Le logiciel exporte déjà les factures en PDF."
+    },
+    {
+      "case_id": "H443_HOTEL_01_POS",
+      "domain": "HOTEL_ACCESSIBILITY",
+      "expected_decision": "PROPOSAL",
+      "text": "Est-ce que vous avez des chambres avec douche sans marche et barres d'appui ?"
+    },
+    {
+      "case_id": "H443_HOTEL_02_POS",
+      "domain": "HOTEL_ACCESSIBILITY",
+      "expected_decision": "PROPOSAL",
+      "text": "La baignoire m'empêche d'utiliser cette chambre ; il me faut une douche de plain-pied."
+    },
+    {
+      "case_id": "H443_HOTEL_03_NEG",
+      "domain": "HOTEL_ACCESSIBILITY",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Les chambres accessibles ont souvent des barres d'appui."
+    },
+    {
+      "case_id": "H443_HOTEL_04_NEG",
+      "domain": "HOTEL_ACCESSIBILITY",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Pourquoi les hôtels utilisent-ils encore des baignoires ?"
+    },
+    {
+      "case_id": "H443_COFFEE_01_POS",
+      "domain": "COFFEE_APPLIANCE",
+      "expected_decision": "PROPOSAL",
+      "text": "Je voudrais que la machine démarre avant mon réveil et garde le café chaud."
+    },
+    {
+      "case_id": "H443_COFFEE_02_POS",
+      "domain": "COFFEE_APPLIANCE",
+      "expected_decision": "PROPOSAL",
+      "text": "Existe-t-il un modèle qui mémorise deux profils de réglage ?"
+    },
+    {
+      "case_id": "H443_COFFEE_03_NEG",
+      "domain": "COFFEE_APPLIANCE",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Une prise programmable peut allumer la machine le matin."
+    },
+    {
+      "case_id": "H443_COFFEE_04_NEG",
+      "domain": "COFFEE_APPLIANCE",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Il faut détartrer la machine tous les deux mois."
+    },
+    {
+      "case_id": "H443_PHONE_01_POS",
+      "domain": "SMARTPHONE",
+      "expected_decision": "PROPOSAL",
+      "text": "Je veux un petit téléphone qui tienne deux jours sans recharge."
+    },
+    {
+      "case_id": "H443_PHONE_02_POS",
+      "domain": "SMARTPHONE",
+      "expected_decision": "PROPOSAL",
+      "text": "Ma batterie tombe à vingt pour cent avant la fin de journée ; je regarde les modèles plus endurants."
+    },
+    {
+      "case_id": "H443_PHONE_03_NEG",
+      "domain": "SMARTPHONE",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Les petits téléphones ont généralement une batterie plus petite."
+    },
+    {
+      "case_id": "H443_PHONE_04_NEG",
+      "domain": "SMARTPHONE",
+      "expected_abstention_reason": "METRIC_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "SEARCH_TREND",
+      "text": "2026-09-01,84,91,87,89"
+    },
+    {
+      "case_id": "H443_WORK_01_POS",
+      "domain": "TEAM_WORKFLOW",
+      "expected_decision": "PROPOSAL",
+      "text": "On ressaisit les commandes dans deux outils ; il nous faudrait une synchronisation automatique."
+    },
+    {
+      "case_id": "H443_WORK_02_POS",
+      "domain": "TEAM_WORKFLOW",
+      "expected_decision": "PROPOSAL",
+      "text": "Est-ce qu'on peut attribuer automatiquement les tickets selon le client ?"
+    },
+    {
+      "case_id": "H443_WORK_03_NEG",
+      "domain": "TEAM_WORKFLOW",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Notre manager dit qu'il faut synchroniser les deux outils."
+    },
+    {
+      "case_id": "H443_WORK_04_NEG",
+      "domain": "TEAM_WORKFLOW",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Julie voudrait une vue calendrier pour ses tâches."
+    },
+    {
+      "case_id": "H443_BIKE_01_POS",
+      "domain": "BICYCLE_ACCESSORIES",
+      "expected_decision": "PROPOSAL",
+      "text": "Je voudrais fixer une sacoche sans retirer le siège enfant."
+    },
+    {
+      "case_id": "H443_BIKE_02_POS",
+      "domain": "BICYCLE_ACCESSORIES",
+      "expected_decision": "PROPOSAL",
+      "text": "Y a-t-il un antivol qui se verrouille sans clé mais fonctionne hors ligne ?"
+    },
+    {
+      "case_id": "H443_BIKE_03_NEG",
+      "domain": "BICYCLE_ACCESSORIES",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Cette sacoche se clipse sur le porte-bagages."
+    },
+    {
+      "case_id": "H443_BIKE_04_NEG",
+      "domain": "BICYCLE_ACCESSORIES",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Pour éviter le vol, il faut attacher le cadre et la roue."
+    },
+    {
+      "case_id": "H443_MEDIA_01_POS",
+      "domain": "STREAMING_MEDIA",
+      "expected_decision": "PROPOSAL",
+      "text": "Je veux pouvoir regarder mes épisodes dans le train sans connexion."
+    },
+    {
+      "case_id": "H443_MEDIA_02_POS",
+      "domain": "STREAMING_MEDIA",
+      "expected_decision": "PROPOSAL",
+      "text": "Peut-on conserver les sous-titres lorsqu'on télécharge un épisode ?"
+    },
+    {
+      "case_id": "H443_MEDIA_03_NEG",
+      "domain": "STREAMING_MEDIA",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Le mode hors ligne télécharge les épisodes sur l'appareil."
+    },
+    {
+      "case_id": "H443_MEDIA_04_NEG",
+      "domain": "STREAMING_MEDIA",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Pourquoi certains épisodes expirent-ils après téléchargement ?"
+    },
+    {
+      "case_id": "H443_HOME_01_POS",
+      "domain": "SMART_HOME",
+      "expected_decision": "PROPOSAL",
+      "text": "Il me faudrait une alerte si le congélateur dépasse moins quinze degrés."
+    },
+    {
+      "case_id": "H443_HOME_02_POS",
+      "domain": "SMART_HOME",
+      "expected_decision": "PROPOSAL",
+      "text": "Est-ce possible d'éteindre le chauffage automatiquement quand une fenêtre reste ouverte ?"
+    },
+    {
+      "case_id": "H443_HOME_03_NEG",
+      "domain": "SMART_HOME",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Un capteur de température permet de surveiller le congélateur."
+    },
+    {
+      "case_id": "H443_HOME_04_NEG",
+      "domain": "SMART_HOME",
+      "expected_decision": "NO_PROPOSAL",
+      "text": "Il faut couper le chauffage lorsqu'on aère."
+    },
+    {
+      "case_id": "H443_SHIP_01_POS",
+      "domain": "ECOMMERCE_SHIPPING",
+      "expected_decision": "PROPOSAL",
+      "text": "Je veux pouvoir choisir un point relais après avoir passé la commande."
+    },
+    {
+      "case_id": "H443_SHIP_02_POS",
+      "domain": "ECOMMERCE_SHIPPING",
+      "expected_decision": "PROPOSAL",
+      "text": "Est-ce qu'on peut répartir une même commande sur deux adresses de livraison ?"
+    },
+    {
+      "case_id": "H443_SHIP_03_NEG",
+      "domain": "ECOMMERCE_SHIPPING",
+      "expected_abstention_reason": "LISTING_ONLY",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "MARKETPLACE_COMMERCE",
+      "text": "Sac isotherme 24 L, fermeture zippée, livraison gratuite, neuf."
+    },
+    {
+      "case_id": "H443_SHIP_04_NEG",
+      "domain": "ECOMMERCE_SHIPPING",
+      "expected_abstention_reason": "PROMOTIONAL",
+      "expected_decision": "NO_PROPOSAL",
+      "source_type": "COMMUNITY_CONVERSATION",
+      "text": "Découvrez notre guide complet des meilleures options de livraison : https://example.com/guide"
+    }
+  ],
+  "counts": {
+    "domains": 9,
+    "no_proposal": 18,
+    "proposal": 18,
+    "total": 36
+  },
+  "created_after_provider_hardening": true,
+  "historical_artifacts_mutation": false,
+  "must_be_frozen_before_provider_execution": true,
+  "prompt_modification_after_freeze_allowed": false,
+  "purpose": "Generalization test for explicit-demand boundary after Phase 4.4.2 hardening.",
+  "scoring_policy": {
+    "decision_boundary_primary": true,
+    "human_review_required_after_run": true,
+    "signal_subtype_gate": false,
+    "span_gate_after_unique_verbatim_canonicalization": true,
+    "specific_surface_reason_controls": [
+      "H443_PHONE_04_NEG",
+      "H443_SHIP_03_NEG",
+      "H443_SHIP_04_NEG"
+    ]
+  },
+  "suite_version": "PHASE4_4_3_UNSEEN_HOLDOUT_V1"
+}

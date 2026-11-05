@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "oevt_a",
+      "kind": "demand_signals",
+      "record": {
+        "id": "dms_a"
+      }
+    },
+    {
+      "id": "oevt_c",
+      "kind": "demand_signals",
+      "record": {
+        "id": "dms_c"
+      }
+    }
+  ]
+}

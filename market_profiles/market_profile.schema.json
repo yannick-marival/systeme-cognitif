@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Systeme Cognitif Declarative Market Profile",
+  "type": "object",
+  "required": ["schema_version", "identity", "seed_topics", "source_families", "community", "compositional", "marketplace", "governance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "identity": {
+      "type": "object",
+      "required": ["profile_id", "profile_version", "market_id", "territory", "geo", "language"],
+      "additionalProperties": false
+    },
+    "seed_topics": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "source_families": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {"enum": ["SEARCH_TREND", "MARKETPLACE_COMMERCE", "COMMUNITY_CONVERSATION"]}
+    },
+    "community": {"type": "object"},
+    "compositional": {"type": "object"},
+    "marketplace": {
+      "type": "object",
+      "required": ["temporal_mode"],
+      "properties": {"temporal_mode": {"const": "CROSS_SECTIONAL_ONLY"}}
+    },
+    "governance": {"type": "object"}
+  }
+}

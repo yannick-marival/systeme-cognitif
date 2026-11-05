@@ -1,0 +1,5462 @@
+[
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2122,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2071af83e9f87886c8651bb130263e80f309f14305855073875335e6a42e56e6",
+      "request_id": "semreq_a42b449f4ad9019c372b2222",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_a42b449f4ad9019c372b2222",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "e6b5bc911c7542a84b6f0b3ea4ca28f6b260273676bc889c59bed96f3feaaee5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1687,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "c9b153e6a98e7eefa6fa5f73b2d54cc3e0adb6f5b9f092e0343915a522689ac5",
+      "request_id": "semreq_ba926c18da8b1827b1d1c93f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_ba926c18da8b1827b1d1c93f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metrics, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2030,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "ee29d715f25533765c9939760790a0662eda68d9b0d3f49be7cb35e29ca882e6",
+      "request_id": "semreq_23b06867c9945eb401bae1c5",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_23b06867c9945eb401bae1c5",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1465,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "72a6d94d99ae50494e56828bbdaf96ce963f027fecc7d648f9841c0c5fe4c3fc",
+      "request_id": "semreq_34b3f209cb48866c5657623e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_34b3f209cb48866c5657623e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "583beadea453d595fde58a76016feaadf380a7462119fd954aa755a6fc379441",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields; it expresses no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1880,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "00412074490181830ba9b463fee8c064d6fe88c51379a790a7c750468c79b532",
+      "request_id": "semreq_19e0dc9b54b9942e4f0a30f8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002742,
+        "input_tokens": 1035,
+        "output_tokens": 56,
+        "total_tokens": 1091
+      }
+    },
+    "request_id": "semreq_19e0dc9b54b9942e4f0a30f8",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-11-23",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "eeb1aed5c68d9baa13356813ce0e915b4e0b9edd40022460153ded0c44f4924d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1523,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "efbca3847ffb324ef290e0477234471ea8f89e33a33a413b7072089195612609",
+      "request_id": "semreq_396f7ecddc330ca99e4ce7af",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_396f7ecddc330ca99e4ce7af",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-06-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2340,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1127e28d2ecdfeeb2945a1cc06c6d364dfc9b0babc09627a3abc279b0cb7ae00",
+      "request_id": "semreq_9d7f91e0714cdfa587c696b0",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_9d7f91e0714cdfa587c696b0",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1719,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "3e678f96d26177481d8a488fa24060313113da88ff1f3adce400cfbbbfea5886",
+      "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "549754ba04b0cd0733da090d5b9bcdcd87f983b511c36deab520b6030d08cbac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1215,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "5ff452f147074f22b257056f33c0daf6ae763e7f04e32360f64147fa3f2c73a4",
+      "request_id": "semreq_5c3d386109c3149dec08732f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_5c3d386109c3149dec08732f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-02-15",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1484,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "14c6e4cdf60626476906080379c479c4536eac8f484c844961206375a5bbf2f4",
+      "request_id": "semreq_9879a5c4ce6fb68434956a28",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_9879a5c4ce6fb68434956a28",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "862c92b1ffbf16b25b2d54360d1b5e883bf0d67c5ef2645ca3748ba12c0fecce",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2540,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "274e8d212fd138f0464a296234d7dc3c06f144059b9b9c5e06e53cc17ace59dc",
+      "request_id": "semreq_0dccee62aec43ff7072ed59c",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000415,
+        "input_tokens": 1733,
+        "output_tokens": 57,
+        "total_tokens": 1790
+      }
+    },
+    "request_id": "semreq_0dccee62aec43ff7072ed59c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|137689035694|435718609626",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2082,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "f267c04cf5044fec2a5ef7d44724959b1dcc9a76eff95dfb8c0a0b60cf79255e",
+      "request_id": "semreq_1019564d785ec23f77b93599",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004342,
+        "input_tokens": 1829,
+        "output_tokens": 57,
+        "total_tokens": 1886
+      }
+    },
+    "request_id": "semreq_1019564d785ec23f77b93599",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|237056798375|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0eb29ac19ea43026e9396c41535813588132cf77d3f3dc7901e80620d9d4925e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains a marketplace product listing with a title, price, category, and buying option, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2004,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "e77b2cd0e421c68fc6d6a2a249130c79c5fc799eaca805d39dc31139c86fdefb",
+      "request_id": "semreq_489a95fc55e4d99248d28c2c",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00040320000000000004,
+        "input_tokens": 1632,
+        "output_tokens": 64,
+        "total_tokens": 1696
+      }
+    },
+    "request_id": "semreq_489a95fc55e4d99248d28c2c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227312220017|526518853676",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "67249ee3ee17eb6c17b0960436efcac77eda03984a18f9e7f56ed3bfe69a3901",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains a marketplace product listing and title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1982,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a007c7f96334a8269049e0344a739fd6d8c12634d822e65c3eea8a2d583d429e",
+      "request_id": "semreq_bfd58c0587280df4b17c3853",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00039900000000000005,
+        "input_tokens": 1659,
+        "output_tokens": 56,
+        "total_tokens": 1715
+      }
+    },
+    "request_id": "semreq_bfd58c0587280df4b17c3853",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|293099731554|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1591,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "3bdffc5061cd36bef68efac3e4a4cf4ffe927ed711e1419c2acd9000192a769e",
+      "request_id": "semreq_af0b05cc282d0bad01faa07e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004402,
+        "input_tokens": 1859,
+        "output_tokens": 57,
+        "total_tokens": 1916
+      }
+    },
+    "request_id": "semreq_af0b05cc282d0bad01faa07e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|318555310453|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "d58679cc92a7834e1f8522c2b3c506c4baf9bc32a44eb967d67da55fa1888692",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1596,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2382c7955896759f0691962022c05fdc5b9de0f9bbb96c7a053a38fe0afe281d",
+      "request_id": "semreq_cee1e883258d80950b630e8e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004014,
+        "input_tokens": 1665,
+        "output_tokens": 57,
+        "total_tokens": 1722
+      }
+    },
+    "request_id": "semreq_cee1e883258d80950b630e8e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|327180587780|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9eab4826dae88a8f088d904d4cced2cfe59eff5062981685151459e093eba6cd",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2753,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "30f7c9a18370dc4755a4b12de95781ea5aeb9b6756ff2c0b7b91450457a30547",
+      "request_id": "semreq_1d2ed11be223aa061d2bb44f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00043180000000000003,
+        "input_tokens": 1817,
+        "output_tokens": 57,
+        "total_tokens": 1874
+      }
+    },
+    "request_id": "semreq_1d2ed11be223aa061d2bb44f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|188730909111|696041956945",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0a78bb0fb4cd072d86072c32bf7828f14492784320c65da9d62b2d4d9724ac84",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit demand statement from a user.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1843,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "24737e9a5dda2814325236b498c9a1e6263618c7de098b74dfb6dc1faca24865",
+      "request_id": "semreq_b83795f1ad79a218ead621b8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00040280000000000003,
+        "input_tokens": 1666,
+        "output_tokens": 58,
+        "total_tokens": 1724
+      }
+    },
+    "request_id": "semreq_b83795f1ad79a218ead621b8",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|297987411535|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "55c39f0f169dd02ec4a6f9c1327660a17d435cfb73a0b381bd7503db377cfbd9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit customer demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2441,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "6e58c7282b7031d181c1b50e09100925b1ceac8d3a60b5febad84b3f5b5e1194",
+      "request_id": "semreq_423fdf41ac5a02ed7f0362e3",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004386,
+        "input_tokens": 1851,
+        "output_tokens": 57,
+        "total_tokens": 1908
+      }
+    },
+    "request_id": "semreq_423fdf41ac5a02ed7f0362e3",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|127338905980|429052738145",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "54521ffe2ed6fe4c8ddb89b18dc64f5f2856c2fc0b1051ee417ae8ef97406e37",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a marketplace product listing containing catalog, pricing, seller, shipping, and title information, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2390,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "62d1e101ad093ec4fa84c255188d247253749653dddfc71818bbb33e0fb50592",
+      "request_id": "semreq_a739e0fbca941524ee4193cc",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00042560000000000005,
+        "input_tokens": 1732,
+        "output_tokens": 66,
+        "total_tokens": 1798
+      }
+    },
+    "request_id": "semreq_a739e0fbca941524ee4193cc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227445737687|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "904a44155cf2b185d38c262e78e23d741a8b8b7016b6e7a7a40d1cfb4d1d0c84",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional link inviting readers to consult a guide, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1786,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "bb0407b7a654cd45496b846cf98cc9be8affb7c48799b1ae77f3f2d027fcb5b4",
+      "request_id": "semreq_ab8b8c36ee571d7e39141b32",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000283,
+        "input_tokens": 1073,
+        "output_tokens": 57,
+        "total_tokens": 1130
+      }
+    },
+    "request_id": "semreq_ab8b8c36ee571d7e39141b32",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugzpcvm5xrFygc3gRYN4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "f5733e6a507a7448b4146e9bd6e76b2196c9819e39c26b8fd56d9ce1851d00d8",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains ranked product listings, links, and an affiliate disclosure, but no explicit user demand.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1723,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "b74270dc767ba9bb4ad76fa0a2cf326beb963a84753c6c00826f05d445b85e77",
+      "request_id": "semreq_eba8638de39177817409cbf8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002918,
+        "input_tokens": 1111,
+        "output_tokens": 58,
+        "total_tokens": 1169
+      }
+    },
+    "request_id": "semreq_eba8638de39177817409cbf8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzFMF5yqzA3XKn1DH14AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "NONE",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "0db8551e0444d50f60b744a77d1440384df238cb5f00fb112ee943c5f2053323",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "REVIEW",
+      "unchecked_terms": [],
+      "unsupported_components": [
+        "CAR",
+        "SIDE_DOOR"
+      ],
+      "unsupported_relations": [
+        "THROUGH_SIDE_DOOR"
+      ]
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2374,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": {
+        "diagnostic_confidence": 0.97,
+        "exact_source_span": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?",
+        "exact_source_span_end": 78,
+        "exact_source_span_start": 11,
+        "language": "fr",
+        "proposed_components": [
+          "CAR",
+          "SIDE_DOOR"
+        ],
+        "proposed_relations": [
+          "THROUGH_SIDE_DOOR"
+        ],
+        "proposed_signal_type": "FEATURE_REQUEST",
+        "semantic_rationale": "The observation explicitly asks whether the rear windows can be opened despite attachments at that level, indicating a request for compatibility with opening the vehicle's rear side windows/doors."
+      },
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "3d2241141e585574c637e2af9d6746e6e9866a0e1052e244cde45b2bdddd40d7",
+      "request_id": "semreq_04d70707a268efae27091729",
+      "schema_version": "1.0.0",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003886,
+        "input_tokens": 1037,
+        "output_tokens": 151,
+        "total_tokens": 1188
+      }
+    },
+    "request_id": "semreq_04d70707a268efae27091729",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxkhV_xf1j1pY_vVox4AaABAg",
+    "validated_proposal": {
+      "diagnostic_confidence": 0.97,
+      "exact_source_span": "Peut-on ouvrir les vitres arrières malgré les attaches à leur niveau ?",
+      "exact_source_span_end": 80,
+      "exact_source_span_start": 10,
+      "language": "fr",
+      "proposed_components": [
+        "CAR",
+        "SIDE_DOOR"
+      ],
+      "proposed_relations": [
+        "THROUGH_SIDE_DOOR"
+      ],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The observation explicitly asks whether the rear windows can be opened despite attachments at that level, indicating a request for compatibility with opening the vehicle's rear side windows/doors."
+    },
+    "validation_failures": [],
+    "validation_status": "VALID_SHADOW_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "d30adf5ad60abd9ceeb4c53dfa0c0aa4670f0b45cb8c07328190a9f497118365",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a detailed review via a URL; it contains no explicit demand or request.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2069,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "117b8cc1d004305a4b895bf56cc3cf6d4ae3d52bda5449745538c42c18ac80ef",
+      "request_id": "semreq_5eb38c46e3cfbd55bcb5f4ca",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002858,
+        "input_tokens": 1063,
+        "output_tokens": 61,
+        "total_tokens": 1124
+      }
+    },
+    "request_id": "semreq_5eb38c46e3cfbd55bcb5f4ca",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzpISAuJUsgE7wSEVd4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c3756537be5b87b89db2d112dc76f8546352c7021511beb2293ebbaa8b3444f8",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a complete review via a URL, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1933,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "d9994c9c12c4f1f96c21f5ef0b9a26936bd49fa31d4721f1f7adb1152aa7403b",
+      "request_id": "semreq_dcbf9a21973363ca98ef41da",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000285,
+        "input_tokens": 1071,
+        "output_tokens": 59,
+        "total_tokens": 1130
+      }
+    },
+    "request_id": "semreq_dcbf9a21973363ca98ef41da",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "40ee9aff248e8e66bfcf6a140f6989992d092344e1939f57fb2f6f993550e89e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to consult a guide; it does not express an explicit user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1586,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "85a9bd26aaa0baafdeff2a523fb41f82e8929816f41750e92f7f91c8b734eb88",
+      "request_id": "semreq_f81009cefd06aab5cff8ec5b",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00028460000000000003,
+        "input_tokens": 1075,
+        "output_tokens": 58,
+        "total_tokens": 1133
+      }
+    },
+    "request_id": "semreq_f81009cefd06aab5cff8ec5b",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugz256dvGHjcEHDAJvV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "NONE",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "3040224ecead16d4d4c57fdfafc2997572f65e588ec7088f4555acaabc052963",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "PASS",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2248,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": {
+        "diagnostic_confidence": 0.98,
+        "exact_source_span": "Et le chat il y a quelque chose de prévu ?",
+        "exact_source_span_end": 44,
+        "exact_source_span_start": 0,
+        "language": "fr",
+        "proposed_components": [],
+        "proposed_relations": [],
+        "proposed_signal_type": "FEATURE_REQUEST",
+        "semantic_rationale": "The speaker explicitly asks whether something is planned for cats, expressing a request for a cat-related provision or feature."
+      },
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "095c96f26c498f73f4fa9b004db031e2bc5198b3fec0b28c5858d0e95b62ffa6",
+      "request_id": "semreq_eb46fd6f9c437ef62492090b",
+      "schema_version": "1.0.0",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003546,
+        "input_tokens": 1041,
+        "output_tokens": 122,
+        "total_tokens": 1163
+      }
+    },
+    "request_id": "semreq_eb46fd6f9c437ef62492090b",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyxKnassME0KyJoCJN4AaABAg",
+    "validated_proposal": {
+      "diagnostic_confidence": 0.98,
+      "exact_source_span": "Et le chat il y a quelque chose de prévu ?",
+      "exact_source_span_end": 42,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [],
+      "proposed_relations": [],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The speaker explicitly asks whether something is planned for cats, expressing a request for a cat-related provision or feature."
+    },
+    "validation_failures": [],
+    "validation_status": "VALID_SHADOW_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2222889bc6395f93fa203311045c04b8873b0e01a6da62ef590779d16097a116",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional guide title and URL, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2563,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "3516bbaa2fe642798d8fdadf703df11a949ad707048b7f7609bb13e3f3f3da86",
+      "request_id": "semreq_5482e3450ad55b34416a00f3",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00027800000000000004,
+        "input_tokens": 1066,
+        "output_tokens": 54,
+        "total_tokens": 1120
+      }
+    },
+    "request_id": "semreq_5482e3450ad55b34416a00f3",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxaUAfc0HXaee9lfpJ4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "NONE",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "6346e503d332cc58cea3b380b75c647f406a004eab7ed0c69dec2126d4c8fc78",
+    "normalizations": [
+      "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS"
+    ],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "REVIEW",
+      "unchecked_terms": [
+        "BARRIER"
+      ],
+      "unsupported_components": [
+        "CAR"
+      ],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2151,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": {
+        "diagnostic_confidence": 0.94,
+        "exact_source_span": "Non pour le sécuriser il faut le mettre dans une cage de transport.",
+        "exact_source_span_end": 60,
+        "exact_source_span_start": 0,
+        "language": "fr",
+        "proposed_components": [
+          "BARRIER",
+          "CAR"
+        ],
+        "proposed_relations": [],
+        "proposed_signal_type": "FEATURE_REQUEST",
+        "semantic_rationale": "The statement explicitly says that securing the animal requires placing it in a transport cage, expressing a safety-related need for containment."
+      },
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "c223c32b3d1e09e0ba400daf07801024f9b5be6e816ce914c9952bd50d57dfa6",
+      "request_id": "semreq_cf339e8abd7225f648901744",
+      "schema_version": "1.0.0",
+      "status": "PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00037140000000000003,
+        "input_tokens": 1065,
+        "output_tokens": 132,
+        "total_tokens": 1197
+      }
+    },
+    "request_id": "semreq_cf339e8abd7225f648901744",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgwJRheBugjU31ugO2F4AaABAg",
+    "validated_proposal": {
+      "diagnostic_confidence": 0.94,
+      "exact_source_span": "Non pour le sécuriser il faut le mettre dans une cage de transport.",
+      "exact_source_span_end": 67,
+      "exact_source_span_start": 0,
+      "language": "fr",
+      "proposed_components": [
+        "BARRIER",
+        "CAR"
+      ],
+      "proposed_relations": [],
+      "proposed_signal_type": "FEATURE_REQUEST",
+      "semantic_rationale": "The statement explicitly says that securing the animal requires placing it in a transport cage, expressing a safety-related need for containment."
+    },
+    "validation_failures": [],
+    "validation_status": "VALID_SHADOW_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "0d06520ca1ac8ee24df3b1ea4728ddab9e53e16638dd8e1ea21036e1c699d06f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional guide reference and does not express an explicit user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1503,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "234ef1a1083734236aeaf90781ec5f221c84b405795877e2da3d89ef72c4dcc9",
+      "request_id": "semreq_d8329bf3b6dc8de3913f20f8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002786,
+        "input_tokens": 1069,
+        "output_tokens": 54,
+        "total_tokens": 1123
+      }
+    },
+    "request_id": "semreq_d8329bf3b6dc8de3913f20f8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzP1M1l4b5sC_k6nYF4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1551,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "48494700c1930b9d045f34f55803526085c3c0b010979f784079abccac17c3c8",
+      "request_id": "semreq_e49dec4eee41141ed5613e34",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_e49dec4eee41141ed5613e34",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "caf29380ae7b970ee095e43c452fbfc28f61d8442eaca612f75f0fe6d7c8aaa5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1488,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2c0412c93662a214caf7af4d2d6c71a2f9a6ed722bd7d0bb788e6a777d028eb7",
+      "request_id": "semreq_d73e16ed51aec98643bfcb61",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_d73e16ed51aec98643bfcb61",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-09-21",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "549754ba04b0cd0733da090d5b9bcdcd87f983b511c36deab520b6030d08cbac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2177,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9adcffaacd4c066659d123f161fcfbfeee91ff47062c3545bccbbbe0bb0d1001",
+      "request_id": "semreq_d6c0b1b37deb6a7fcd557f1a",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_d6c0b1b37deb6a7fcd557f1a",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-02-15",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "66e20e5e95380c32ee6eeb24fa7675d4e153ab9238e03a36228a532d5d0bad91",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields; it expresses no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1358,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "ab00cf6f216a646c7fac2f51497820f202bce5abde6815bbe7a9616c5f8f2e5e",
+      "request_id": "semreq_25a5050cf176556c3293fd55",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002742,
+        "input_tokens": 1035,
+        "output_tokens": 56,
+        "total_tokens": 1091
+      }
+    },
+    "request_id": "semreq_25a5050cf176556c3293fd55",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-07-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "d6eab2569b8e4a489ded1feb70b29f774c02f0d4a0ce8fb48c141d05eed171ac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values (\"2025-12-28\",0,0,0,0,0), with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2054,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "90c3d3086c4ee7527a113745a181d5d269ef7f2e2f06ed558d02dec786b04d2d",
+      "request_id": "semreq_2bcb2eb152cd26e883e7adb1",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002934,
+        "input_tokens": 1035,
+        "output_tokens": 72,
+        "total_tokens": 1107
+      }
+    },
+    "request_id": "semreq_2bcb2eb152cd26e883e7adb1",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-12-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "d6eab2569b8e4a489ded1feb70b29f774c02f0d4a0ce8fb48c141d05eed171ac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1436,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "e33d9cbe8a89d981835ca6bdc7ee142f4552d68eb69a1cf6d61ed44fcaa49000",
+      "request_id": "semreq_5ee29573f215debc611b8f91",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_5ee29573f215debc611b8f91",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-12-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "3557ef672b9713c888f88342c48fe968b340dbc123d49679cb6f3e0fb64c24c7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1370,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "eaf218e0917a64b82b12b2dd5d1e546cf5e01ade886a6de0bea893337cf7f2d5",
+      "request_id": "semreq_acb28a98e92965b230e66d95",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_acb28a98e92965b230e66d95",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-10-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "e6b5bc911c7542a84b6f0b3ea4ca28f6b260273676bc889c59bed96f3feaaee5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1542,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a41f2c9e4e21fb6674687b7156ba0586918d4223fd28564dabc9d92e2fd14080",
+      "request_id": "semreq_d935e0771e07e45df2cdb6c1",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_d935e0771e07e45df2cdb6c1",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-03-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "647bf6b8d19dbdc2d1d003bc1ef4f5d16a203dd31b30fbb2642a8ff14e8ffd9a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1424,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "b8cc45dbb154792b7fbffd892a7bba1f3a95a6e211608f11c5b8a3ca9c0048dd",
+      "request_id": "semreq_c451ebd0eb77bb5fd0a47671",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_c451ebd0eb77bb5fd0a47671",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-05-31",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "6f1c2bbac6d5f0fe413de534532512acc1ba45b88731414f2a84a342eb62a512",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1453,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "02c72dd652e0664eed9722933b226b3e3d7427ae7280f181cfa6fcf42a2ddc62",
+      "request_id": "semreq_8f15364126d598d42065c7f7",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_8f15364126d598d42065c7f7",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-07-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "f971915a056986dae94e85230b66e4f98c4cc5d19ae9366bc3da14606e94c961",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1632,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "934ad314bdd8b888522d8e83c2e18026fcab2ba696fbff6c25f3c7dff21923b6",
+      "request_id": "semreq_b8f64866f576379fa09176d9",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_b8f64866f576379fa09176d9",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-10-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "ae37db99b0ff91f4548a14539d82adcdf5fabb2ce211789f96191c9b1f35755f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1568,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8a58561dfcabe47863184b5b9d41134926851b23acae6e3aa45ba1d687b7bdd7",
+      "request_id": "semreq_fdc2d921be7818240a06d3f5",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_fdc2d921be7818240a06d3f5",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-05-10",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "220579d27ec65de8dca3bf4de2d1dc73439a6b585b6f4eb519d007dbf1ac794d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1840,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "228187ce9202a2b0b1c1b0679cf5445e6545a0dda175ee322a120ba87fa69e11",
+      "request_id": "semreq_9263731ba412401bdc076db0",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_9263731ba412401bdc076db0",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-02-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "293f6ad3c3b8cf5bec484cf0cb0d6cff5ea4a7ace3d93c2751f6469ab291a481",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation text contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1324,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "782e77b4630d47a7ae9b85239bd947ab984c170d452761af39613db7bc4e63c4",
+      "request_id": "semreq_f77e54a402df7cf2e5eea9ee",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_f77e54a402df7cf2e5eea9ee",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-07-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "14cb5006998df8540084f9e61f0c0fb0eb95d296704ba165b32072ef4db8b78a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1289,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8fdd7699546072defdd253cd5806eb7bd8634cbc96050676addfcef2a07412bd",
+      "request_id": "semreq_81abc2439253f774d1af3e4c",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_81abc2439253f774d1af3e4c",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-03-01",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "5d7b3c397b8f1896e593a3fbfc57b09b11908f8815981e2ab77433dad99f467e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1301,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "ed07eda99ea9dd8aa3bda0c47bf35be1dc44e62906d5d9a851463ea885894525",
+      "request_id": "semreq_9d7b48ee812846e2655259ed",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_9d7b48ee812846e2655259ed",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2025-10-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "03872fad940b45defa75c04654f95c2b4a239b6dc7aa8f921e0efc0e8e86fa07",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1253,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "810f1648ceeeba5ca1e74294042948bac21d432f06b499da97d47d060a152e42",
+      "request_id": "semreq_41f0c6f5df9593c2724654be",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_41f0c6f5df9593c2724654be",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-02-08",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "5d7b3c397b8f1896e593a3fbfc57b09b11908f8815981e2ab77433dad99f467e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1565,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "6ed4ff757708f5bb2dd79891cf96bdd1558564d9a6f7a696267814ff67c7d910",
+      "request_id": "semreq_320a94bc9dde2824a328cc71",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_320a94bc9dde2824a328cc71",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-10-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "b9427b9c446866dedd4b452112665f25a1b14a96f90abdbf157bd04a8884258a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1607,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "4fd7e01e9ae05ccc2d0e4cf0b64acc385620eaa86850cf3eced217abb8a62383",
+      "request_id": "semreq_f9c49f5129247961f1ab01bb",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_f9c49f5129247961f1ab01bb",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-05-24",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "4616df8d868618409a324f4a029c4ac9567e9e808fd2b1e02390b765b4e56ac4",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1278,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "eb982fe3fa8beffe92ef2df66bd3cd96beaca4dd97ca5c29b93b413d694b743e",
+      "request_id": "semreq_c6560315fd3de6a81d3f709e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_c6560315fd3de6a81d3f709e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-06-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "b7bc6fadf7eb944f0ecc087dca77bfbd9718a91fa93ee2e977dc18da1300f10e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation text contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1605,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "7e33c61d372930a707573fbbcb6dbf36a750f0c3a4b5d88fff4cac1e531e3104",
+      "request_id": "semreq_6310920e537bc078e1660fa8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_6310920e537bc078e1660fa8",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-03-08",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1396,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "706cc8df6460bfff215c68e748cc42cb549d496cfdafc83eaeab6cc68257b813",
+      "request_id": "semreq_b97f839c6460e7c44b781279",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_b97f839c6460e7c44b781279",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "3557ef672b9713c888f88342c48fe968b340dbc123d49679cb6f3e0fb64c24c7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1269,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8395846caddd7b987e92d00ef3eb6dfdced5bf55caaf0fa34b438652772074ce",
+      "request_id": "semreq_0221292da9f7a410ea587746",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_0221292da9f7a410ea587746",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-10-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7c7b6d2d3dd263b87adceb885091ef96f682348b471b5835e7ff9980f272e3f3",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1382,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "6c82e46bc90a1cccc0e10978d9dc55d90c5610b4d2db62e6b9bf3ee5d0a565b5",
+      "request_id": "semreq_968fef16de274ccddba3c35f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_968fef16de274ccddba3c35f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-08-02",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "ae33294a9c89d45d358c50ff73ba5eaa1f0d00a9dac8e36c02b1f11fe77cb865",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1359,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "afd6b645cbb656056cd0112aeaeb932d71a9bb7467531d50dad493256857aca3",
+      "request_id": "semreq_768e1ebb85994f5340aaaaaf",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_768e1ebb85994f5340aaaaaf",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-11-16",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "66e20e5e95380c32ee6eeb24fa7675d4e153ab9238e03a36228a532d5d0bad91",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric metric fields, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1743,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "5a520b33df7e87b90490ec2e96be25b6553a27cf42bdba533e523bc1f5d02d30",
+      "request_id": "semreq_f5ea94af5f7f30577c3dfaaa",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000273,
+        "input_tokens": 1035,
+        "output_tokens": 55,
+        "total_tokens": 1090
+      }
+    },
+    "request_id": "semreq_f5ea94af5f7f30577c3dfaaa",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-07-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "6ab41e64fe5c7bf28119c939c7287721e2e6dad7505de6abb1042851d71ce1e5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1370,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "f2fb048a90d2058ef93a818368f16975d58607b8491822d551145d7ed3e7623d",
+      "request_id": "semreq_caddbe49a5491ab2e71c6398",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_caddbe49a5491ab2e71c6398",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-06-21",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "69c7ed31acd0abe9c5bc52044dc53b93091fd1967808d5e44009626ccbe0e533",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1615,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "32598742f4b8d9cfba14d1a45fabc4824bf041b0a2f29a19b4c6ab5502ae93e3",
+      "request_id": "semreq_8f4c0cf3d6469fd24b5f5002",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_8f4c0cf3d6469fd24b5f5002",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-12-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1767,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "ad159febebc5b2be817703643129bb26becaaafb5ab88b4c34602b637d159487",
+      "request_id": "semreq_6d393218895e78d69c78b3bd",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_6d393218895e78d69c78b3bd",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "5b12c3ecb7b3351898e21a6cdb9f0bec22d6dbb6303ac8338595174bec4f8389",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit customer demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1394,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "6cee8c4df14e5cdd6806e6ac4d4e841f3349c8915d995cf0686ba361f958f240",
+      "request_id": "semreq_fef6eee5c603ed421e3762b5",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000451,
+        "input_tokens": 1913,
+        "output_tokens": 57,
+        "total_tokens": 1970
+      }
+    },
+    "request_id": "semreq_fef6eee5c603ed421e3762b5",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|205361956870|506510507006",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "010a900469fed63af43fce90bffff332f35e126cd8ff2320401e4ca56af9562e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains a marketplace product listing and title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2111,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "c032a3964b81b6fb7c00e8b6b50fabae3a0902094ded72ef339370bb4916997d",
+      "request_id": "semreq_850822228077bed0c7fbd91d",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00044360000000000005,
+        "input_tokens": 1882,
+        "output_tokens": 56,
+        "total_tokens": 1938
+      }
+    },
+    "request_id": "semreq_850822228077bed0c7fbd91d",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|127286277147|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9f9dc53ddbef9ab4ca13a3d82ddf3c36a4c6ab6220c2fada527733c7ff30fe0d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1510,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "856f9dba045a8cc7c8c8b1ec1a210f6f15036b676836529b883b49b79ae1563b",
+      "request_id": "semreq_96d549a642d92930d26c1a04",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003968,
+        "input_tokens": 1642,
+        "output_tokens": 57,
+        "total_tokens": 1699
+      }
+    },
+    "request_id": "semreq_96d549a642d92930d26c1a04",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128036861770|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "fc6b17d0d117acdeca48babcb5ac3829ad8f9422b184b7007de90b71931dc532",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand, request, complaint, or purchase-intent statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2097,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a82ebce5ca2aff771794ebef333c944e23fd3d4d4fc9ce93e67bb0ea9b8e53ac",
+      "request_id": "semreq_1bfc251a9a6554295fcf1451",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00048400000000000006,
+        "input_tokens": 2030,
+        "output_tokens": 65,
+        "total_tokens": 2095
+      }
+    },
+    "request_id": "semreq_1bfc251a9a6554295fcf1451",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|147491140554|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "11385476c038af67de08277e2ad113fd09b88675b0a66a107bef79327577436b",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a marketplace listing containing product, pricing, category, and seller metadata, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2227,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "b189a64a0b26b0a97540b9c3e9232becfee215493549971735ba92714c85ef79",
+      "request_id": "semreq_b91681fec2e1ab0ef9a4be9b",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004644,
+        "input_tokens": 1950,
+        "output_tokens": 62,
+        "total_tokens": 2012
+      }
+    },
+    "request_id": "semreq_b91681fec2e1ab0ef9a4be9b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128035041869|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "149f4fcd3318e065e1879c6da9d5ec5422e9723ca7563bfc53c21aaab81e08b1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand, request, complaint, or purchase-intent statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1593,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1e2ae8e47c9696028638d6dec1e5d81b762e34d3cc7fb89b1caed0c0e0e503b7",
+      "request_id": "semreq_e026ba28076afc533b852a47",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000388,
+        "input_tokens": 1550,
+        "output_tokens": 65,
+        "total_tokens": 1615
+      }
+    },
+    "request_id": "semreq_e026ba28076afc533b852a47",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|168669998265|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "04292e5aa4f9b046c3f291bf1bfe27e7e0e7c363f2e96f2b4f041df8445974c9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1581,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9e0fc612f34c39b6c39b770cbca5c5d492a067607038005edbffed38891bef49",
+      "request_id": "semreq_ad5374641872dc0119f06122",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00043819999999999997,
+        "input_tokens": 1849,
+        "output_tokens": 57,
+        "total_tokens": 1906
+      }
+    },
+    "request_id": "semreq_ad5374641872dc0119f06122",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206456332724|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "cdefe6f818a95fdbe537276b238b9eabc9c59a690422e22fa59e05a37a026b11",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a marketplace product listing describing an item, not an explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1412,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "5196ab1146ce19a3dcce91404d7b5b8dfab69818c1bb6a725b0d17139e95ff89",
+      "request_id": "semreq_42b0ff52eb63c894e3bf6f76",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00048300000000000003,
+        "input_tokens": 2073,
+        "output_tokens": 57,
+        "total_tokens": 2130
+      }
+    },
+    "request_id": "semreq_42b0ff52eb63c894e3bf6f76",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|365088712836|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "e50b3d9897f218fc1439c7f3768d76161549a76e5e734ba5d8b4ddf12e9cb3a4",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a marketplace product listing containing catalog, pricing, shipping, and title information, but it does not explicitly express a demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2163,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "5853a7f1bd194177caa6e67fac1adc924ad6594fcc4ac8498f0b40b5833f74d6",
+      "request_id": "semreq_50cd4f729f673311b7a0fdbc",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00043460000000000005,
+        "input_tokens": 1771,
+        "output_tokens": 67,
+        "total_tokens": 1838
+      }
+    },
+    "request_id": "semreq_50cd4f729f673311b7a0fdbc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|166873517293|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "635c7fda2c52464eeaba5fe78c0015ed06dbf1e686a2e0b474e43ed1d7420822",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1323,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "666f93eed0245de27abadfed13c2ec6df6378b02bf2efd3c34767145eae7fbd9",
+      "request_id": "semreq_9e439b01bed39dc1226e6ab9",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004374,
+        "input_tokens": 1845,
+        "output_tokens": 57,
+        "total_tokens": 1902
+      }
+    },
+    "request_id": "semreq_9e439b01bed39dc1226e6ab9",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227513275587|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "ebe575f4550087d5bcf8793514b0b73fd488a8316f5891f75b9ad458f06f9add",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand, request, complaint, or purchase-intent statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1514,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "92bed226a4854927256e128a18f9d43e96310688c82cd2a930c88b20eabeae9e",
+      "request_id": "semreq_62e0c7b0a113da871987a7e3",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00039860000000000004,
+        "input_tokens": 1603,
+        "output_tokens": 65,
+        "total_tokens": 1668
+      }
+    },
+    "request_id": "semreq_62e0c7b0a113da871987a7e3",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|278357711305|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "381b088219b9122fbe3e4c2b0b1975696b4d6b344e1d56a30cf2f6c3cc49ac51",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1483,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a3bd9bcbb333502b173fb8e9b469a16f4a544d3b038c14c2a76120cc67bf946d",
+      "request_id": "semreq_1d898ed2e02bc76481181d1a",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00043840000000000003,
+        "input_tokens": 1850,
+        "output_tokens": 57,
+        "total_tokens": 1907
+      }
+    },
+    "request_id": "semreq_1d898ed2e02bc76481181d1a",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227517906270|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "888ea09c4150ce0355a0a430ba0fdd36d2ef0d5dd2c484ed219b9e80b1d73e26",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1290,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9f9b614dedafff9dafa45e97c68724363a1c8a8a84c737d470039f2c5841517b",
+      "request_id": "semreq_0d6177ef377bf04a91a00f2c",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00048100000000000004,
+        "input_tokens": 2063,
+        "output_tokens": 57,
+        "total_tokens": 2120
+      }
+    },
+    "request_id": "semreq_0d6177ef377bf04a91a00f2c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|277993163197|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0116c36d2920bf063f2d165358cc81648300967f65585d0c5cdb408b9e24a0df",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1472,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "607ed36ab9d758e72f47e6ead82619e0dd2045e7dc42439fe237e0542ff7fa8a",
+      "request_id": "semreq_02454966a1310d5060410695",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004536,
+        "input_tokens": 1932,
+        "output_tokens": 56,
+        "total_tokens": 1988
+      }
+    },
+    "request_id": "semreq_02454966a1310d5060410695",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128035614785|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "1683cce08fdb4cf306896d22e8a50039ac5892a6ef778f3a58fcff56f28b4caf",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1334,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "aff69be6c223ee3159537f46591d185d0fab96b8f19aea883ee103ed129460f0",
+      "request_id": "semreq_52a093782ca1480741f1d935",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00044940000000000003,
+        "input_tokens": 1905,
+        "output_tokens": 57,
+        "total_tokens": 1962
+      }
+    },
+    "request_id": "semreq_52a093782ca1480741f1d935",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128034802911|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "a0715dfb25319ff31583872613a6dcfd026cf8328324c273ee4282c7e636e6da",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1529,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1cfb4584983be6c0c5f440234ef1a5590990b6950af254130d67f3d59d8c4da6",
+      "request_id": "semreq_171323bc76984d33e121940b",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004324,
+        "input_tokens": 1826,
+        "output_tokens": 56,
+        "total_tokens": 1882
+      }
+    },
+    "request_id": "semreq_171323bc76984d33e121940b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128013512656|429210149081",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "26fc0b9e67555fa65440ca970002e6b85ce8a36dfbe48104b57ecfb9c4222407",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit customer demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1645,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2deb49d7ad98b9eb00e1ea6520c09687f7e4b29e845c63c9f20b82e29b2dd689",
+      "request_id": "semreq_0f4d5617dccf6b2bc484111b",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00044440000000000007,
+        "input_tokens": 1886,
+        "output_tokens": 56,
+        "total_tokens": 1942
+      }
+    },
+    "request_id": "semreq_0f4d5617dccf6b2bc484111b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|800106589400|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "00fb253a2a25e5dd62e092417b32c168836185a17617d82f87fcdaba82931fd7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1518,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1fa69527b23ed22b75c9b2cc9febd3a43c7ad451dd7d05eaf9b06659f0c6ad51",
+      "request_id": "semreq_938379f4a1b08515bf7a90e2",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004558,
+        "input_tokens": 1943,
+        "output_tokens": 56,
+        "total_tokens": 1999
+      }
+    },
+    "request_id": "semreq_938379f4a1b08515bf7a90e2",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|144307908863|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "1b5dc23913f586051a6180dd8e3d86452f91a945f60f194ab67606518819505c",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1875,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a0e6d14dc82895db7599187f6ec47520963718f7d3a46d4759d88753cdcaf332",
+      "request_id": "semreq_4d5e0c235362555e74f4db03",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00041460000000000005,
+        "input_tokens": 1737,
+        "output_tokens": 56,
+        "total_tokens": 1793
+      }
+    },
+    "request_id": "semreq_4d5e0c235362555e74f4db03",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|800153864805|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "afcfa4910e4844629d38b64fc3dc09dbf29134158ad99d9d394511852ae8836d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1793,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8ce8f3673b01d6b9d4ea471857f992d15f66c62f1320eec3dbde87e6413ed223",
+      "request_id": "semreq_b3f9ad5cd61af228c8f11bb6",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000432,
+        "input_tokens": 1818,
+        "output_tokens": 57,
+        "total_tokens": 1875
+      }
+    },
+    "request_id": "semreq_b3f9ad5cd61af228c8f11bb6",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|336692597694|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "b8ee28f2b62f553260f753c635ea8150e700dbccfc2a7cc0c9cfa4831963c108",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand, request, complaint, or purchase-intent statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1703,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "36b88be3efcc3631835c12566f6d5c8b580d87cb2b9f8b7133c7ae9e1b7fe942",
+      "request_id": "semreq_bcf5c7d720589761a712554f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00044560000000000004,
+        "input_tokens": 1838,
+        "output_tokens": 65,
+        "total_tokens": 1903
+      }
+    },
+    "request_id": "semreq_bcf5c7d720589761a712554f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|168677440283|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3025a1250f342563ef47f99e3404cb43909b9577696b3477bcf7ab2bb75dc877",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1405,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "05052817eaa64c542b85f598ec8e3f5eb19d97030e744a931a0635638bb228f4",
+      "request_id": "semreq_7852aa5cffab7dcf10cdbe1b",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004238,
+        "input_tokens": 1777,
+        "output_tokens": 57,
+        "total_tokens": 1834
+      }
+    },
+    "request_id": "semreq_7852aa5cffab7dcf10cdbe1b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|376326664112|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "a9647e039189c0c8a57fdc7ce901682b42305dc543070625791f1fb5519ae1e9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2453,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "59ab4ae8230f4ece182be6f97479421d790479f5954a26eff18e7baa21582b12",
+      "request_id": "semreq_960f013d34b08163eeb5a9dc",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004314,
+        "input_tokens": 1815,
+        "output_tokens": 57,
+        "total_tokens": 1872
+      }
+    },
+    "request_id": "semreq_960f013d34b08163eeb5a9dc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|336719219116|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3f89903161317b8cbe88601a47ac0f6f87e44a3200621afb953e38668e234d33",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1787,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "f14f0015107d3b395735f494e868e4b0d5136aa5108a52d1bfc4386d08bb9af0",
+      "request_id": "semreq_557749f004e397bd858e964f",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004094,
+        "input_tokens": 1705,
+        "output_tokens": 57,
+        "total_tokens": 1762
+      }
+    },
+    "request_id": "semreq_557749f004e397bd858e964f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|286169852530|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9e5249eedf2f664cd41de179bc8ef2b22e95c2ffb606ca2ec9ca22e864a2e416",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains a marketplace product listing and title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1924,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "3550407f5a9aba6e4decd53a4859ef6cd09742d9d3d0d9a67e41d1bb3ad788fc",
+      "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004314,
+        "input_tokens": 1821,
+        "output_tokens": 56,
+        "total_tokens": 1877
+      }
+    },
+    "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206474913683|507166695100",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "d649edc0ed0a3add423ea58cafd67304109c1a32e9168b189098517add081593",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2089,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1e5875019766afe11fd6c56748fa0fbe1457499cfafc309b752100b24c54ef6f",
+      "request_id": "semreq_6cbe1d3a36adbc84de4f00d6",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004242,
+        "input_tokens": 1785,
+        "output_tokens": 56,
+        "total_tokens": 1841
+      }
+    },
+    "request_id": "semreq_6cbe1d3a36adbc84de4f00d6",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|307161882645|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "e6f6d4bccde26fe94001835ca5540603f761594ff570ef6192f91f62fde39686",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 3022,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "1ce8fc1b53a8a8beb93f9a8a630e9c8ba9c85aded69d5cc003d853fe754740cc",
+      "request_id": "semreq_213f4f15bb8a12ab93f0f9a1",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0003996,
+        "input_tokens": 1656,
+        "output_tokens": 57,
+        "total_tokens": 1713
+      }
+    },
+    "request_id": "semreq_213f4f15bb8a12ab93f0f9a1",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|397349307442|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "dfbb69540410bfdc6a2bb431b2ea191eed017ce27740a41d0c7ad6f41a269493",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1328,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9bd2e6d824d2a1a20fb413b52871124c3a1e76d8f5f0d2906111d6e3931cec4f",
+      "request_id": "semreq_b3f868fb49c66370252a6c08",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000431,
+        "input_tokens": 1813,
+        "output_tokens": 57,
+        "total_tokens": 1870
+      }
+    },
+    "request_id": "semreq_b3f868fb49c66370252a6c08",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|357216427158|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3282941fbe0c8c63ee53dc680f4935a81c71abcbe06ec640671fa592a8fed04d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1361,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "cd3b50845208b7cec89530adb5949a0c0576c414476dfd63bdc6bbc45c358ce1",
+      "request_id": "semreq_30cf0b809c5e572ae9d8763d",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00037999999999999997,
+        "input_tokens": 1558,
+        "output_tokens": 57,
+        "total_tokens": 1615
+      }
+    },
+    "request_id": "semreq_30cf0b809c5e572ae9d8763d",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206402706140|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "85d866ac256d201319a6e2a6ae6001130b74bc07fb7d25afbfca91f52e891081",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains ranked product listings, affiliate links, and an affiliate disclosure, but no explicit user demand.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1701,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "4967c653431ed8c9efdec91c84edb4e4ad1b01eae797bf5bc9d9ded3c77784ee",
+      "request_id": "semreq_456ec5b909b9f3ab53e000b1",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002936,
+        "input_tokens": 1114,
+        "output_tokens": 59,
+        "total_tokens": 1173
+      }
+    },
+    "request_id": "semreq_456ec5b909b9f3ab53e000b1",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgywGvfXdePVfXXwpGx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "516d8d3ca805ecc7d80535c1e4d4ed1710b8e269dc0953f103b5d51bd8b0149f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a detailed review via a URL; it contains no explicit product demand or user request.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2054,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2a86ec20d12906df9d5f0990bbfc0603ac482659b555c3c42d3504b5d33021d7",
+      "request_id": "semreq_8826f3e2658e9e257a47266d",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000291,
+        "input_tokens": 1077,
+        "output_tokens": 63,
+        "total_tokens": 1140
+      }
+    },
+    "request_id": "semreq_8826f3e2658e9e257a47266d",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugwae5k3dGtcFSrZVLt4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2b1c62207d7ed370e162b1678e4ab87f3701d3e069b9540d199c912847e35671",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a French promotional guide title and URL, not an explicit user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1856,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "cc0f18197942e462c7e37a22d36ec4d02c4a0fd759f48646cdec5ccb794e0dd7",
+      "request_id": "semreq_64bfd7a5e6a23a154559d338",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000284,
+        "input_tokens": 1090,
+        "output_tokens": 55,
+        "total_tokens": 1145
+      }
+    },
+    "request_id": "semreq_64bfd7a5e6a23a154559d338",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyF17RM0VfpLLpb1Ep4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "268ae0a4b7200db47522801f4a955c3fae99191ab0f7e6e0fa3a894928e7625a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a review via a URL, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1810,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "135cb9b79efdff225161a85c3fcb3059e08f43e46de44c0b8d92ec8e263dad1f",
+      "request_id": "semreq_3814c4b4f4f427955f37a175",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002852,
+        "input_tokens": 1078,
+        "output_tokens": 58,
+        "total_tokens": 1136
+      }
+    },
+    "request_id": "semreq_3814c4b4f4f427955f37a175",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxtWAeQMyI_Pp3l5G94AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "4bba299104e11199e8224a31bff8aa56d483d51b5448110cd8154239528775bb",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a detailed review, not an explicit user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1497,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9f295acaf547b17b566368d240be1e9ad2efb481b35b552f743d8a07cee42eb0",
+      "request_id": "semreq_501702b4f40881328a81b817",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000281,
+        "input_tokens": 1069,
+        "output_tokens": 56,
+        "total_tokens": 1125
+      }
+    },
+    "request_id": "semreq_501702b4f40881328a81b817",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugxd2XHsFUnR-G7xEJV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "9c3e9ce481b6a56b15f0fc4ae50ac28ed64413659328f8f98db38e92565d1380",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to consult a guide and does not express an explicit demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1795,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "d2c79bc984de8913d709f1a02926b48103ffb31fd89d7566902a4ba466f320e1",
+      "request_id": "semreq_66e85c5c17c586b8647b4ddf",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002806,
+        "input_tokens": 1067,
+        "output_tokens": 56,
+        "total_tokens": 1123
+      }
+    },
+    "request_id": "semreq_66e85c5c17c586b8647b4ddf",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgwjHUgCPUERiE24hNR4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "46fbdcb65060db06149112f9224919f3149299719eacb408eb43240def7b3ce9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a linked review, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1697,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "a0084f21250dccba18fd3b6d4331687e4de1b3b3504e38e7d1a82f9622905035",
+      "request_id": "semreq_042472c99c156bf06b296622",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000281,
+        "input_tokens": 1069,
+        "output_tokens": 56,
+        "total_tokens": 1125
+      }
+    },
+    "request_id": "semreq_042472c99c156bf06b296622",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxK11wBhHhunnV6aJt4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "3b7270b2d9e620723d94c5c8ec9dc0343490aaf75e8b6e82247ec2ea67736fd0",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a review via a URL, not an explicit user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2420,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "74be93485991a295a195f1f7619c9221b38b5d5419c3246fffb6500f5eb5739b",
+      "request_id": "semreq_059975ae9a7ac68eaa40a6f5",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002842,
+        "input_tokens": 1073,
+        "output_tokens": 58,
+        "total_tokens": 1131
+      }
+    },
+    "request_id": "semreq_059975ae9a7ac68eaa40a6f5",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugy85fHAj3HuZCprjxp4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "16211d14e380886d26579e62247ea36ab40f8ae30778fb2b6d9bcc15e97ed5b6",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation only identifies an Amazon product listing and includes an affiliate promotional call-to-action; it contains no explicit demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1956,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2306646e2598640f44c06414c1c09d68520f5c09ae097d0f85ca7fc07dfb180b",
+      "request_id": "semreq_2f61dcf91d6898df6be803f8",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002906,
+        "input_tokens": 1081,
+        "output_tokens": 62,
+        "total_tokens": 1143
+      }
+    },
+    "request_id": "semreq_2f61dcf91d6898df6be803f8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugy4VR46D1uQ_HRduCN4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "f6c76e1ca6661834c66d8bd005f42321bb1c52368fd8b3655fa792caa3fae8ad",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains an Amazon product link and promotional subscription/support language, but no explicit user demand.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1939,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "ad0a4266ac28aeec3bacd5e854731f79f1fedb2da51132081bb96d60b3f973bb",
+      "request_id": "semreq_441d04b7da47450d7009a473",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00028480000000000004,
+        "input_tokens": 1082,
+        "output_tokens": 57,
+        "total_tokens": 1139
+      }
+    },
+    "request_id": "semreq_441d04b7da47450d7009a473",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxxQEw6WtngFqcAJTZ4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c2d09897b62044977554c6920edd9b822a40f190fe948a611d781da583951ac1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional list of recommended SUV cargo liners and affiliate links, with no explicit user demand.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1539,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "5e9ada9cc2cede8ccbb7c6d97b086f83488183daab97742c142dbc616e45e00f",
+      "request_id": "semreq_038fe856d5651d8107ed8a64",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.000323,
+        "input_tokens": 1261,
+        "output_tokens": 59,
+        "total_tokens": 1320
+      }
+    },
+    "request_id": "semreq_038fe856d5651d8107ed8a64",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugx0SEQ7PmLixcbgZc14AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "10868ef81183b0be22dafb0ea9db043e42299e0503bdb4ad4579aaa58ebbd2a1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to consult a guide and does not express a user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 2362,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "b6f4b88c2ff15f384490763729830e0a632994ad79646f4c87eabe3f6c374a75",
+      "request_id": "semreq_08e64e42b3ef1dba9c340960",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002836,
+        "input_tokens": 1082,
+        "output_tokens": 56,
+        "total_tokens": 1138
+      }
+    },
+    "request_id": "semreq_08e64e42b3ef1dba9c340960",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxJ3LcZVxdMktE55Ut4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values (\"2026-03-29\",72,0,0,0,0), with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1877,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "cf123e5b01203fc0b47d4d4127cf4378248c0c78aa8e4810dd67d183f229ba65",
+      "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002934,
+        "input_tokens": 1035,
+        "output_tokens": 72,
+        "total_tokens": 1107
+      }
+    },
+    "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1307,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9fde917705dbecd0044bad77cbcaf7a4b8e6a59a23c8c5fe19fd6d6025a3d9ca",
+      "request_id": "semreq_9879a5c4ce6fb68434956a28",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_9879a5c4ce6fb68434956a28",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains only a date and numeric values, with no explicit demand language.",
+      "abstention_reason": "METRIC_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1241,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "db012d0c8b871d9392a943a0fc9a13edb224d99c72ff23a8df86c5f0ba896ccd",
+      "request_id": "semreq_34b3f209cb48866c5657623e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002718,
+        "input_tokens": 1035,
+        "output_tokens": 54,
+        "total_tokens": 1089
+      }
+    },
+    "request_id": "semreq_34b3f209cb48866c5657623e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a marketplace product listing with catalog, pricing, and title information, but it contains no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1829,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "271846ad5f3107aa3a160f68675f4b2f41bc6343ff94b44e06e454f2d08e0b62",
+      "request_id": "semreq_af0b05cc282d0bad01faa07e",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00044740000000000003,
+        "input_tokens": 1859,
+        "output_tokens": 63,
+        "total_tokens": 1922
+      }
+    },
+    "request_id": "semreq_af0b05cc282d0bad01faa07e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|318555310453|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand or request.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1348,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "799fd87644ead63131a5e8570d587327869055050fd2f3c05749b0a4e0354f7f",
+      "request_id": "semreq_1019564d785ec23f77b93599",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004342,
+        "input_tokens": 1829,
+        "output_tokens": 57,
+        "total_tokens": 1886
+      }
+    },
+    "request_id": "semreq_1019564d785ec23f77b93599",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|237056798375|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9e5249eedf2f664cd41de179bc8ef2b22e95c2ffb606ca2ec9ca22e864a2e416",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation contains marketplace listing metadata and a product title, but no explicit user demand statement.",
+      "abstention_reason": "LISTING_ONLY",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1533,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "bd177efad470b18516cdb4cd345b155b05047b58e2dc4005b2bf5c324b27a7a3",
+      "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0004314,
+        "input_tokens": 1821,
+        "output_tokens": 56,
+        "total_tokens": 1877
+      }
+    },
+    "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206474913683|507166695100",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "268ae0a4b7200db47522801f4a955c3fae99191ab0f7e6e0fa3a894928e7625a",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a linked review, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1399,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "2a948d97dfe23501663edbd423b4b5a976630cc5e8663e15bb9a310100a91a6b",
+      "request_id": "semreq_3814c4b4f4f427955f37a175",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002828,
+        "input_tokens": 1078,
+        "output_tokens": 56,
+        "total_tokens": 1134
+      }
+    },
+    "request_id": "semreq_3814c4b4f4f427955f37a175",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxtWAeQMyI_Pp3l5G94AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c3756537be5b87b89db2d112dc76f8546352c7021511beb2293ebbaa8b3444f8",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a linked review, not an explicit demand statement.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1190,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "9dd6513eaa9d55713d75c972f0d556977501c9873d834392fe5a39e9b6a7b589",
+      "request_id": "semreq_dcbf9a21973363ca98ef41da",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002814,
+        "input_tokens": 1071,
+        "output_tokens": 56,
+        "total_tokens": 1127
+      }
+    },
+    "request_id": "semreq_dcbf9a21973363ca98ef41da",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2b1c62207d7ed370e162b1678e4ab87f3701d3e069b9540d199c912847e35671",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation promotes a guide and links to an article about dog safety barriers for compact cars; it does not express an explicit demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1624,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "e22bf2ff39992a1d6d27afbff7de9b515db5cc1672b4f49150d0f349c06b407f",
+      "request_id": "semreq_64bfd7a5e6a23a154559d338",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.0002948,
+        "input_tokens": 1090,
+        "output_tokens": 64,
+        "total_tokens": 1154
+      }
+    },
+    "request_id": "semreq_64bfd7a5e6a23a154559d338",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyF17RM0VfpLLpb1Ep4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  },
+  {
+    "abstention_audit_flag": "ABSTENTION_EXPECTED_SURFACE",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "4bba299104e11199e8224a31bff8aa56d483d51b5448110cd8154239528775bb",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": "The observation is a promotional call to read a linked review and does not express a user demand.",
+      "abstention_reason": "PROMOTIONAL",
+      "error_code": null,
+      "error_detail": null,
+      "latency_ms": 1616,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "adacc53c957bc39fc8036e7b2c92699a3c7a40ae473af900dd3efced0906bd26",
+      "request_id": "semreq_501702b4f40881328a81b817",
+      "schema_version": "1.0.0",
+      "status": "NO_PROPOSAL",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": 0.00028220000000000003,
+        "input_tokens": 1069,
+        "output_tokens": 57,
+        "total_tokens": 1126
+      }
+    },
+    "request_id": "semreq_501702b4f40881328a81b817",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugxd2XHsFUnR-G7xEJV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "NO_PROPOSAL"
+  }
+]

@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "profile_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES_PROFILE",
+    "profile_version": "1.1.0",
+    "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+    "territory": "France",
+    "geo": "FR",
+    "language": "fr"
+  },
+  "seed_topics": [
+    "siège voiture chien",
+    "protection coffre chien",
+    "rampe voiture chien",
+    "barrière voiture chien",
+    "ceinture chien voiture"
+  ],
+  "source_families": [
+    "SEARCH_TREND",
+    "MARKETPLACE_COMMERCE",
+    "COMMUNITY_CONVERSATION"
+  ],
+  "community": {
+    "context_terms": [
+      "chien",
+      "chiot",
+      "voiture",
+      "vehicule",
+      "coffre",
+      "banquette",
+      "rampe",
+      "barriere",
+      "harnais",
+      "ceinture",
+      "housse",
+      "protection",
+      "dog",
+      "dogs",
+      "puppy",
+      "puppies",
+      "vehicle",
+      "vehicles",
+      "truck",
+      "trucks",
+      "suv",
+      "dog ramp",
+      "pet ramp",
+      "into the car",
+      "in the car",
+      "out of the car",
+      "getting into the car"
+    ],
+    "signal_rules": [
+      {
+        "signal_type": "PURCHASE_INTENT",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit French sourcing or recommendation wording in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\bou (?:avez[- ]vous|as[- ]tu) (?:achete|trouve)\\b",
+          "\\bou trouver\\b",
+          "\\bquel(?:le)? .{0,80}(?:recommande|conseille)\\b",
+          "\\bje cherche (?:une|un) .{0,80}(?:pour|avec) (?:mon|notre|le) chien\\b"
+        ]
+      },
+      {
+        "signal_type": "UNMET_REQUEST",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit inability-to-find or no-fit wording in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\bje ne trouve pas\\b",
+          "\\bimpossible de trouver\\b",
+          "\\baucun(?:e)? .{0,80}(?:convient|adapte|compatible)\\b",
+          "\\brien ne (?:convient|s adapte|va)\\b"
+        ]
+      },
+      {
+        "signal_type": "FEATURE_REQUEST",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit requested product feature or configuration in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\bil faudrait (?:une|un)\\b",
+          "\\bj aimerais (?:une|un)\\b",
+          "\\bje voudrais (?:une|un)\\b",
+          "\\bavec (?:une|un) .{0,60}(?:pliable|antiderapant|reglable|lavable|impermeable)\\b"
+        ]
+      },
+      {
+        "signal_type": "ALTERNATIVE_REQUEST",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit alternative or replacement wording in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\balternative (?:a|au|aux)\\b",
+          "\\bau lieu de\\b",
+          "\\bremplacer (?:la|le|les|une|un)\\b"
+        ]
+      },
+      {
+        "signal_type": "NEW_USE_CASE",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit repurposing wording tied to dog transport/access in a vehicle; deterministic proposal only",
+        "patterns": [
+          "\\bj utilise .{0,120}(?:pour|avec) (?:mon|notre|le) chien\\b",
+          "\\bj ai adapte .{0,120}(?:pour|avec) (?:mon|notre|le) chien\\b"
+        ]
+      },
+      {
+        "signal_type": "PRICE_FRUSTRATION",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit price-friction wording in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\btrop cher\\b",
+          "\\bmoins cher\\b",
+          "\\bprix (?:trop )?eleve\\b"
+        ]
+      },
+      {
+        "signal_type": "RECURRING_COMPLAINT",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit product-use failure or pain-point wording; recurrence remains unproven",
+        "patterns": [
+          "\\btrop raide\\b",
+          "\\bglisse\\b",
+          "\\binstable\\b",
+          "\\bne tient pas\\b",
+          "\\bse dechire\\b",
+          "\\btrop (?:large|etroit|courte|court|longue|long)\\b"
+        ]
+      },
+      {
+        "signal_type": "GENERAL_INTEREST",
+        "persisted": false,
+        "requires_context": true,
+        "rationale": "positive interest wording; not persisted as a demand signal",
+        "patterns": [
+          "\\bj adore\\b",
+          "\\bca donne envie\\b",
+          "\\bc est pratique\\b"
+        ]
+      },
+      {
+        "signal_type": "URGENCY",
+        "persisted": false,
+        "requires_context": true,
+        "rationale": "explicit urgency wording; not persisted as a demand signal",
+        "patterns": [
+          "\\burgent\\b",
+          "\\bau plus vite\\b",
+          "\\bdes que possible\\b"
+        ]
+      },
+      {
+        "rule_id": "DOG_CAR_EN_MOBILITY_ACCESS",
+        "signal_type": "RECURRING_COMPLAINT",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit English mobility/access pain in the declared dog-car context; recurrence remains unproven",
+        "patterns": [
+          "\\b(?:cannot|can['’]?t|could not|couldn['’]?t)\\b.{0,80}\\b(?:get|climb|jump)\\b.{0,80}\\b(?:car|truck|vehicle|suv)\\b",
+          "\\b(?:have|has|had) to (?:lift|pick)\\b.{0,120}\\b(?:car|truck|vehicle|suv)\\b",
+          "\\b(?:need|needs|needed) help\\b.{0,80}\\b(?:get|get(?:ting)?|climb(?:ing)?)\\b.{0,80}\\b(?:car|truck|vehicle|suv)\\b"
+        ]
+      },
+      {
+        "rule_id": "DOG_CAR_EN_USE_FAILURE",
+        "signal_type": "RECURRING_COMPLAINT",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit English slipping or lifting-related product-use pain in the declared dog-car context; recurrence remains unproven",
+        "patterns": [
+          "\\b(?:slipping|slippery)\\b",
+          "\\b(?:issues?|problems?)\\s+(?:with\\s+)?(?:lift|lifting)\\b"
+        ]
+      },
+      {
+        "rule_id": "DOG_CAR_EN_FEATURE_DEFICIT",
+        "signal_type": "FEATURE_REQUEST",
+        "persisted": true,
+        "requires_context": true,
+        "rationale": "explicit English missing or desired traction/adjustability feature in the declared dog-car context; deterministic proposal only",
+        "patterns": [
+          "\\b(?:doesn['’]?t|does not|didn['’]?t|did not) have\\b.{0,80}\\b(?:adjustable|non[- ]?slip|anti[- ]?slip|grip|traction)\\b",
+          "\\b(?:wish|wished)\\b.{0,80}\\b(?:had|have)\\b.{0,80}\\b(?:adjustable|grip|traction|non[- ]?slip|anti[- ]?slip)\\b",
+          "\\b(?:needs?|could use)\\b.{0,40}\\b(?:more|better)\\b.{0,20}\\b(?:grip|traction)\\b"
+        ]
+      }
+    ]
+  },
+  "compositional": {
+    "components": [
+      {
+        "canonical": "CAR",
+        "role": "context",
+        "variants": [
+          "voiture",
+          "vehicule",
+          "car",
+          "vehicle",
+          "truck"
+        ]
+      },
+      {
+        "canonical": "TRUNK",
+        "role": "context",
+        "variants": [
+          "coffre"
+        ]
+      },
+      {
+        "canonical": "REAR_SEAT",
+        "role": "context",
+        "variants": [
+          "banquette arriere",
+          "siege arriere",
+          "sieges arriere"
+        ]
+      },
+      {
+        "canonical": "SUV",
+        "role": "context",
+        "variants": [
+          "suv"
+        ]
+      },
+      {
+        "canonical": "DOG_SEAT",
+        "role": "required",
+        "variants": [
+          "siege voiture chien",
+          "siege auto chien",
+          "siege pour chien"
+        ]
+      },
+      {
+        "canonical": "TRUNK_COVER",
+        "role": "required",
+        "variants": [
+          "protection coffre",
+          "housse de coffre",
+          "protection de coffre"
+        ]
+      },
+      {
+        "canonical": "RAMP",
+        "role": "required",
+        "variants": [
+          "rampe",
+          "rampe chien",
+          "rampe pour chien",
+          "ramp",
+          "dog ramp",
+          "pet ramp"
+        ]
+      },
+      {
+        "canonical": "BARRIER",
+        "role": "required",
+        "variants": [
+          "barriere",
+          "grille de separation",
+          "grille chien",
+          "barriere chien"
+        ]
+      },
+      {
+        "canonical": "SEAT_BELT",
+        "role": "required",
+        "variants": [
+          "ceinture chien",
+          "ceinture de securite pour chien",
+          "ceinture voiture chien"
+        ]
+      },
+      {
+        "canonical": "HARNESS",
+        "role": "required",
+        "variants": [
+          "harnais",
+          "harnais voiture",
+          "harnais voiture chien"
+        ]
+      },
+      {
+        "canonical": "COVER",
+        "role": "optional",
+        "variants": [
+          "housse",
+          "protection"
+        ]
+      },
+      {
+        "canonical": "MAT",
+        "role": "optional",
+        "variants": [
+          "tapis de coffre",
+          "tapis",
+          "mat",
+          "carpet"
+        ]
+      },
+      {
+        "canonical": "FOLDABLE",
+        "role": "constraint",
+        "variants": [
+          "pliable",
+          "repliable"
+        ]
+      },
+      {
+        "canonical": "NON_SLIP",
+        "role": "constraint",
+        "variants": [
+          "antiderapant",
+          "antiderapante",
+          "anti derapant",
+          "anti derapante",
+          "non slip",
+          "non-slip",
+          "anti slip",
+          "anti-slip",
+          "slip resistant",
+          "slip-resistant",
+          "grip",
+          "traction"
+        ]
+      },
+      {
+        "canonical": "WATERPROOF",
+        "role": "constraint",
+        "variants": [
+          "impermeable",
+          "etanche",
+          "waterproof"
+        ]
+      },
+      {
+        "canonical": "WASHABLE",
+        "role": "constraint",
+        "variants": [
+          "lavable"
+        ]
+      },
+      {
+        "canonical": "ADJUSTABLE",
+        "role": "constraint",
+        "variants": [
+          "reglable",
+          "ajustable",
+          "adjustable"
+        ]
+      },
+      {
+        "canonical": "STABLE",
+        "role": "constraint",
+        "variants": [
+          "stable",
+          "stabilite"
+        ]
+      },
+      {
+        "canonical": "DIMENSIONAL_FIT",
+        "role": "constraint",
+        "variants": [
+          "dimension",
+          "dimensions",
+          "largeur",
+          "longueur"
+        ]
+      },
+      {
+        "canonical": "SIDE_DOOR",
+        "role": "constraint",
+        "variants": [
+          "porte laterale"
+        ]
+      },
+      {
+        "canonical": "LARGE_DOG",
+        "role": "use_case",
+        "variants": [
+          "grand chien",
+          "gros chien",
+          "grands chiens",
+          "gros chiens",
+          "large dog",
+          "big dog"
+        ]
+      },
+      {
+        "canonical": "SENIOR_DOG",
+        "role": "use_case",
+        "variants": [
+          "chien age",
+          "chien senior",
+          "vieux chien",
+          "old dog",
+          "older dog",
+          "senior dog"
+        ]
+      },
+      {
+        "canonical": "SMALL_DOG",
+        "role": "use_case",
+        "variants": [
+          "petit chien",
+          "petits chiens"
+        ]
+      },
+      {
+        "canonical": "PUPPY",
+        "role": "use_case",
+        "variants": [
+          "chiot",
+          "chiots",
+          "puppy",
+          "puppies"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_type": "IN_TRUNK",
+        "variants": [
+          "dans le coffre",
+          "pour le coffre"
+        ]
+      },
+      {
+        "relation_type": "ON_REAR_SEAT",
+        "variants": [
+          "sur la banquette arriere",
+          "sur le siege arriere"
+        ]
+      },
+      {
+        "relation_type": "THROUGH_SIDE_DOOR",
+        "variants": [
+          "par la porte laterale",
+          "porte laterale"
+        ]
+      },
+      {
+        "relation_type": "BEHIND_SEATS",
+        "variants": [
+          "derriere les sieges",
+          "derriere les sieges arriere"
+        ]
+      }
+    ],
+    "ambiguous_configuration_phrases": [
+      "j hesite entre",
+      "quelle option choisir",
+      "lequel choisir",
+      "laquelle choisir"
+    ]
+  },
+  "marketplace": {
+    "temporal_mode": "CROSS_SECTIONAL_ONLY",
+    "forbidden_inferences": [
+      "SUPPLY_VELOCITY",
+      "OFFER_GROWTH",
+      "RECONSTRUCTED_SUPPLY_HISTORY",
+      "TIMING_GAP",
+      "MARKET_SHARE",
+      "API_TOTAL_AS_MARKET_VOLUME"
+    ]
+  },
+  "governance": {
+    "profile_is_semantics_not_truth": true,
+    "model_review_may_propose_not_decide": true,
+    "same_listing_rule_required": true,
+    "no_market_absence_from_returned_sample": true,
+    "no_automatic_commercial_execution": true
+  }
+}

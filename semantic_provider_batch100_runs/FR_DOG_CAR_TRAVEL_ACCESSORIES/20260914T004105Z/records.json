@@ -1,0 +1,5371 @@
+[
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 1381,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_a42b449f4ad9019c372b2222",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_a42b449f4ad9019c372b2222",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "e6b5bc911c7542a84b6f0b3ea4ca28f6b260273676bc889c59bed96f3feaaee5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 361,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_ba926c18da8b1827b1d1c93f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_ba926c18da8b1827b1d1c93f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 383,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_23b06867c9945eb401bae1c5",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_23b06867c9945eb401bae1c5",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 382,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_34b3f209cb48866c5657623e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_34b3f209cb48866c5657623e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "583beadea453d595fde58a76016feaadf380a7462119fd954aa755a6fc379441",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 803,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_19e0dc9b54b9942e4f0a30f8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_19e0dc9b54b9942e4f0a30f8",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-11-23",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "eeb1aed5c68d9baa13356813ce0e915b4e0b9edd40022460153ded0c44f4924d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 473,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_396f7ecddc330ca99e4ce7af",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_396f7ecddc330ca99e4ce7af",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-06-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 429,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9d7f91e0714cdfa587c696b0",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9d7f91e0714cdfa587c696b0",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 573,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "549754ba04b0cd0733da090d5b9bcdcd87f983b511c36deab520b6030d08cbac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 537,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_5c3d386109c3149dec08732f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_5c3d386109c3149dec08732f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-02-15",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 380,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9879a5c4ce6fb68434956a28",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9879a5c4ce6fb68434956a28",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "862c92b1ffbf16b25b2d54360d1b5e883bf0d67c5ef2645ca3748ba12c0fecce",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 366,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_0dccee62aec43ff7072ed59c",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_0dccee62aec43ff7072ed59c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|137689035694|435718609626",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 804,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_1019564d785ec23f77b93599",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_1019564d785ec23f77b93599",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|237056798375|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0eb29ac19ea43026e9396c41535813588132cf77d3f3dc7901e80620d9d4925e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 372,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_489a95fc55e4d99248d28c2c",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_489a95fc55e4d99248d28c2c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227312220017|526518853676",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "67249ee3ee17eb6c17b0960436efcac77eda03984a18f9e7f56ed3bfe69a3901",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 402,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_bfd58c0587280df4b17c3853",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_bfd58c0587280df4b17c3853",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|293099731554|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 698,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_af0b05cc282d0bad01faa07e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_af0b05cc282d0bad01faa07e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|318555310453|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "d58679cc92a7834e1f8522c2b3c506c4baf9bc32a44eb967d67da55fa1888692",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 404,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_cee1e883258d80950b630e8e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_cee1e883258d80950b630e8e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|327180587780|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9eab4826dae88a8f088d904d4cced2cfe59eff5062981685151459e093eba6cd",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 416,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_1d2ed11be223aa061d2bb44f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_1d2ed11be223aa061d2bb44f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|188730909111|696041956945",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0a78bb0fb4cd072d86072c32bf7828f14492784320c65da9d62b2d4d9724ac84",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 397,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b83795f1ad79a218ead621b8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b83795f1ad79a218ead621b8",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|297987411535|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "55c39f0f169dd02ec4a6f9c1327660a17d435cfb73a0b381bd7503db377cfbd9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 820,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_423fdf41ac5a02ed7f0362e3",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_423fdf41ac5a02ed7f0362e3",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|127338905980|429052738145",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "54521ffe2ed6fe4c8ddb89b18dc64f5f2856c2fc0b1051ee417ae8ef97406e37",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 373,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_a739e0fbca941524ee4193cc",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_a739e0fbca941524ee4193cc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227445737687|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "904a44155cf2b185d38c262e78e23d741a8b8b7016b6e7a7a40d1cfb4d1d0c84",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 831,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_ab8b8c36ee571d7e39141b32",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_ab8b8c36ee571d7e39141b32",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugzpcvm5xrFygc3gRYN4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "f5733e6a507a7448b4146e9bd6e76b2196c9819e39c26b8fd56d9ce1851d00d8",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 2112,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_eba8638de39177817409cbf8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_eba8638de39177817409cbf8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzFMF5yqzA3XKn1DH14AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "0db8551e0444d50f60b744a77d1440384df238cb5f00fb112ee943c5f2053323",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 492,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_04d70707a268efae27091729",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_04d70707a268efae27091729",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxkhV_xf1j1pY_vVox4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "d30adf5ad60abd9ceeb4c53dfa0c0aa4670f0b45cb8c07328190a9f497118365",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 480,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_5eb38c46e3cfbd55bcb5f4ca",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_5eb38c46e3cfbd55bcb5f4ca",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzpISAuJUsgE7wSEVd4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c3756537be5b87b89db2d112dc76f8546352c7021511beb2293ebbaa8b3444f8",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 379,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_dcbf9a21973363ca98ef41da",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_dcbf9a21973363ca98ef41da",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "40ee9aff248e8e66bfcf6a140f6989992d092344e1939f57fb2f6f993550e89e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 832,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_f81009cefd06aab5cff8ec5b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_f81009cefd06aab5cff8ec5b",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugz256dvGHjcEHDAJvV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "3040224ecead16d4d4c57fdfafc2997572f65e588ec7088f4555acaabc052963",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 606,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_eb46fd6f9c437ef62492090b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_eb46fd6f9c437ef62492090b",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyxKnassME0KyJoCJN4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2222889bc6395f93fa203311045c04b8873b0e01a6da62ef590779d16097a116",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 307,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_5482e3450ad55b34416a00f3",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_5482e3450ad55b34416a00f3",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxaUAfc0HXaee9lfpJ4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "CONVERSATIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "6346e503d332cc58cea3b380b75c647f406a004eab7ed0c69dec2126d4c8fc78",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 691,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_cf339e8abd7225f648901744",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_cf339e8abd7225f648901744",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgwJRheBugjU31ugO2F4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "0d06520ca1ac8ee24df3b1ea4728ddab9e53e16638dd8e1ea21036e1c699d06f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 361,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_d8329bf3b6dc8de3913f20f8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_d8329bf3b6dc8de3913f20f8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgzP1M1l4b5sC_k6nYF4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 529,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_e49dec4eee41141ed5613e34",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_e49dec4eee41141ed5613e34",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "caf29380ae7b970ee095e43c452fbfc28f61d8442eaca612f75f0fe6d7c8aaa5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 1354,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_d73e16ed51aec98643bfcb61",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_d73e16ed51aec98643bfcb61",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-09-21",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "549754ba04b0cd0733da090d5b9bcdcd87f983b511c36deab520b6030d08cbac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 330,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_d6c0b1b37deb6a7fcd557f1a",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_d6c0b1b37deb6a7fcd557f1a",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-02-15",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "66e20e5e95380c32ee6eeb24fa7675d4e153ab9238e03a36228a532d5d0bad91",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 331,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_25a5050cf176556c3293fd55",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_25a5050cf176556c3293fd55",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-07-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "d6eab2569b8e4a489ded1feb70b29f774c02f0d4a0ce8fb48c141d05eed171ac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 363,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_2bcb2eb152cd26e883e7adb1",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_2bcb2eb152cd26e883e7adb1",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-12-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "d6eab2569b8e4a489ded1feb70b29f774c02f0d4a0ce8fb48c141d05eed171ac",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 659,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_5ee29573f215debc611b8f91",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_5ee29573f215debc611b8f91",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-12-28",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "3557ef672b9713c888f88342c48fe968b340dbc123d49679cb6f3e0fb64c24c7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 434,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_acb28a98e92965b230e66d95",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_acb28a98e92965b230e66d95",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2025-10-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "e6b5bc911c7542a84b6f0b3ea4ca28f6b260273676bc889c59bed96f3feaaee5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 392,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_d935e0771e07e45df2cdb6c1",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_d935e0771e07e45df2cdb6c1",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-03-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "647bf6b8d19dbdc2d1d003bc1ef4f5d16a203dd31b30fbb2642a8ff14e8ffd9a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 330,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_c451ebd0eb77bb5fd0a47671",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_c451ebd0eb77bb5fd0a47671",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-05-31",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "6f1c2bbac6d5f0fe413de534532512acc1ba45b88731414f2a84a342eb62a512",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 589,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_8f15364126d598d42065c7f7",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_8f15364126d598d42065c7f7",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-07-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "f971915a056986dae94e85230b66e4f98c4cc5d19ae9366bc3da14606e94c961",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 370,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b8f64866f576379fa09176d9",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b8f64866f576379fa09176d9",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-10-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "ae37db99b0ff91f4548a14539d82adcdf5fabb2ce211789f96191c9b1f35755f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 390,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_fdc2d921be7818240a06d3f5",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_fdc2d921be7818240a06d3f5",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-05-10",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "220579d27ec65de8dca3bf4de2d1dc73439a6b585b6f4eb519d007dbf1ac794d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 343,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9263731ba412401bdc076db0",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9263731ba412401bdc076db0",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:1:2026-02-22",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "293f6ad3c3b8cf5bec484cf0cb0d6cff5ea4a7ace3d93c2751f6469ab291a481",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 619,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_f77e54a402df7cf2e5eea9ee",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_f77e54a402df7cf2e5eea9ee",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-07-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "14cb5006998df8540084f9e61f0c0fb0eb95d296704ba165b32072ef4db8b78a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 285,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_81abc2439253f774d1af3e4c",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_81abc2439253f774d1af3e4c",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-03-01",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "5d7b3c397b8f1896e593a3fbfc57b09b11908f8815981e2ab77433dad99f467e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 351,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9d7b48ee812846e2655259ed",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9d7b48ee812846e2655259ed",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2025-10-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "03872fad940b45defa75c04654f95c2b4a239b6dc7aa8f921e0efc0e8e86fa07",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 423,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_41f0c6f5df9593c2724654be",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_41f0c6f5df9593c2724654be",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-02-08",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "5d7b3c397b8f1896e593a3fbfc57b09b11908f8815981e2ab77433dad99f467e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 402,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_320a94bc9dde2824a328cc71",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_320a94bc9dde2824a328cc71",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-10-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "b9427b9c446866dedd4b452112665f25a1b14a96f90abdbf157bd04a8884258a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 621,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_f9c49f5129247961f1ab01bb",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_f9c49f5129247961f1ab01bb",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-05-24",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "4616df8d868618409a324f4a029c4ac9567e9e808fd2b1e02390b765b4e56ac4",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 340,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_c6560315fd3de6a81d3f709e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_c6560315fd3de6a81d3f709e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-06-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "b7bc6fadf7eb944f0ecc087dca77bfbd9718a91fa93ee2e977dc18da1300f10e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 384,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_6310920e537bc078e1660fa8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_6310920e537bc078e1660fa8",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2026-03-08",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7350b8ac16c541b2bce7fdc3ed576bff9b4fccc816592aa413323f399b006ed7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 395,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b97f839c6460e7c44b781279",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b97f839c6460e7c44b781279",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2025-09-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "3557ef672b9713c888f88342c48fe968b340dbc123d49679cb6f3e0fb64c24c7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 710,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_0221292da9f7a410ea587746",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_0221292da9f7a410ea587746",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2025-10-05",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "7c7b6d2d3dd263b87adceb885091ef96f682348b471b5835e7ff9980f272e3f3",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 332,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_968fef16de274ccddba3c35f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_968fef16de274ccddba3c35f",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:4:2026-08-02",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "ae33294a9c89d45d358c50ff73ba5eaa1f0d00a9dac8e36c02b1f11fe77cb865",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 971,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_768e1ebb85994f5340aaaaaf",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_768e1ebb85994f5340aaaaaf",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-11-16",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "66e20e5e95380c32ee6eeb24fa7675d4e153ab9238e03a36228a532d5d0bad91",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 606,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_f5ea94af5f7f30577c3dfaaa",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_f5ea94af5f7f30577c3dfaaa",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-07-12",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "6ab41e64fe5c7bf28119c939c7287721e2e6dad7505de6abb1042851d71ce1e5",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 311,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_caddbe49a5491ab2e71c6398",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_caddbe49a5491ab2e71c6398",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-06-21",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "69c7ed31acd0abe9c5bc52044dc53b93091fd1967808d5e44009626ccbe0e533",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 850,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_8f4c0cf3d6469fd24b5f5002",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_8f4c0cf3d6469fd24b5f5002",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-12-07",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "df0667992fa58d49cb213a5244f37b3d91344a2c85ad1796e7dc599709073321",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 343,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_6d393218895e78d69c78b3bd",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_6d393218895e78d69c78b3bd",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:2:2025-12-14",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "5b12c3ecb7b3351898e21a6cdb9f0bec22d6dbb6303ac8338595174bec4f8389",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 308,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_fef6eee5c603ed421e3762b5",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_fef6eee5c603ed421e3762b5",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|205361956870|506510507006",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "010a900469fed63af43fce90bffff332f35e126cd8ff2320401e4ca56af9562e",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 316,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_850822228077bed0c7fbd91d",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_850822228077bed0c7fbd91d",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|127286277147|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9f9dc53ddbef9ab4ca13a3d82ddf3c36a4c6ab6220c2fada527733c7ff30fe0d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 625,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_96d549a642d92930d26c1a04",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_96d549a642d92930d26c1a04",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128036861770|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "fc6b17d0d117acdeca48babcb5ac3829ad8f9422b184b7007de90b71931dc532",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 347,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_1bfc251a9a6554295fcf1451",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_1bfc251a9a6554295fcf1451",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|147491140554|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "11385476c038af67de08277e2ad113fd09b88675b0a66a107bef79327577436b",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 370,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b91681fec2e1ab0ef9a4be9b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b91681fec2e1ab0ef9a4be9b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128035041869|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "149f4fcd3318e065e1879c6da9d5ec5422e9723ca7563bfc53c21aaab81e08b1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 366,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_e026ba28076afc533b852a47",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_e026ba28076afc533b852a47",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|168669998265|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "04292e5aa4f9b046c3f291bf1bfe27e7e0e7c363f2e96f2b4f041df8445974c9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 2610,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_ad5374641872dc0119f06122",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_ad5374641872dc0119f06122",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206456332724|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "cdefe6f818a95fdbe537276b238b9eabc9c59a690422e22fa59e05a37a026b11",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 604,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_42b0ff52eb63c894e3bf6f76",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_42b0ff52eb63c894e3bf6f76",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|365088712836|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "e50b3d9897f218fc1439c7f3768d76161549a76e5e734ba5d8b4ddf12e9cb3a4",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 392,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_50cd4f729f673311b7a0fdbc",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_50cd4f729f673311b7a0fdbc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|166873517293|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "635c7fda2c52464eeaba5fe78c0015ed06dbf1e686a2e0b474e43ed1d7420822",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 803,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9e439b01bed39dc1226e6ab9",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9e439b01bed39dc1226e6ab9",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227513275587|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "ebe575f4550087d5bcf8793514b0b73fd488a8316f5891f75b9ad458f06f9add",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 300,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_62e0c7b0a113da871987a7e3",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_62e0c7b0a113da871987a7e3",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|278357711305|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "381b088219b9122fbe3e4c2b0b1975696b4d6b344e1d56a30cf2f6c3cc49ac51",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 342,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_1d898ed2e02bc76481181d1a",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_1d898ed2e02bc76481181d1a",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|227517906270|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "888ea09c4150ce0355a0a430ba0fdd36d2ef0d5dd2c484ed219b9e80b1d73e26",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 724,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_0d6177ef377bf04a91a00f2c",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_0d6177ef377bf04a91a00f2c",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|277993163197|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "0116c36d2920bf063f2d165358cc81648300967f65585d0c5cdb408b9e24a0df",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 443,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_02454966a1310d5060410695",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_02454966a1310d5060410695",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128035614785|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "1683cce08fdb4cf306896d22e8a50039ac5892a6ef778f3a58fcff56f28b4caf",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 368,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_52a093782ca1480741f1d935",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_52a093782ca1480741f1d935",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128034802911|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "a0715dfb25319ff31583872613a6dcfd026cf8328324c273ee4282c7e636e6da",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 390,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_171323bc76984d33e121940b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_171323bc76984d33e121940b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|128013512656|429210149081",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "26fc0b9e67555fa65440ca970002e6b85ce8a36dfbe48104b57ecfb9c4222407",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 626,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_0f4d5617dccf6b2bc484111b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_0f4d5617dccf6b2bc484111b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|800106589400|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "00fb253a2a25e5dd62e092417b32c168836185a17617d82f87fcdaba82931fd7",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 419,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_938379f4a1b08515bf7a90e2",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_938379f4a1b08515bf7a90e2",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|144307908863|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "1b5dc23913f586051a6180dd8e3d86452f91a945f60f194ab67606518819505c",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 416,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_4d5e0c235362555e74f4db03",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_4d5e0c235362555e74f4db03",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|800153864805|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "afcfa4910e4844629d38b64fc3dc09dbf29134158ad99d9d394511852ae8836d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 392,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b3f9ad5cd61af228c8f11bb6",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b3f9ad5cd61af228c8f11bb6",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|336692597694|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "b8ee28f2b62f553260f753c635ea8150e700dbccfc2a7cc0c9cfa4831963c108",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 548,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_bcf5c7d720589761a712554f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_bcf5c7d720589761a712554f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|168677440283|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3025a1250f342563ef47f99e3404cb43909b9577696b3477bcf7ab2bb75dc877",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 346,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_7852aa5cffab7dcf10cdbe1b",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_7852aa5cffab7dcf10cdbe1b",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|376326664112|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "a9647e039189c0c8a57fdc7ce901682b42305dc543070625791f1fb5519ae1e9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 338,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_960f013d34b08163eeb5a9dc",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_960f013d34b08163eeb5a9dc",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|336719219116|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3f89903161317b8cbe88601a47ac0f6f87e44a3200621afb953e38668e234d33",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 549,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_557749f004e397bd858e964f",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_557749f004e397bd858e964f",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|286169852530|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9e5249eedf2f664cd41de179bc8ef2b22e95c2ffb606ca2ec9ca22e864a2e416",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 614,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206474913683|507166695100",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "d649edc0ed0a3add423ea58cafd67304109c1a32e9168b189098517add081593",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 419,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_6cbe1d3a36adbc84de4f00d6",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_6cbe1d3a36adbc84de4f00d6",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|307161882645|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "e6f6d4bccde26fe94001835ca5540603f761594ff570ef6192f91f62fde39686",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 328,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_213f4f15bb8a12ab93f0f9a1",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_213f4f15bb8a12ab93f0f9a1",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|397349307442|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "dfbb69540410bfdc6a2bb431b2ea191eed017ce27740a41d0c7ad6f41a269493",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 407,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_b3f868fb49c66370252a6c08",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_b3f868fb49c66370252a6c08",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|357216427158|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3282941fbe0c8c63ee53dc680f4935a81c71abcbe06ec640671fa592a8fed04d",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 825,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_30cf0b809c5e572ae9d8763d",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_30cf0b809c5e572ae9d8763d",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206402706140|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "85d866ac256d201319a6e2a6ae6001130b74bc07fb7d25afbfca91f52e891081",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 394,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_456ec5b909b9f3ab53e000b1",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_456ec5b909b9f3ab53e000b1",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgywGvfXdePVfXXwpGx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "516d8d3ca805ecc7d80535c1e4d4ed1710b8e269dc0953f103b5d51bd8b0149f",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 325,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_8826f3e2658e9e257a47266d",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_8826f3e2658e9e257a47266d",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugwae5k3dGtcFSrZVLt4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2b1c62207d7ed370e162b1678e4ab87f3701d3e069b9540d199c912847e35671",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 328,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_64bfd7a5e6a23a154559d338",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_64bfd7a5e6a23a154559d338",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyF17RM0VfpLLpb1Ep4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "268ae0a4b7200db47522801f4a955c3fae99191ab0f7e6e0fa3a894928e7625a",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 866,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_3814c4b4f4f427955f37a175",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_3814c4b4f4f427955f37a175",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxtWAeQMyI_Pp3l5G94AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "4bba299104e11199e8224a31bff8aa56d483d51b5448110cd8154239528775bb",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 354,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_501702b4f40881328a81b817",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_501702b4f40881328a81b817",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugxd2XHsFUnR-G7xEJV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "9c3e9ce481b6a56b15f0fc4ae50ac28ed64413659328f8f98db38e92565d1380",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 400,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_66e85c5c17c586b8647b4ddf",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_66e85c5c17c586b8647b4ddf",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgwjHUgCPUERiE24hNR4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "46fbdcb65060db06149112f9224919f3149299719eacb408eb43240def7b3ce9",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 348,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_042472c99c156bf06b296622",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_042472c99c156bf06b296622",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxK11wBhHhunnV6aJt4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "3b7270b2d9e620723d94c5c8ec9dc0343490aaf75e8b6e82247ec2ea67736fd0",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 720,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_059975ae9a7ac68eaa40a6f5",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_059975ae9a7ac68eaa40a6f5",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugy85fHAj3HuZCprjxp4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "16211d14e380886d26579e62247ea36ab40f8ae30778fb2b6d9bcc15e97ed5b6",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 565,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_2f61dcf91d6898df6be803f8",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_2f61dcf91d6898df6be803f8",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugy4VR46D1uQ_HRduCN4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "f6c76e1ca6661834c66d8bd005f42321bb1c52368fd8b3655fa792caa3fae8ad",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 403,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_441d04b7da47450d7009a473",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_441d04b7da47450d7009a473",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxxQEw6WtngFqcAJTZ4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "AFFILIATE_MARKER",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c2d09897b62044977554c6920edd9b822a40f190fe948a611d781da583951ac1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 409,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_038fe856d5651d8107ed8a64",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_038fe856d5651d8107ed8a64",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugx0SEQ7PmLixcbgZc14AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "10868ef81183b0be22dafb0ea9db043e42299e0503bdb4ad4579aaa58ebbd2a1",
+    "normalizations": [],
+    "pass_kind": "PRIMARY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 888,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_08e64e42b3ef1dba9c340960",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_08e64e42b3ef1dba9c340960",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxJ3LcZVxdMktE55Ut4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fe180d0eb02647cede81113d087798f1567c16d311b2ed5e2dae27eb1800eec5",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 1826,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_fa8d39d02f3b7a65880efb05",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-03-29",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "bdeaa86eb6e50098021d5d99f6123a6d9ac1584f5366e03769d92427f921575e",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 341,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_9879a5c4ce6fb68434956a28",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_9879a5c4ce6fb68434956a28",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:3:2026-04-26",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "METRIC_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "SEARCH_TREND_SOURCE"
+      ]
+    },
+    "content_sha256": "fcf962b49fa08f7a1143a4725c1ff5a8d41c7c0d5dbeafbdb4b9ed5db100c1ff",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 431,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_34b3f209cb48866c5657623e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_34b3f209cb48866c5657623e",
+    "source_family": "SEARCH_TREND",
+    "source_record_id": "google-trends:ba9733cf03e7e1b8:5:2026-05-17",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "465f97a2a79e74d1504f71dd7d6fdf0303129fdcda9b566a5390494f366c9e3f",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 2379,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_af0b05cc282d0bad01faa07e",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_af0b05cc282d0bad01faa07e",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|318555310453|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "3cbaed6d7557079669e3761c8fb227f4f70aecc0b39639abed0ffe77089cebf2",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 462,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_1019564d785ec23f77b93599",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_1019564d785ec23f77b93599",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|237056798375|0",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "LISTING_ONLY",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "MARKETPLACE_SOURCE"
+      ]
+    },
+    "content_sha256": "9e5249eedf2f664cd41de179bc8ef2b22e95c2ffb606ca2ec9ca22e864a2e416",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 401,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_dbae454d9bbcb181a59c1e80",
+    "source_family": "MARKETPLACE_COMMERCE",
+    "source_record_id": "ebay-listing:v1|206474913683|507166695100",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "268ae0a4b7200db47522801f4a955c3fae99191ab0f7e6e0fa3a894928e7625a",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 406,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_3814c4b4f4f427955f37a175",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_3814c4b4f4f427955f37a175",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgxtWAeQMyI_Pp3l5G94AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "c3756537be5b87b89db2d112dc76f8546352c7021511beb2293ebbaa8b3444f8",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 408,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_dcbf9a21973363ca98ef41da",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_dcbf9a21973363ca98ef41da",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyFpL8_UKuxxwAt1Fx4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "2b1c62207d7ed370e162b1678e4ab87f3701d3e069b9540d199c912847e35671",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 695,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_64bfd7a5e6a23a154559d338",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_64bfd7a5e6a23a154559d338",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:UgyF17RM0VfpLLpb1Ep4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  },
+  {
+    "abstention_audit_flag": "PROVIDER_ERROR",
+    "content_quality": {
+      "classification": "PROMOTIONAL",
+      "classifier_version": "1.1.0",
+      "signals": [
+        "HAS_URL",
+        "PROMOTIONAL_LEXICON",
+        "COMMUNITY_SOURCE"
+      ]
+    },
+    "content_sha256": "4bba299104e11199e8224a31bff8aa56d483d51b5448110cd8154239528775bb",
+    "normalizations": [],
+    "pass_kind": "REPLAY",
+    "proposal_grounding_audit": {
+      "audit_version": "1.0.0",
+      "status": "NOT_APPLICABLE",
+      "unchecked_terms": [],
+      "unsupported_components": [],
+      "unsupported_relations": []
+    },
+    "provider_result": {
+      "abstention_rationale": null,
+      "abstention_reason": null,
+      "error_code": "HTTP_400",
+      "error_detail": "provider returned non-success or non-JSON response",
+      "latency_ms": 385,
+      "model_name": "gpt-5.6-luna",
+      "model_version": "API_RESPONSE_MODEL",
+      "proposal": null,
+      "provider_name": "OPENAI_RESPONSES",
+      "raw_response_sha256": "8feb8f48b3dc4029800afe869c55c3aa7593489b9496239192eb9a72822b0a18",
+      "request_id": "semreq_501702b4f40881328a81b817",
+      "schema_version": "1.0.0",
+      "status": "ERROR",
+      "usage": {
+        "currency": "USD",
+        "estimated_cost": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null
+      }
+    },
+    "request_id": "semreq_501702b4f40881328a81b817",
+    "source_family": "COMMUNITY_CONVERSATION",
+    "source_record_id": "youtube-comment:Ugxd2XHsFUnR-G7xEJV4AaABAg",
+    "validated_proposal": null,
+    "validation_failures": [],
+    "validation_status": "PROVIDER_ERROR"
+  }
+]
