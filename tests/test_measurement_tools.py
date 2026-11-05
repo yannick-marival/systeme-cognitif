@@ -8,6 +8,7 @@ Tests three critical requirements:
 3. Budget enforcement (ceiling actually stops provider calls)
 """
 import json
+from dataclasses import dataclass
 from pathlib import Path
 import pytest
 
@@ -20,6 +21,21 @@ from run_funnel_metrics import (
     estimate_reading_time_minutes,
     FunnelMetrics,
     run_prefilter_stage
+)
+
+# Import production code for budget enforcement
+from opportunity_engine.semantic_provider import (
+    ProviderBudget,
+    ProviderBudgetLedger,
+    ProviderBudgetExceeded,
+)
+
+# Import production code for source span verification
+from opportunity_engine.demand_boundary import (
+    DemandBoundaryProposal,
+    DemandBoundaryError,
+    source_bound,
+    canonicalize_unique_verbatim,
 )
 
 
@@ -97,61 +113,133 @@ class TestAccountReconciliation:
 
 
 class TestSourceSpanVerification:
-    """Test that source spans must realign exactly to source text."""
+    """Test that source spans must realign exactly to source text using PRODUCTION code."""
 
-    def test_span_realignment_exact_match(self):
-        """Exact span from source should pass."""
-        source_text = "We need a better calendar application for our team."
+    def test_source_bound_exact_match(self):
+        """Exact span with correct offsets should pass source_bound()."""
+        observation_text = "We need a better calendar application for our team."
         span = "better calendar application"
+        start = observation_text.index(span)
+        end = start + len(span)
 
-        # Find span in source
-        start_offset = source_text.find(span)
-        assert start_offset != -1  # Span found
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span,
+            exact_source_span_start=start,
+            exact_source_span_end=end,
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="User needs better calendar",
+            language="en",
+            diagnostic_confidence=0.9
+        )
 
-        # Verify byte-for-byte match
-        extracted = source_text[start_offset:start_offset + len(span)]
-        assert extracted == span
+        # Production code: source_bound() must return True
+        assert source_bound(proposal, observation_text)
 
-    def test_span_realignment_normalization_fails(self):
-        """Normalized span (lowercased, stripped) should NOT match if source differs."""
-        source_text = "We Need A Better Calendar"
-        span_normalized = "need a better calendar"  # Lowercase
+    def test_source_bound_wrong_offsets_fails(self):
+        """Span with wrong offsets should FAIL source_bound()."""
+        observation_text = "We need a better calendar application"
+        span = "better calendar"
 
-        # This should NOT be accepted - case differs
-        assert source_text.find(span_normalized) == -1
+        # Use WRONG offsets (point to wrong part of text)
+        start = 0  # Points to "We need a bette" not "better calendar"
+        end = start + len(span)
 
-    def test_span_realignment_whitespace_fails(self):
-        """Span with different whitespace should NOT match."""
-        source_text = "We need a better calendar"
-        span_extra_space = "need  a  better"  # Extra spaces
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span,
+            exact_source_span_start=start,
+            exact_source_span_end=end,
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="Test",
+            language="en",
+            diagnostic_confidence=0.9
+        )
 
-        # This should NOT be accepted - whitespace differs
-        assert source_text.find(span_extra_space) == -1
+        # Production code: source_bound() must return False (wrong offsets)
+        assert not source_bound(proposal, observation_text)
 
-    def test_span_realignment_unicode_exact(self):
-        """Unicode spans must match byte-for-byte."""
-        source_text = 'We need "better" quotes — not straight ones'
-        span = '"better" quotes'
+    def test_source_bound_normalized_text_fails(self):
+        """Normalized span (lowercase) should FAIL source_bound() if source differs."""
+        observation_text = "We Need A Better Calendar"
+        span_normalized = "need a better calendar"  # Lowercase - NOT in source
 
-        # Find span in source
-        start_offset = source_text.find(span)
-        assert start_offset != -1
+        # Can't even find it
+        assert observation_text.find(span_normalized) == -1
 
-        # Verify byte-for-byte match with Unicode
-        extracted = source_text[start_offset:start_offset + len(span)]
-        assert extracted == span
-        assert extracted.encode('utf-8') == span.encode('utf-8')
+        # If we try with wrong offsets, source_bound() will fail
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span_normalized,
+            exact_source_span_start=0,
+            exact_source_span_end=len(span_normalized),
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="Test",
+            language="en",
+            diagnostic_confidence=0.9
+        )
 
-    def test_span_realignment_emoji_exact(self):
-        """Emoji in spans must match exactly."""
-        source_text = "I want 🎉 celebration mode in the app"
-        span = "🎉 celebration"
+        # Production code: source_bound() must return False
+        assert not source_bound(proposal, observation_text)
 
-        start_offset = source_text.find(span)
-        assert start_offset != -1
+    def test_canonicalize_unique_verbatim_corrects_offsets(self):
+        """canonicalize_unique_verbatim() should correct offsets if span is unique."""
+        observation_text = "We need a better calendar application for our team."
+        span = "better calendar"
 
-        extracted = source_text[start_offset:start_offset + len(span)]
-        assert extracted == span
+        # Provide WRONG offsets
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span,
+            exact_source_span_start=0,  # WRONG
+            exact_source_span_end=len(span),  # WRONG
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="Test",
+            language="en",
+            diagnostic_confidence=0.9
+        )
+
+        # Production code: canonicalize should correct offsets
+        canonical, normalizations = canonicalize_unique_verbatim(proposal, observation_text)
+
+        # Should have corrected offsets
+        assert source_bound(canonical, observation_text)
+        assert "CANONICALIZED_UNIQUE_EXACT_SOURCE_SPAN_OFFSETS" in normalizations
+
+    def test_canonicalize_non_unique_span_fails(self):
+        """canonicalize_unique_verbatim() should FAIL if span appears multiple times."""
+        observation_text = "better and better and better still"
+        span = "better"  # Appears 3 times
+
+        # Give WRONG offsets to force canonicalization attempt
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span,
+            exact_source_span_start=999,  # WRONG offset
+            exact_source_span_end=999 + len(span),  # WRONG offset
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="Test",
+            language="en",
+            diagnostic_confidence=0.9
+        )
+
+        # Production code: canonicalize must raise DemandBoundaryError (span not unique)
+        with pytest.raises(DemandBoundaryError, match="not uniquely canonicalizable"):
+            canonicalize_unique_verbatim(proposal, observation_text)
+
+    def test_canonicalize_span_not_in_text_fails(self):
+        """canonicalize_unique_verbatim() should FAIL if span not in text at all."""
+        observation_text = "We need a better calendar"
+        span = "MISSING_SPAN"  # Not in text
+
+        proposal = DemandBoundaryProposal(
+            exact_source_span=span,
+            exact_source_span_start=0,
+            exact_source_span_end=len(span),
+            proposed_signal_type="FEATURE_REQUEST",
+            semantic_rationale="Test",
+            language="en",
+            diagnostic_confidence=0.9
+        )
+
+        # Production code: canonicalize must raise DemandBoundaryError
+        with pytest.raises(DemandBoundaryError, match="not uniquely canonicalizable"):
+            canonicalize_unique_verbatim(proposal, observation_text)
 
 
 class TestReadingTimeEstimation:
@@ -227,69 +315,154 @@ class TestPrefilterLogic:
 
 
 class TestBudgetEnforcement:
-    """Test that budget ceilings actually stop execution."""
+    """Test that budget ceilings actually stop execution using PRODUCTION code."""
 
-    def test_budget_ceiling_concept(self):
-        """Demonstrate budget ceiling logic (integration test would use real provider)."""
-        # This is a unit test of the budget concept
-        # Full integration test would require mocking provider calls
+    @dataclass
+    class MockRequest:
+        """Minimal mock of SemanticRequest for testing."""
+        input_characters: int
 
-        class MockBudget:
-            def __init__(self, max_cost):
-                self.max_cost = max_cost
-                self.spent = 0.0
+    @dataclass
+    class MockResult:
+        """Minimal mock of ProviderResult for testing."""
+        proposal: dict | None
+        usage: "TestBudgetEnforcement.MockUsage"
 
-            def can_call(self, cost):
-                return self.spent + cost <= self.max_cost
+    @dataclass
+    class MockUsage:
+        """Minimal mock of ProviderUsage."""
+        total_tokens: int | None
+        estimated_cost: float | None = None
 
-            def record_call(self, cost):
-                if not self.can_call(cost):
-                    raise RuntimeError("Budget exceeded")
-                self.spent += cost
+    def test_max_requests_ceiling_enforced(self):
+        """ProviderBudgetLedger must enforce max_requests ceiling."""
+        budget = ProviderBudget(
+            max_requests=3,
+            max_input_characters=1_000_000,
+            max_output_characters=1_000_000
+        )
+        ledger = ProviderBudgetLedger(budget=budget)
 
-        budget = MockBudget(max_cost=1.0)
+        # First 3 requests should succeed
+        for i in range(3):
+            request = self.MockRequest(input_characters=100)
+            ledger.reserve_request(request)
 
-        # First few calls should succeed
-        budget.record_call(0.3)
-        budget.record_call(0.3)
-        budget.record_call(0.3)
-        assert budget.spent == pytest.approx(0.9, abs=0.01)
+        assert ledger.requests == 3
 
-        # Next call should fail (would exceed budget)
-        with pytest.raises(RuntimeError, match="Budget exceeded"):
-            budget.record_call(0.2)
+        # 4th request should FAIL
+        request = self.MockRequest(input_characters=100)
+        with pytest.raises(ProviderBudgetExceeded, match="max_requests exceeded"):
+            ledger.reserve_request(request)
 
-        # Budget was not exceeded
-        assert budget.spent == pytest.approx(0.9, abs=0.01)
+        # Request count did not increment
+        assert ledger.requests == 3
 
-    def test_request_count_ceiling(self):
-        """Test request count ceiling."""
-        class MockRequestCounter:
-            def __init__(self, max_requests):
-                self.max_requests = max_requests
-                self.count = 0
+    def test_max_input_characters_ceiling_enforced(self):
+        """ProviderBudgetLedger must enforce max_input_characters ceiling."""
+        budget = ProviderBudget(
+            max_requests=100,
+            max_input_characters=500,
+            max_output_characters=1_000_000
+        )
+        ledger = ProviderBudgetLedger(budget=budget)
 
-            def can_call(self):
-                return self.count < self.max_requests
+        # First request: 300 chars - OK
+        request1 = self.MockRequest(input_characters=300)
+        ledger.reserve_request(request1)
+        assert ledger.input_characters == 300
 
-            def record_call(self):
-                if not self.can_call():
-                    raise RuntimeError("Request limit exceeded")
-                self.count += 1
+        # Second request: 150 chars - OK (total 450)
+        request2 = self.MockRequest(input_characters=150)
+        ledger.reserve_request(request2)
+        assert ledger.input_characters == 450
 
-        counter = MockRequestCounter(max_requests=5)
+        # Third request: 100 chars - FAIL (would be 550 > 500)
+        request3 = self.MockRequest(input_characters=100)
+        with pytest.raises(ProviderBudgetExceeded, match="max_input_characters exceeded"):
+            ledger.reserve_request(request3)
 
-        # First 5 calls should succeed
-        for _ in range(5):
-            counter.record_call()
-        assert counter.count == 5
+        # Input characters did not increment
+        assert ledger.input_characters == 450
 
-        # 6th call should fail
-        with pytest.raises(RuntimeError, match="Request limit exceeded"):
-            counter.record_call()
+    def test_max_output_characters_ceiling_enforced(self):
+        """ProviderBudgetLedger must enforce max_output_characters ceiling."""
+        budget = ProviderBudget(
+            max_requests=100,
+            max_input_characters=1_000_000,
+            max_output_characters=250
+        )
+        ledger = ProviderBudgetLedger(budget=budget)
 
-        # Count did not increment past limit
-        assert counter.count == 5
+        # First result: ~80 chars output - OK
+        result1 = self.MockResult(
+            proposal={"key": "x" * 70},  # ~80 chars when JSON-serialized
+            usage=self.MockUsage(total_tokens=None)
+        )
+        ledger.record_result(result1)
+        assert ledger.output_characters > 0
+        first_output = ledger.output_characters
+
+        # Second result: another ~80 chars - OK (total ~160)
+        result2 = self.MockResult(
+            proposal={"key": "y" * 70},
+            usage=self.MockUsage(total_tokens=None)
+        )
+        ledger.record_result(result2)
+        second_output = ledger.output_characters
+
+        # Third result: another ~80 chars - OK (total ~240)
+        result3 = self.MockResult(
+            proposal={"key": "z" * 70},
+            usage=self.MockUsage(total_tokens=None)
+        )
+        ledger.record_result(result3)
+        assert ledger.output_characters <= 250
+
+        # Fourth result: another ~80 chars - FAIL (would exceed 250)
+        result4 = self.MockResult(
+            proposal={"key": "w" * 70},
+            usage=self.MockUsage(total_tokens=None)
+        )
+        with pytest.raises(ProviderBudgetExceeded, match="max_output_characters exceeded"):
+            ledger.record_result(result4)
+
+    def test_max_total_tokens_ceiling_enforced(self):
+        """ProviderBudgetLedger must enforce max_total_tokens ceiling when set."""
+        budget = ProviderBudget(
+            max_requests=100,
+            max_input_characters=1_000_000,
+            max_output_characters=1_000_000,
+            max_total_tokens=1000
+        )
+        ledger = ProviderBudgetLedger(budget=budget)
+
+        # First result: 600 tokens - OK
+        result1 = self.MockResult(
+            proposal=None,
+            usage=self.MockUsage(total_tokens=600)
+        )
+        ledger.record_result(result1)
+        assert ledger.total_tokens == 600
+
+        # Second result: 300 tokens - OK (total 900)
+        result2 = self.MockResult(
+            proposal=None,
+            usage=self.MockUsage(total_tokens=300)
+        )
+        ledger.record_result(result2)
+        assert ledger.total_tokens == 900
+
+        # Third result: 200 tokens - FAIL (would be 1100 > 1000)
+        result3 = self.MockResult(
+            proposal=None,
+            usage=self.MockUsage(total_tokens=200)
+        )
+        with pytest.raises(ProviderBudgetExceeded, match="max_total_tokens exceeded"):
+            ledger.record_result(result3)
+
+        # Tokens did not increment
+        assert ledger.total_tokens == 900
 
 
 if __name__ == "__main__":
