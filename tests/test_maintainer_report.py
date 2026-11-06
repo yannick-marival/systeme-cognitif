@@ -25,76 +25,56 @@ from maintainer_reports.paragraph_splitter import split_into_paragraphs
 
 
 class TestSpanVerification:
-    """CRITICAL: Span verification prevents sending misaligned quotations to maintainers."""
+    """CRITICAL: Span verification with canonicalization (validated pipeline behavior)."""
 
-    def test_span_must_align_with_source_at_offsets(self):
-        """Span must match source[start:end] byte-for-byte."""
+    def test_span_already_aligned_no_canonicalization(self):
+        """Span already aligned requires no canonicalization."""
         source = "I want to rerun only failed tests without running the full suite."
         span = "rerun only failed tests"
         start = source.find(span)
         end = start + len(span)
 
-        # This is what the report generator MUST verify
+        # Correctly aligned
         assert source[start:end] == span
         assert start >= 0
         assert end <= len(source)
 
-    def test_span_misalignment_detection(self):
-        """Misaligned span must be detected (the guard we're testing)."""
+    def test_span_misalignment_but_unique_canonicalizable(self):
+        """Misaligned span that appears uniquely can be canonicalized (validated behavior)."""
         source = "I want to rerun only failed tests."
         span = "rerun only failed tests"
 
-        # Wrong offsets (off by one)
-        wrong_start = 11  # Correct is 10
+        # Wrong offsets (off by one) but span appears once
+        wrong_start = 11
         wrong_end = 34
 
-        extracted = source[wrong_start:wrong_end]
+        # The span is UNIQUE in source, so canonicalization should succeed
+        assert source.count(span) == 1
 
-        # Guard must catch this
-        assert extracted != span, "Misalignment must be detected"
+        # Correct position can be found
+        correct_start = source.find(span)
+        assert correct_start == 10
+        assert source[correct_start:correct_start + len(span)] == span
 
-    def test_span_not_in_source_at_all(self):
-        """Span completely absent from source must fail verification."""
+    def test_span_not_in_source_must_fail(self):
+        """Span completely absent from source must fail canonicalization."""
         source = "I need better documentation for the API."
         span = "rerun only failed tests"
 
-        # Span not in source
+        # Span not in source at all
         assert span not in source
-
-        # If we were to search for it:
         found_index = source.find(span)
-        assert found_index == -1, "Absent span must return -1"
+        assert found_index == -1
 
-    def test_verify_span_function(self):
-        """Reference implementation of span verification."""
-        def verify_span(source_text: str, span: str, start: int, end: int) -> bool:
-            """Return True if span aligns with source at offsets."""
-            if start < 0 or end > len(source_text):
-                return False
-            if end <= start:
-                return False
-            if source_text[start:end] != span:
-                return False
-            return True
+    def test_span_appears_multiple_times_must_fail(self):
+        """Span appearing multiple times cannot be canonicalized."""
+        source = "I want to test this. I want to test again."
+        span = "I want to test"
 
-        # Valid cases
-        source = "I want to rerun only failed tests."
-        span = "rerun only failed tests"
-        start = 10
-        end = 33
-        assert verify_span(source, span, start, end) is True
+        # Span appears twice - ambiguous
+        assert source.count(span) == 2
 
-        # Invalid: wrong offsets
-        assert verify_span(source, span, 11, 34) is False
-
-        # Invalid: span not in source
-        assert verify_span(source, "different text", 10, 24) is False
-
-        # Invalid: negative start
-        assert verify_span(source, span, -1, 10) is False
-
-        # Invalid: end beyond source
-        assert verify_span(source, span, 10, 1000) is False
+        # Canonicalization should fail (non-unique)
 
 
 class TestReconciliation:

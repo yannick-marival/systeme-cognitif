@@ -17,7 +17,12 @@ from pathlib import Path
 # Add parent to path to import from opportunity_engine
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from opportunity_engine.demand_boundary import build_boundary_request
+from opportunity_engine.demand_boundary import (
+    build_boundary_request,
+    canonicalize_unique_verbatim,
+    DemandBoundaryError,
+    NORMALIZATION_UNIQUE_SPAN_OFFSETS,
+)
 from opportunity_engine.demand_boundary_openai_live import (
     DemandBoundaryLiveConfig,
     OpenAIResponsesDemandBoundaryClient,
@@ -120,6 +125,7 @@ def generate_report(
     # STEP 1: Classification (validated boundary detector)
     print("Classifying paragraphs (validated demand boundary detector)...")
     proposals = []
+    canonicalization_count = 0
 
     for i, para in enumerate(all_paragraphs, start=1):
         if i % 10 == 0:
@@ -145,29 +151,31 @@ def generate_report(
         # Collect PROPOSAL results
         if execution.status == "PROPOSAL" and execution.boundary_result:
             proposal = execution.boundary_result.proposal
-
-            # CRITICAL GUARD: Verify span aligns with source at declared offsets
-            # This prevents sending misaligned quotations to maintainers
-            start = proposal.exact_source_span_start
-            end = proposal.exact_source_span_end
-            span = proposal.exact_source_span
             source_text = para["text"]
 
-            if start < 0 or end > len(source_text) or end <= start:
-                raise ValueError(
-                    f"Span verification FAILED for issue #{para['issue_number']}: "
-                    f"Invalid offsets start={start}, end={end}, source_len={len(source_text)}. "
-                    f"This would send corrupted data to the maintainer."
+            # CRITICAL GUARD: Verify and canonicalize span (validated pipeline behavior)
+            # Try canonicalize_unique_verbatim() first, like the validated holdout 4.4.5
+            try:
+                canonical_proposal, normalizations = canonicalize_unique_verbatim(
+                    proposal, source_text
                 )
 
-            if source_text[start:end] != span:
+                # Track canonicalizations (like manifest 4.4.5)
+                if normalizations and NORMALIZATION_UNIQUE_SPAN_OFFSETS in normalizations:
+                    canonicalization_count += 1
+
+                # Use canonicalized span
+                span = canonical_proposal.exact_source_span
+
+            except DemandBoundaryError as exc:
+                # Canonicalization failed: span is absent or non-unique
+                # This is a real error - block generation
                 raise ValueError(
-                    f"Span verification FAILED for issue #{para['issue_number']}: "
-                    f"source[{start}:{end}] != exact_source_span. "
-                    f"Expected: {repr(span[:50])}... "
-                    f"Got: {repr(source_text[start:end][:50])}... "
-                    f"This would send a misaligned quotation to the maintainer."
-                )
+                    f"Span verification FAILED for issue #{para['issue_number']}: {exc}. "
+                    f"Span '{proposal.exact_source_span[:50]}...' is not uniquely "
+                    f"present in source text. This would send a fabricated quotation "
+                    f"to the maintainer."
+                ) from exc
 
             proposals.append({
                 "text": para["text"],
@@ -178,6 +186,7 @@ def generate_report(
             })
 
     print(f"\nClassification complete: {len(proposals)} PROPOSAL paragraphs")
+    print(f"Canonicalizations applied: {canonicalization_count} (offset corrections for unique spans)")
     print(tracker.summary())
     print()
 
@@ -313,7 +322,7 @@ def generate_report(
 
     # Save budget log
     log_path = output_dir / "budget_log.jsonl"
-    tracker.save_log(log_path, repo, timestamp)
+    tracker.save_log(log_path, repo, timestamp, canonicalization_count=canonicalization_count)
     print(f"Budget log appended: {log_path}")
 
 

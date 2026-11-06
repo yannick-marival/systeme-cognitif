@@ -58,13 +58,20 @@ class BudgetTracker:
         """Number of API calls made."""
         return len(self.executions)
 
-    def save_log(self, log_path: Path, repo: str, timestamp: str) -> None:
+    def save_log(
+        self,
+        log_path: Path,
+        repo: str,
+        timestamp: str,
+        canonicalization_count: int = 0,
+    ) -> None:
         """Append budget log entry to JSONL file.
 
         Args:
             log_path: Path to budget_log.jsonl
             repo: Repository name (owner/repo)
             timestamp: ISO timestamp of report generation
+            canonicalization_count: Number of span offset corrections applied
         """
         log_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -74,6 +81,7 @@ class BudgetTracker:
             "total_cost_usd": round(self._total_cost, 4),
             "limit_usd": self.limit_usd,
             "call_count": self.call_count,
+            "canonicalizations": canonicalization_count,
             "executions": self.executions,
         }
 
