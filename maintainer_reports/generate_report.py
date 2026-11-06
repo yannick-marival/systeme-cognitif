@@ -1,0 +1,375 @@
+#!/usr/bin/env python3
+"""Generate feature requests report for a GitHub repository.
+
+Usage:
+    python generate_report.py owner/repo --api-key YOUR_OPENAI_KEY
+
+Shadow-only tool using automated demand boundary detector.
+Budget capped at 1 USD.
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+# Add parent to path to import from opportunity_engine
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from opportunity_engine.demand_boundary import build_boundary_request
+from opportunity_engine.demand_boundary_openai_live import (
+    DemandBoundaryLiveConfig,
+    OpenAIResponsesDemandBoundaryClient,
+)
+
+from budget_tracker import BudgetTracker, BudgetExceededError
+from capability_labeler import label_requested_capability, CapabilityLabelingError
+from github_issues_adapter import fetch_issues, should_exclude_author, GitHubAPIError
+from grouping import group_by_capability, count_distinct_authors, sort_groups
+from paragraph_splitter import split_into_paragraphs, collect_length_stats
+
+
+def generate_report(
+    repo: str,
+    api_key: str,
+    output_dir: Path,
+    budget_limit: float = 1.0,
+    days_back: int = 180,
+    max_issues: int = 100,
+) -> None:
+    """Generate feature requests report for a repository.
+
+    Args:
+        repo: Repository in "owner/repo" format
+        api_key: OpenAI API key
+        output_dir: Directory for output files
+        budget_limit: Maximum USD to spend
+        days_back: How many days back to search
+        max_issues: Maximum issues to fetch
+    """
+    # Parse repo owner
+    parts = repo.split("/")
+    if len(parts) != 2:
+        raise ValueError(f"Invalid repo format: {repo} (expected owner/repo)")
+    repo_owner = parts[0]
+
+    timestamp = datetime.now(timezone.utc).isoformat()
+    date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    print(f"Generating feature requests report for: {repo}")
+    print(f"Period: {days_back} days, max {max_issues} open issues")
+    print(f"Budget limit: ${budget_limit:.2f} USD")
+    print()
+
+    # Initialize
+    tracker = BudgetTracker(limit_usd=budget_limit)
+    config = DemandBoundaryLiveConfig(
+        model="gpt-4o-mini-2024-07-18",
+        api_key=api_key,
+        input_cost_per_million=0.150,
+        output_cost_per_million=0.600,
+    )
+    client = OpenAIResponsesDemandBoundaryClient(config)
+
+    # Fetch issues
+    print("Fetching issues from GitHub...")
+    try:
+        issues = fetch_issues(repo, days_back=days_back, limit=max_issues)
+    except GitHubAPIError as exc:
+        print(f"ERROR: {exc}")
+        sys.exit(1)
+
+    print(f"Fetched {len(issues)} issues")
+
+    # Filter excluded authors
+    filtered_issues = [
+        issue for issue in issues
+        if not should_exclude_author(issue["author"], repo_owner)
+    ]
+    excluded_count = len(issues) - len(filtered_issues)
+    print(f"Excluded {excluded_count} issues (bots, repo owner)")
+    print(f"Processing {len(filtered_issues)} issues")
+    print()
+
+    # Split into paragraphs and classify
+    all_paragraphs = []
+    for issue in filtered_issues:
+        # Combine title + body
+        full_text = f"{issue['title']}\n\n{issue['body']}"
+        paragraphs = split_into_paragraphs(full_text)
+
+        for para in paragraphs:
+            all_paragraphs.append({
+                "text": para,
+                "issue_number": issue["number"],
+                "issue_url": issue["url"],
+                "author": issue["author"],
+            })
+
+    print(f"Split into {len(all_paragraphs)} paragraphs")
+
+    # Collect length stats
+    para_texts = [p["text"] for p in all_paragraphs]
+    length_stats = collect_length_stats(para_texts)
+    print(f"Paragraph length stats: min={length_stats['min']}, "
+          f"median={length_stats['median']}, max={length_stats['max']}, "
+          f"p95={length_stats['p95']}")
+    print()
+
+    # STEP 1: Classification (validated boundary detector)
+    print("Classifying paragraphs (validated demand boundary detector)...")
+    proposals = []
+
+    for i, para in enumerate(all_paragraphs, start=1):
+        if i % 10 == 0:
+            print(f"  {i}/{len(all_paragraphs)} - {tracker.summary()}")
+
+        # Build demand boundary request
+        request = build_boundary_request(
+            observation_id=f"para_{i}",
+            source_record_id=f"issue_{para['issue_number']}",
+            source_type="github_issue_paragraph",
+            source_timestamp=None,
+            observation_text=para["text"],
+        )
+
+        # Execute classification
+        try:
+            execution = client.execute(request)
+            tracker.add_execution(execution)
+        except BudgetExceededError as exc:
+            print(f"\nBudget limit reached: {exc}")
+            break
+
+        # Collect PROPOSAL results
+        if execution.status == "PROPOSAL" and execution.boundary_result:
+            proposal = execution.boundary_result.proposal
+
+            # CRITICAL GUARD: Verify span aligns with source at declared offsets
+            # This prevents sending misaligned quotations to maintainers
+            start = proposal.exact_source_span_start
+            end = proposal.exact_source_span_end
+            span = proposal.exact_source_span
+            source_text = para["text"]
+
+            if start < 0 or end > len(source_text) or end <= start:
+                raise ValueError(
+                    f"Span verification FAILED for issue #{para['issue_number']}: "
+                    f"Invalid offsets start={start}, end={end}, source_len={len(source_text)}. "
+                    f"This would send corrupted data to the maintainer."
+                )
+
+            if source_text[start:end] != span:
+                raise ValueError(
+                    f"Span verification FAILED for issue #{para['issue_number']}: "
+                    f"source[{start}:{end}] != exact_source_span. "
+                    f"Expected: {repr(span[:50])}... "
+                    f"Got: {repr(source_text[start:end][:50])}... "
+                    f"This would send a misaligned quotation to the maintainer."
+                )
+
+            proposals.append({
+                "text": para["text"],
+                "exact_source_span": span,
+                "issue_number": para["issue_number"],
+                "issue_url": para["issue_url"],
+                "author": para["author"],
+            })
+
+    print(f"\nClassification complete: {len(proposals)} PROPOSAL paragraphs")
+    print(tracker.summary())
+    print()
+
+    if not proposals:
+        print("No feature requests detected. Report not generated.")
+        return
+
+    # STEP 2: Label capabilities (non-validated auxiliary call)
+    print("Labeling requested capabilities (non-validated grouping aid)...")
+    labeled_proposals = []
+
+    for i, prop in enumerate(proposals, start=1):
+        if i % 5 == 0:
+            print(f"  {i}/{len(proposals)}")
+
+        try:
+            capability, usage = label_requested_capability(
+                prop["text"],
+                api_key=api_key,
+            )
+            labeled_proposals.append({
+                "capability": capability,
+                "exact_source_span": prop["exact_source_span"],
+                "issue_number": prop["issue_number"],
+                "issue_url": prop["issue_url"],
+                "author": prop["author"],
+            })
+        except CapabilityLabelingError as exc:
+            print(f"  Warning: Labeling failed for issue #{prop['issue_number']}: {exc}")
+            # Skip this proposal
+            continue
+
+    print(f"Labeled {len(labeled_proposals)} proposals")
+    print()
+
+    # STEP 3: Group and sort
+    groups = group_by_capability(labeled_proposals)
+    counts = count_distinct_authors(groups)
+    sorted_groups = sort_groups(groups, counts)
+
+    # STEP 4: Generate markdown report
+    report_lines = [
+        f"# Feature Requests Report: {repo}",
+        f"",
+        f"**Generated**: {date_str}",
+        f"**Period**: {days_back} days ({len(filtered_issues)} open issues analyzed)",
+        f"**Proposals detected**: {len(labeled_proposals)} paragraphs from {len(set(p['author'] for p in labeled_proposals))} distinct authors",
+        f"",
+        f"## Methodology and limitations",
+        f"",
+        f"Each issue was split into paragraphs and each paragraph was classified by an",
+        f"automated detector. This detector has NOT been validated on natural English",
+        f"text: its only measured result is on synthetic French single sentences, which",
+        f"does not transfer to this material. Treat every line below as a candidate,",
+        f"not a finding.",
+        f"",
+        f"Every quotation is reproduced verbatim from its source issue and linked, so",
+        f"each item can be verified in seconds against your own data. That verification",
+        f"is the intended quality control.",
+        f"",
+        f"Grouping by requested capability comes from a separate, non-validated model",
+        f"call. It is a reading aid, not a measurement.",
+        f"",
+        f"---",
+        f"",
+    ]
+
+    # Split into recurring (3+) and less frequent (1-2)
+    recurring = [(cap, props, count) for cap, props, count in sorted_groups if count >= 3]
+    infrequent = [(cap, props, count) for cap, props, count in sorted_groups if count < 3]
+
+    if recurring:
+        report_lines.append("## Recurring Requests (3+ authors)")
+        report_lines.append("")
+
+        for capability, props, author_count in recurring:
+            report_lines.append(f"### {capability}")
+            report_lines.append(f"**{author_count} distinct authors**")
+            report_lines.append("")
+
+            for prop in props:
+                # Truncate long spans
+                span = prop["exact_source_span"]
+                if len(span) > 150:
+                    span = span[:147] + "..."
+
+                report_lines.append(f"> \"{span}\"")
+                report_lines.append(
+                    f"- Issue #{prop['issue_number']} by @{prop['author']} "
+                    f"([link]({prop['issue_url']}))"
+                )
+                report_lines.append("")
+
+        report_lines.append("---")
+        report_lines.append("")
+
+    if infrequent:
+        report_lines.append("## Less Frequent Requests (1-2 authors)")
+        report_lines.append("")
+
+        for capability, props, author_count in infrequent:
+            report_lines.append(f"### {capability}")
+            report_lines.append(f"**{author_count} author(s)**")
+            report_lines.append("")
+
+            for prop in props:
+                span = prop["exact_source_span"]
+                if len(span) > 150:
+                    span = span[:147] + "..."
+
+                report_lines.append(f"> \"{span}\"")
+                report_lines.append(
+                    f"- Issue #{prop['issue_number']} by @{prop['author']} "
+                    f"([link]({prop['issue_url']}))"
+                )
+                report_lines.append("")
+
+        report_lines.append("---")
+        report_lines.append("")
+
+    # Footer
+    report_lines.append(f"**Budget**: ${tracker.total_cost:.4f} USD ({tracker.call_count} classification calls)")
+    report_lines.append(f"**Excluded**: {excluded_count} issues (bots, repository owner)")
+
+    # Write report
+    output_dir.mkdir(parents=True, exist_ok=True)
+    report_path = output_dir / f"{repo.replace('/', '_')}_{date_str}.md"
+
+    with open(report_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(report_lines))
+
+    print(f"Report saved: {report_path}")
+
+    # Save budget log
+    log_path = output_dir / "budget_log.jsonl"
+    tracker.save_log(log_path, repo, timestamp)
+    print(f"Budget log appended: {log_path}")
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Generate feature requests report for a GitHub repository"
+    )
+    parser.add_argument(
+        "repo",
+        help="Repository in owner/repo format (e.g., torvalds/linux)"
+    )
+    parser.add_argument(
+        "--api-key",
+        required=True,
+        help="OpenAI API key"
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path(__file__).parent / "out",
+        help="Output directory (default: maintainer_reports/out/)"
+    )
+    parser.add_argument(
+        "--budget-limit",
+        type=float,
+        default=1.0,
+        help="Budget limit in USD (default: 1.00)"
+    )
+    parser.add_argument(
+        "--days-back",
+        type=int,
+        default=180,
+        help="How many days back to search (default: 180)"
+    )
+    parser.add_argument(
+        "--max-issues",
+        type=int,
+        default=100,
+        help="Maximum issues to fetch (default: 100)"
+    )
+
+    args = parser.parse_args()
+
+    try:
+        generate_report(
+            repo=args.repo,
+            api_key=args.api_key,
+            output_dir=args.output_dir,
+            budget_limit=args.budget_limit,
+            days_back=args.days_back,
+            max_issues=args.max_issues,
+        )
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
