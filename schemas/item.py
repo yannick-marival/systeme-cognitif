@@ -43,9 +43,13 @@ class Item:
     """
     # Identité
     source: str              # "github" | "hackernews" | "youtube" | "reddit" | ...
-    item_id: str             # identifiant natif de la source
+    item_id: str             # identifiant interne stable "<source>_<12 hex>" (sha1 de
+                             # "<source>:<id natif>", base.make_article_id) ; ce N'EST PAS
+                             # l'identifiant natif, voir native_id
     url: str
-    created_at: str          # ISO 8601 : "YYYY-MM-DDTHH:MM:SSZ"
+    created_at: str          # ISO 8601 : "YYYY-MM-DDTHH:MM:SSZ". Précision réelle selon la
+                             # source : pour GitHub, le collecteur gelé ne garde que le jour,
+                             # l'heure vaut alors "T00:00:00Z" (valeur de remplissage).
 
     # Auteur (hash salé pour nLPD, Brief section 1.5)
     author_hash: str         # SHA256(salt + author_id), salt local non versionné
@@ -64,6 +68,10 @@ class Item:
     # Engagement (Brief Phase 42)
     engagement: Engagement = field(default_factory=Engagement)
 
+    # Identifiant natif lisible de la source, ex. GitHub "ollama/ollama#19777".
+    # None = la source ou l'adaptateur ne le fournit pas (pas une valeur inventée).
+    native_id: Optional[str] = None
+
     # Optionnels (hérités du schéma legacy)
     title: Optional[str] = None
     origin: Optional[str] = None  # repo/channel/subreddit
@@ -75,6 +83,7 @@ class Item:
         return {
             "source": self.source,
             "item_id": self.item_id,
+            "native_id": self.native_id,
             "url": self.url,
             "created_at": self.created_at,
             "author_hash": self.author_hash,

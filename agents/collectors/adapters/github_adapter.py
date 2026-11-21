@@ -67,18 +67,82 @@ _LINGUA_TO_ISO = {
 UNKNOWN_AUTHOR_HASH = "unknown"
 
 # Templates GitHub à retirer du texte (Brief Phase 42)
-_TEMPLATE_HEADER_RE = re.compile(r"###[^\n]*\n")  # Headers de template (### Description, etc.)
+# Issue-form field labels ("### What is the issue?") at the start of a line.
+# Anchored: a "###" in the middle of a line is content, not a template label.
+_TEMPLATE_HEADER_RE = re.compile(r"^###[^\n]*(?:\n|$)", re.MULTILINE)
 _TEMPLATE_BOLD_RE = re.compile(r"\*\*\w+\*\*:")  # **Description**:
 _TEMPLATE_COMMENT_RE = re.compile(r"<!---.*?--->", re.DOTALL)  # Commentaires HTML (peuvent être multi-lignes)
+# Issue forms write "_No response_" for every optional field left empty.
+_TEMPLATE_NO_RESPONSE_RE = re.compile(r"^[ \t]*_No response_[ \t]*$", re.MULTILINE)
+# Issue forms render an empty "logs" field as a fenced block with nothing in it.
+_FENCE_OPEN_RE = re.compile(r"^[ \t]*(`{3,}|~{3,})")
+_BLANK_RUN_RE = re.compile(r"\n{3,}")
+
+
+def _drop_empty_fenced_blocks(text: str) -> str:
+    """Remove fenced code blocks whose content is blank, and only those.
+
+    Fences are matched by walking the lines (CommonMark: a block closes on a
+    line of the same fence character, at least as long, with no info
+    string). A regex over the raw text cannot tell an empty block from the
+    end of one block followed by the start of the next, and would strip
+    the markers of two real blocks. An unclosed fence is left untouched.
+    """
+    lines = text.split("\n")
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        match = _FENCE_OPEN_RE.match(lines[i])
+        if not match:
+            out.append(lines[i])
+            i += 1
+            continue
+        marker = match.group(1)
+        closing = re.compile(r"^[ \t]*" + re.escape(marker[0]) + "{" + str(len(marker)) + r",}[ \t]*$")
+        j = i + 1
+        while j < len(lines) and not closing.match(lines[j]):
+            j += 1
+        if j == len(lines):  # unclosed: not ours to judge
+            out.extend(lines[i:])
+            break
+        if any(line.strip() for line in lines[i + 1:j]):
+            out.extend(lines[i:j + 1])
+        i = j + 1
+    return "\n".join(out)
 
 
 def _strip_github_template(text: str) -> str:
-    """Retire les marqueurs de template GitHub du texte."""
+    """Retire les marqueurs de template GitHub du texte.
+
+    Seuls les résidus de formulaire sont retirés ; les titres écrits par
+    l'auteur (« ## Steps to reproduce ») sont du contenu et restent.
+    """
+    # Issue forms often arrive with Windows line endings; "$" would not match
+    # before "\r", so every line-anchored rule below would silently miss.
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
     # Appliquer chaque pattern séparément pour éviter les interactions
     text = _TEMPLATE_HEADER_RE.sub("", text)
     text = _TEMPLATE_BOLD_RE.sub("", text)
     text = _TEMPLATE_COMMENT_RE.sub("", text)
+    text = _TEMPLATE_NO_RESPONSE_RE.sub("", text)
+    text = _drop_empty_fenced_blocks(text)
+    text = _BLANK_RUN_RE.sub("\n\n", text)
     return text.strip()
+
+
+def _compose_text(title: str, body: str) -> str:
+    """text = titre + corps : le titre porte souvent tout le besoin, et une
+    issue sans corps garde ainsi un texte qualifiable."""
+    return "\n\n".join(part for part in (title.strip(), body) if part)
+
+
+def _native_id(url: str) -> Optional[str]:
+    """Identifiant natif GitHub d'une issue : "owner/repo#number"."""
+    parsed = _parse_github_url(url)
+    if not parsed:
+        return None
+    owner, repo, number = parsed
+    return f"{owner}/{repo}#{number}"
 
 
 def _detect_language(text: str) -> tuple[str, float]:
@@ -253,8 +317,9 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
     collected_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     for article in legacy_articles:
-        # Nettoyage du texte
-        text = _strip_github_template(article.get("text", ""))
+        # Nettoyage du corps, puis texte = titre + corps
+        body = _strip_github_template(article.get("text", ""))
+        text = _compose_text(article.get("title") or "", body)
 
         # Détection de langue
         lang, lang_confidence = _detect_language(text)
@@ -282,7 +347,10 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
             views=None,  # GitHub n'expose pas les vues
         )
 
-        # Date conversion
+        # Date conversion. The frozen collector keeps only the day
+        # (created_at[:10]), so the time is lost upstream: "T00:00:00Z" is a
+        # placeholder, not the creation time. Day precision is enough for the
+        # weekly counts this feeds (deferred, documented in schemas/item.py).
         created_at = article.get("date", "")
         if created_at and "T" not in created_at:
             created_at = f"{created_at}T00:00:00Z"
@@ -290,7 +358,8 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
         item = Item(
             source="github",
             item_id=article.get("id", "unknown"),
-            url=article.get("url", ""),
+            native_id=_native_id(url),
+            url=url,
             created_at=created_at or collected_at,
             author_hash=author_hash,
             author_role=author_role,

@@ -251,7 +251,8 @@ def test_collect(mock_collector, mock_lingua_detector):
     assert item.item_id == "github_123"
     assert item.url == "https://github.com/owner/repo/issues/123"
     assert item.title == "Test Issue"
-    assert item.text == "This is a test issue."
+    assert item.text == "Test Issue\n\nThis is a test issue."  # titre + corps
+    assert item.native_id == "owner/repo#123"
     assert item.lang == "en"
     assert item.lang_confidence == 0.95
     # Enrichment unavailable -> the author is unknown: no hash is fabricated
@@ -338,3 +339,101 @@ def test_collect_preserves_iso_date(mock_collector, mock_lingua_detector):
 
     # Date doit être préservée
     assert items[0].created_at == "2026-11-21T12:30:45Z"
+
+
+# --- Phase 42 corrections: template residues, title + body, native_id -------
+
+# Shape of a real ollama issue-form body (issue 19800): one sentence of content,
+# an empty "logs" fence and four "_No response_" placeholders.
+ISSUE_FORM_BODY = (
+    "Error relocating /usr/local/bin/ollama: fcntl64: symbol not found\n\n\n"
+    "```shell\n\n```\n\n\n"
+    "_No response_\n\n\n_No response_\n\n\n_No response_\n\n\n_No response_"
+)
+
+
+def test_strip_removes_no_response_placeholders():
+    result = github_adapter._strip_github_template("Real content.\n\n_No response_\n\n_No response_")
+    assert result == "Real content."
+
+
+def test_strip_removes_empty_fenced_blocks():
+    result = github_adapter._strip_github_template("Real content.\n\n```shell\n\n```\n\n```\n```")
+    assert result == "Real content."
+
+
+def test_strip_real_issue_form_body_leaves_only_content():
+    result = github_adapter._strip_github_template(ISSUE_FORM_BODY)
+    assert result == "Error relocating /usr/local/bin/ollama: fcntl64: symbol not found"
+
+
+def test_strip_handles_windows_line_endings():
+    """Real immich bodies use CRLF; residues must still be removed."""
+    text = "Step 3.\r\n```\r\n\r\n\r\n\r\n_No response_\r\n\r\n\r\nNext field."
+    result = github_adapter._strip_github_template(text)
+    assert "_No response_" not in result
+    assert "\r" not in result
+
+
+def test_strip_keeps_two_adjacent_code_blocks_intact():
+    """The end of one block followed by the start of another is not an empty block."""
+    text = "Code:\n```\nfirst()\n```\n\n```\nsecond()\n```"
+    assert github_adapter._strip_github_template(text) == text
+
+
+def test_strip_removes_empty_tilde_fence_and_keeps_unclosed_fence():
+    assert github_adapter._strip_github_template("A\n~~~\n\n~~~\nB") == "A\nB"
+    assert github_adapter._strip_github_template("A\n```\nnot closed") == "A\n```\nnot closed"
+
+
+def test_strip_keeps_author_content():
+    """Author headers, non-empty code blocks and a mid-line ### are content."""
+    # The mid-line "###" is followed by more lines, so an unanchored pattern
+    # would eat it up to the newline.
+    text = "## Steps to reproduce\n```shell\nollama run llama3\n```\nC### is not a header.\nEnd."
+    result = github_adapter._strip_github_template(text)
+    assert "## Steps to reproduce" in result
+    assert "ollama run llama3" in result
+    assert "C### is not a header." in result
+
+
+def test_strip_residues_between_content_leave_one_blank_line():
+    """Residues in the middle of a body must not leave a hole of blank lines."""
+    text = "First part.\n\n_No response_\n\n```shell\n\n```\n\nSecond part."
+    assert github_adapter._strip_github_template(text) == "First part.\n\nSecond part."
+
+
+@patch("agents.collectors.adapters.github_adapter.github_collector")
+def test_collect_issue_without_body_keeps_its_title(mock_collector, mock_lingua_detector):
+    """Une issue sans corps n'a plus un texte vide : le titre porte le besoin."""
+    mock_collector.collect.return_value = [{
+        "id": "github_1", "source": "github", "title": "[Feature Request] Add X",
+        "url": "https://github.com/owner/repo/issues/1", "date": "2026-11-21", "text": "",
+    }]
+
+    items = github_adapter.collect("test")
+
+    assert items[0].text == "[Feature Request] Add X"
+
+
+@patch("agents.collectors.adapters.github_adapter.github_collector")
+def test_collect_issue_form_residues_never_reach_text(mock_collector, mock_lingua_detector):
+    mock_collector.collect.return_value = [{
+        "id": "github_1", "source": "github", "title": "Crash on Alpine",
+        "url": "https://github.com/owner/repo/issues/1", "date": "2026-11-21",
+        "text": ISSUE_FORM_BODY,
+    }]
+
+    text = github_adapter.collect("test")[0].text
+
+    assert text == "Crash on Alpine\n\nError relocating /usr/local/bin/ollama: fcntl64: symbol not found"
+
+
+def test_native_id_from_issue_url():
+    assert github_adapter._native_id("https://github.com/ollama/ollama/issues/19777") == "ollama/ollama#19777"
+
+
+def test_native_id_is_none_when_url_is_not_an_issue():
+    """Pas d'identifiant natif inventé quand l'URL ne le contient pas."""
+    assert github_adapter._native_id("") is None
+    assert github_adapter._native_id("https://github.com/owner/repo") is None

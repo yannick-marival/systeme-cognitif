@@ -218,3 +218,19 @@ def test_author_hash_different_user():
     item2 = Item.from_legacy_article(article, author_id="user456", salt="same-salt")
 
     assert item1.author_hash != item2.author_hash
+
+
+def test_native_id_is_serialized_and_distinct_from_item_id():
+    """native_id fait partie du contrat : toujours présent dans to_dict, null si inconnu."""
+    item = Item(source="github", item_id="github_abc123def456", native_id="ollama/ollama#19777",
+                url="https://github.com/ollama/ollama/issues/19777", created_at="2026-11-21T00:00:00Z",
+                author_hash="h", author_role="user", lang="en", lang_confidence=1.0,
+                text="t", collected_at="2026-11-21T00:00:00Z")
+    data = item.to_dict()
+    assert data["native_id"] == "ollama/ollama#19777"
+    assert data["item_id"] == "github_abc123def456"
+
+    unknown = Item(source="x", item_id="x_1", url="", created_at="2026-11-21T00:00:00Z",
+                   author_hash="h", author_role="unknown", lang="und", lang_confidence=0.0,
+                   text="", collected_at="2026-11-21T00:00:00Z")
+    assert "native_id" in unknown.to_dict() and unknown.to_dict()["native_id"] is None
