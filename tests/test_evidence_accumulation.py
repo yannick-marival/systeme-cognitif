@@ -19,10 +19,33 @@ from opportunity_engine.evidence_accumulation import (
     configuration_signature,
     run_accumulation,
 )
+from opportunity_engine.semantic_shadow import FakeProvider, run_shadow
 from reliability.contracts import ContractViolation, validate_evidence_accumulation_artifact
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SHADOW_FIXTURES = ROOT / "tests" / "fixtures" / "semantic_shadow"
+
+
+@pytest.fixture
+def phase2_semantic_run(tmp_path):
+    """Regenerate the phase-2 offline demo shadow run from versioned fixtures.
+
+    The previous on-disk run (semantic_shadow_runs/GENERIC_PHASE2_FIXTURE_MARKET/
+    .../phase2_offline_demo_20260913T002000Z, git-ignored) was lost on
+    2026-11-21. It was produced offline by the FAKE provider from these same
+    fixtures, so it is rebuilt here in tmp_path instead of read from the repo.
+    """
+    result = run_shadow(
+        project_root=ROOT,
+        market_id="GENERIC_PHASE2_FIXTURE_MARKET",
+        source_run=SHADOW_FIXTURES / "phase2_demo_source_run",
+        profile_path=SHADOW_FIXTURES / "generic_market_profile.json",
+        provider=FakeProvider.from_path(SHADOW_FIXTURES / "fake_plan.json"),
+        output_root=tmp_path / "semantic_shadow_runs",
+        shadow_run_id="phase2_offline_demo_fixture",
+    )
+    return Path(result["output_dir"])
 
 
 def _sha(text: str) -> str:
@@ -270,9 +293,9 @@ def test_lineage_mismatch_is_rejected_instead_of_repaired():
         accumulate_proposals(proposals, observations=observations, sources=sources)
 
 
-def test_existing_phase2_fixture_remains_accumulating_and_creates_no_question(tmp_path):
-    semantic_run = ROOT / "semantic_shadow_runs" / "GENERIC_PHASE2_FIXTURE_MARKET" / "phase2_demo_source_run" / "phase2_offline_demo_20260913T002000Z"
-    source_run = ROOT / "tests" / "fixtures" / "semantic_shadow" / "phase2_demo_source_run"
+def test_existing_phase2_fixture_remains_accumulating_and_creates_no_question(tmp_path, phase2_semantic_run):
+    semantic_run = phase2_semantic_run
+    source_run = SHADOW_FIXTURES / "phase2_demo_source_run"
     before_semantic = (semantic_run / "proposals.json").read_bytes()
     before_kernel = (source_run / "kernel-journal.json").read_bytes()
     result = run_accumulation(
@@ -292,9 +315,9 @@ def test_existing_phase2_fixture_remains_accumulating_and_creates_no_question(tm
     assert before_kernel == (source_run / "kernel-journal.json").read_bytes()
 
 
-def test_persisted_artifact_passes_additive_reliability_contract(tmp_path):
-    semantic_run = ROOT / "semantic_shadow_runs" / "GENERIC_PHASE2_FIXTURE_MARKET" / "phase2_demo_source_run" / "phase2_offline_demo_20260913T002000Z"
-    source_run = ROOT / "tests" / "fixtures" / "semantic_shadow" / "phase2_demo_source_run"
+def test_persisted_artifact_passes_additive_reliability_contract(tmp_path, phase2_semantic_run):
+    semantic_run = phase2_semantic_run
+    source_run = SHADOW_FIXTURES / "phase2_demo_source_run"
     result = run_accumulation(
         project_root=ROOT,
         semantic_run=semantic_run,

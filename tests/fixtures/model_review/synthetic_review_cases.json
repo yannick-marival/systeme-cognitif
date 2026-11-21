@@ -1,0 +1,58 @@
+{
+  "_fixture_note": "Synthetic model-review cases built from opportunity_engine/model_review.py and opportunity_engine/review_routing.py. One candidate per routing rule. No real authors or content. Replaces first_real_discovery_runs/20260911T172216Z (triage, kernel journal) and model_review_runs/20260911T172216Z (lost 2026-11-21, see docs/incident-2026-11-21.md).",
+  "triage_method_version": "synthetic-fixture-1",
+  "cases": [
+    {
+      "candidate_id": "gap_synthetic_strong_counterevidence",
+      "tier": "A",
+      "demand_support_descriptors": {"explicit_frustration": {"present": true}},
+      "source_record_id": "synthetic-comment:strong",
+      "content": "Synthetic comment. Actually the existing product already solves this for me.",
+      "descriptors": [
+        {"descriptor_type": "SOURCE_SELF_COUNTEREVIDENCE", "strength": "STRONG",
+         "source_excerpt": "the existing product already solves this for me",
+         "rationale": "author states the need is already met"}
+      ],
+      "expected_route": "DEPRIORITIZE_SOURCE_COUNTEREVIDENCE"
+    },
+    {
+      "candidate_id": "gap_synthetic_local_with_frustration",
+      "tier": "A",
+      "demand_support_descriptors": {"explicit_frustration": {"present": true}},
+      "source_record_id": "synthetic-comment:local-frustration",
+      "content": "Synthetic comment. Where can I find this near my town? I am tired of searching.",
+      "descriptors": [
+        {"descriptor_type": "LOCAL_CONTEXT_REQUEST",
+         "source_excerpt": "Where can I find this near my town?",
+         "rationale": "request is about local availability"}
+      ],
+      "expected_route": "KEEP_INVESTIGABLE"
+    },
+    {
+      "candidate_id": "gap_synthetic_local_unmet_only",
+      "tier": "B",
+      "demand_support_descriptors": {"explicit_unmet_request": {"present": true}},
+      "source_record_id": "synthetic-comment:local-unmet",
+      "content": "Synthetic comment. Is there a shop around here that sells this?",
+      "descriptors": [
+        {"descriptor_type": "LOCAL_CONTEXT_REQUEST",
+         "source_excerpt": "Is there a shop around here that sells this?",
+         "rationale": "request is about local availability only"}
+      ],
+      "expected_route": "DEPRIORITIZE_LOCAL_CONTEXT"
+    },
+    {
+      "candidate_id": "gap_synthetic_moderate_counterevidence",
+      "tier": "B",
+      "demand_support_descriptors": {"explicit_workaround": {"present": true}},
+      "source_record_id": "synthetic-comment:moderate",
+      "content": "Synthetic comment. My current setup mostly works, but it is clumsy.",
+      "descriptors": [
+        {"descriptor_type": "SOURCE_SELF_COUNTEREVIDENCE", "strength": "MODERATE",
+         "source_excerpt": "My current setup mostly works",
+         "rationale": "author reports a partial existing solution"}
+      ],
+      "expected_route": "INVESTIGATE_WITH_COUNTEREVIDENCE"
+    }
+  ]
+}

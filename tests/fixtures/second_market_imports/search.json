@@ -1,0 +1,1022 @@
+[
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2025-09-12,10",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2025-09-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2025-09-12",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 10,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2025-09-12",
+    "end": "2026-06-11"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-06-12,11",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-06-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2026-06-12",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 11,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-06-12",
+    "end": "2026-08-15"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-16,10",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-16T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2026-08-16",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 10,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-16",
+    "end": "2026-08-22"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-23,12",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2026-08-23",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 12,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-23",
+    "end": "2026-08-29"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-30,16",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-30T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2026-08-30",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 16,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-30",
+    "end": "2026-09-05"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-09-06,24",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-06T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:0:2026-09-06",
+   "query": "siège voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 24,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-09-06",
+    "end": "2026-09-12"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2025-09-12,11",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2025-09-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2025-09-12",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 11,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2025-09-12",
+    "end": "2026-06-11"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-06-12,12",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-06-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2026-06-12",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 12,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-06-12",
+    "end": "2026-08-15"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-16,11",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-16T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2026-08-16",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 11,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-16",
+    "end": "2026-08-22"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-23,13",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2026-08-23",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 13,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-23",
+    "end": "2026-08-29"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-30,17",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-30T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2026-08-30",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 17,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-30",
+    "end": "2026-09-05"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-09-06,25",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-06T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:1:2026-09-06",
+   "query": "protection coffre chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 25,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-09-06",
+    "end": "2026-09-12"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2025-09-12,12",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2025-09-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2025-09-12",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 12,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2025-09-12",
+    "end": "2026-06-11"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-06-12,13",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-06-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2026-06-12",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 13,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-06-12",
+    "end": "2026-08-15"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-16,12",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-16T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2026-08-16",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 12,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-16",
+    "end": "2026-08-22"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-23,14",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2026-08-23",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 14,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-23",
+    "end": "2026-08-29"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-30,18",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-30T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2026-08-30",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 18,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-30",
+    "end": "2026-09-05"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-09-06,26",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-06T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:2:2026-09-06",
+   "query": "rampe voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 26,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-09-06",
+    "end": "2026-09-12"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2025-09-12,13",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2025-09-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2025-09-12",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 13,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2025-09-12",
+    "end": "2026-06-11"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-06-12,14",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-06-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2026-06-12",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 14,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-06-12",
+    "end": "2026-08-15"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-16,13",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-16T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2026-08-16",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 13,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-16",
+    "end": "2026-08-22"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-23,15",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2026-08-23",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 15,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-23",
+    "end": "2026-08-29"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-30,19",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-30T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2026-08-30",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 19,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-30",
+    "end": "2026-09-05"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-09-06,27",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-06T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:3:2026-09-06",
+   "query": "barrière voiture chien",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 27,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-09-06",
+    "end": "2026-09-12"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2025-09-12,14",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2025-09-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2025-09-12",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 14,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2025-09-12",
+    "end": "2026-06-11"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-06-12,15",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-06-12T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2026-06-12",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 15,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-06-12",
+    "end": "2026-08-15"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-16,14",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-16T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2026-08-16",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 14,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-16",
+    "end": "2026-08-22"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-23,16",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2026-08-23",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 16,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-23",
+    "end": "2026-08-29"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-08-30,20",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-30T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2026-08-30",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 20,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-08-30",
+    "end": "2026-09-05"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ },
+ {
+  "locator": "https://trends.google.com/trends/explore",
+  "content": "2026-09-06,28",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-06T00:00:00+00:00",
+  "publisher": "Google Trends",
+  "origin": "Google Trends",
+  "platform": "google_trends",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "search:4:2026-09-06",
+   "query": "ceinture chien voiture",
+   "series_id": "second-market-contract-common",
+   "reference_query": "rampe voiture chien",
+   "comparison_group": "second-market-contract-common"
+  },
+  "observable_metric": {
+   "name": "search_interest_index",
+   "value": 28,
+   "unit": "google_trends_index_0_100",
+   "period": {
+    "start": "2026-09-06",
+    "end": "2026-09-12"
+   },
+   "method": "contract normalized Google Trends index",
+   "directness": "DEMAND_PROXY"
+  },
+  "data_classification": "IMPORTED_REAL"
+ }
+]

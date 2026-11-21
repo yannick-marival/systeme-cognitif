@@ -17,7 +17,9 @@ from reliability.fingerprint import diff_values, semantic_fingerprints, semantic
 from reliability.guards import CredentialAccessForbidden, NetworkAccessForbidden, credential_access_guard, network_kill_switch
 
 ROOT = Path(__file__).resolve().parents[2]
-RUN = ROOT / "first_real_discovery_runs" / "20260911T172216Z"
+# Synthetic raw material for failure injection (the real run
+# first_real_discovery_runs/20260911T172216Z was lost on 2026-11-21).
+ANALYSIS_FIXTURE = ROOT / "tests" / "fixtures" / "reliability" / "minimal_discovery_analysis.json"
 
 
 def _json(path: Path):
@@ -63,8 +65,17 @@ def test_semantic_normalizer_is_deterministic_and_opaque_id_insensitive():
     assert semantic_normalize(left) == semantic_normalize(right)
 
 
+def test_failure_injection_fixture_is_valid_before_injection():
+    # Control: without injection the fixture passes both contracts, so every
+    # rejection below is caused by the injected failure, not by the fixture.
+    analysis = _json(ANALYSIS_FIXTURE)
+    assert validate_discovery_contract(analysis)["status"] == "PASS"
+    assert validate_compositional_contract(analysis)["status"] == "PASS"
+    assert diff_values(semantic_normalize(analysis), semantic_normalize(copy.deepcopy(analysis))) == []
+
+
 def test_failure_injection_source_record_change_is_visible_in_semantic_diff():
-    baseline = _json(RUN / "analysis.json")
+    baseline = _json(ANALYSIS_FIXTURE)
     changed = copy.deepcopy(baseline)
     changed["demand"]["signals"][0]["source_record_id"] = "youtube-comment:DIFFERENT"
     left = semantic_normalize(baseline)
@@ -74,7 +85,7 @@ def test_failure_injection_source_record_change_is_visible_in_semantic_diff():
 
 
 def test_failure_injection_cross_listing_full_configuration_is_rejected():
-    analysis = _json(RUN / "analysis.json")
+    analysis = _json(ANALYSIS_FIXTURE)
     changed = copy.deepcopy(analysis)
     comp = changed["compositional_representation"]
     target = next(item for item in comp["demand_configurations"] if len(item["required_components"]) >= 2)
@@ -113,7 +124,7 @@ def test_failure_injection_investigation_observation_is_not_evidence():
 
 
 def test_failure_injection_historical_marketplace_mode_is_rejected():
-    analysis = _json(RUN / "analysis.json")
+    analysis = _json(ANALYSIS_FIXTURE)
     changed = copy.deepcopy(analysis)
     changed["temporal_guards"]["marketplace_temporal_mode"] = "HISTORICAL"
     with pytest.raises(ContractViolation, match="MARKETPLACE_TEMPORAL_MODE"):
@@ -121,7 +132,7 @@ def test_failure_injection_historical_marketplace_mode_is_rejected():
 
 
 def test_failure_injection_candidate_count_change_is_visible():
-    analysis = _json(RUN / "analysis.json")
+    analysis = _json(ANALYSIS_FIXTURE)
     changed = copy.deepcopy(analysis)
     changed["gap_candidates"]["positioning"].pop()
     changed["counts"]["positioning_gap_candidates"] -= 1

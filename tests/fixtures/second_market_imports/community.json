@@ -1,0 +1,152 @@
+[
+ {
+  "locator": "https://www.youtube.com/watch?v=video-0&lc=comment-0",
+  "content": "Je cherche un siège voiture chien lavable pour mon petit chien.",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T10:00:00+00:00",
+  "publisher": "Contract",
+  "origin": "youtube:channel-0",
+  "platform": "youtube",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "youtube-comment:c0",
+   "record_type": "public_comment",
+   "region_code": "FR",
+   "relevance_language": "fr",
+   "video_id": "video-0",
+   "comment_thread_id": "thread-0",
+   "comment_id": "comment-0",
+   "video_channel_id": "channel-0",
+   "video_channel_title": "Contract",
+   "origin_queries": [
+    "siège voiture chien"
+   ]
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.youtube.com/watch?v=video-1&lc=comment-1",
+  "content": "Je voudrais une protection coffre chien imperméable et lavable.",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T10:00:00+00:00",
+  "publisher": "Contract",
+  "origin": "youtube:channel-1",
+  "platform": "youtube",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "youtube-comment:c1",
+   "record_type": "public_comment",
+   "region_code": "FR",
+   "relevance_language": "fr",
+   "video_id": "video-1",
+   "comment_thread_id": "thread-1",
+   "comment_id": "comment-1",
+   "video_channel_id": "channel-1",
+   "video_channel_title": "Contract",
+   "origin_queries": [
+    "protection coffre chien"
+   ]
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.youtube.com/watch?v=video-2&lc=comment-2",
+  "content": "Je ne trouve pas de rampe pliable antidérapante pour mon grand chien dans le coffre de la voiture.",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T10:00:00+00:00",
+  "publisher": "Contract",
+  "origin": "youtube:channel-2",
+  "platform": "youtube",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "youtube-comment:c2",
+   "record_type": "public_comment",
+   "region_code": "FR",
+   "relevance_language": "fr",
+   "video_id": "video-2",
+   "comment_thread_id": "thread-2",
+   "comment_id": "comment-2",
+   "video_channel_id": "channel-2",
+   "video_channel_title": "Contract",
+   "origin_queries": [
+    "rampe voiture chien"
+   ]
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.youtube.com/watch?v=video-3&lc=comment-3",
+  "content": "Il faudrait une barrière chien réglable derrière les sièges de la voiture.",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T10:00:00+00:00",
+  "publisher": "Contract",
+  "origin": "youtube:channel-3",
+  "platform": "youtube",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "youtube-comment:c3",
+   "record_type": "public_comment",
+   "region_code": "FR",
+   "relevance_language": "fr",
+   "video_id": "video-3",
+   "comment_thread_id": "thread-3",
+   "comment_id": "comment-3",
+   "video_channel_id": "channel-3",
+   "video_channel_title": "Contract",
+   "origin_queries": [
+    "barrière voiture chien"
+   ]
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.youtube.com/watch?v=video-4&lc=comment-4",
+  "content": "Je cherche une ceinture chien voiture réglable avec harnais pour mon chien.",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-23T10:00:00+00:00",
+  "publisher": "Contract",
+  "origin": "youtube:channel-4",
+  "platform": "youtube",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "youtube-comment:c4",
+   "record_type": "public_comment",
+   "region_code": "FR",
+   "relevance_language": "fr",
+   "video_id": "video-4",
+   "comment_thread_id": "thread-4",
+   "comment_id": "comment-4",
+   "video_channel_id": "channel-4",
+   "video_channel_title": "Contract",
+   "origin_queries": [
+    "ceinture chien voiture"
+   ]
+  },
+  "data_classification": "LIVE"
+ }
+]

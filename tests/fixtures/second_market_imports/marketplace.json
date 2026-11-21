@@ -1,0 +1,407 @@
+[
+ {
+  "locator": "https://api.ebay.com/buy/browse/v1/item_summary/search",
+  "content": "{\"itemSummaries\": [{\"itemId\": \"v1|dog-0|0\", \"title\": \"Si\\u00e8ge voiture chien confortable\"}]}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-12T12:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-snapshot:0",
+   "record_type": "search_snapshot",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "origin_query": "siège voiture chien",
+   "api_total_returned_verbatim": 999999
+  },
+  "observable_metric": {
+   "name": "listings_observed",
+   "value": 1,
+   "unit": "returned_listings",
+   "period": {
+    "start": "2026-09-12",
+    "end": "2026-09-12"
+   },
+   "method": "one returned eBay Browse search snapshot",
+   "directness": "SUPPLY_PROXY"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.ebay.fr/itm/dog-0",
+  "content": "{\"itemId\": \"v1|dog-0|0\", \"itemWebUrl\": \"https://www.ebay.fr/itm/dog-0\", \"title\": \"Si\\u00e8ge voiture chien confortable\", \"categories\": [{\"categoryName\": \"Accessoires chien voiture\"}], \"itemCreationDate\": \"2026-08-20T00:00:00+00:00\", \"price\": {\"value\": \"20\", \"currency\": \"EUR\"}, \"seller\": {\"username\": \"seller-0\"}, \"condition\": \"New\"}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-20T00:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-listing:v1|dog-0|0",
+   "record_type": "listing",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "listing_id": "v1|dog-0|0",
+   "origin_queries": [
+    "siège voiture chien"
+   ],
+   "observable_fields": [
+    "itemId",
+    "title",
+    "itemCreationDate",
+    "price",
+    "seller",
+    "condition"
+   ]
+  },
+  "observable_metric": {
+   "name": "observed_price",
+   "value": 20,
+   "currency": "EUR",
+   "unit": "EUR",
+   "period": {
+    "start": "2026-08-20",
+    "end": "2026-08-20"
+   },
+   "method": "visible eBay listing price",
+   "directness": "DIRECT"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://api.ebay.com/buy/browse/v1/item_summary/search",
+  "content": "{\"itemSummaries\": [{\"itemId\": \"v1|dog-1|0\", \"title\": \"Protection coffre chien imperm\\u00e9able\"}]}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-12T12:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-snapshot:1",
+   "record_type": "search_snapshot",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "origin_query": "protection coffre chien",
+   "api_total_returned_verbatim": 999999
+  },
+  "observable_metric": {
+   "name": "listings_observed",
+   "value": 1,
+   "unit": "returned_listings",
+   "period": {
+    "start": "2026-09-12",
+    "end": "2026-09-12"
+   },
+   "method": "one returned eBay Browse search snapshot",
+   "directness": "SUPPLY_PROXY"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.ebay.fr/itm/dog-1",
+  "content": "{\"itemId\": \"v1|dog-1|0\", \"itemWebUrl\": \"https://www.ebay.fr/itm/dog-1\", \"title\": \"Protection coffre chien imperm\\u00e9able\", \"categories\": [{\"categoryName\": \"Accessoires chien voiture\"}], \"itemCreationDate\": \"2026-08-20T00:00:00+00:00\", \"price\": {\"value\": \"21\", \"currency\": \"EUR\"}, \"seller\": {\"username\": \"seller-1\"}, \"condition\": \"New\"}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-20T00:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-listing:v1|dog-1|0",
+   "record_type": "listing",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "listing_id": "v1|dog-1|0",
+   "origin_queries": [
+    "protection coffre chien"
+   ],
+   "observable_fields": [
+    "itemId",
+    "title",
+    "itemCreationDate",
+    "price",
+    "seller",
+    "condition"
+   ]
+  },
+  "observable_metric": {
+   "name": "observed_price",
+   "value": 21,
+   "currency": "EUR",
+   "unit": "EUR",
+   "period": {
+    "start": "2026-08-20",
+    "end": "2026-08-20"
+   },
+   "method": "visible eBay listing price",
+   "directness": "DIRECT"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://api.ebay.com/buy/browse/v1/item_summary/search",
+  "content": "{\"itemSummaries\": [{\"itemId\": \"v1|dog-2|0\", \"title\": \"Rampe chien voiture aluminium\"}]}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-12T12:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-snapshot:2",
+   "record_type": "search_snapshot",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "origin_query": "rampe voiture chien",
+   "api_total_returned_verbatim": 999999
+  },
+  "observable_metric": {
+   "name": "listings_observed",
+   "value": 1,
+   "unit": "returned_listings",
+   "period": {
+    "start": "2026-09-12",
+    "end": "2026-09-12"
+   },
+   "method": "one returned eBay Browse search snapshot",
+   "directness": "SUPPLY_PROXY"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.ebay.fr/itm/dog-2",
+  "content": "{\"itemId\": \"v1|dog-2|0\", \"itemWebUrl\": \"https://www.ebay.fr/itm/dog-2\", \"title\": \"Rampe chien voiture aluminium\", \"categories\": [{\"categoryName\": \"Accessoires chien voiture\"}], \"itemCreationDate\": \"2026-08-20T00:00:00+00:00\", \"price\": {\"value\": \"22\", \"currency\": \"EUR\"}, \"seller\": {\"username\": \"seller-2\"}, \"condition\": \"New\"}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-20T00:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-listing:v1|dog-2|0",
+   "record_type": "listing",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "listing_id": "v1|dog-2|0",
+   "origin_queries": [
+    "rampe voiture chien"
+   ],
+   "observable_fields": [
+    "itemId",
+    "title",
+    "itemCreationDate",
+    "price",
+    "seller",
+    "condition"
+   ]
+  },
+  "observable_metric": {
+   "name": "observed_price",
+   "value": 22,
+   "currency": "EUR",
+   "unit": "EUR",
+   "period": {
+    "start": "2026-08-20",
+    "end": "2026-08-20"
+   },
+   "method": "visible eBay listing price",
+   "directness": "DIRECT"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://api.ebay.com/buy/browse/v1/item_summary/search",
+  "content": "{\"itemSummaries\": [{\"itemId\": \"v1|dog-3|0\", \"title\": \"Barri\\u00e8re chien voiture universelle\"}]}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-12T12:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-snapshot:3",
+   "record_type": "search_snapshot",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "origin_query": "barrière voiture chien",
+   "api_total_returned_verbatim": 999999
+  },
+  "observable_metric": {
+   "name": "listings_observed",
+   "value": 1,
+   "unit": "returned_listings",
+   "period": {
+    "start": "2026-09-12",
+    "end": "2026-09-12"
+   },
+   "method": "one returned eBay Browse search snapshot",
+   "directness": "SUPPLY_PROXY"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.ebay.fr/itm/dog-3",
+  "content": "{\"itemId\": \"v1|dog-3|0\", \"itemWebUrl\": \"https://www.ebay.fr/itm/dog-3\", \"title\": \"Barri\\u00e8re chien voiture universelle\", \"categories\": [{\"categoryName\": \"Accessoires chien voiture\"}], \"itemCreationDate\": \"2026-08-20T00:00:00+00:00\", \"price\": {\"value\": \"23\", \"currency\": \"EUR\"}, \"seller\": {\"username\": \"seller-3\"}, \"condition\": \"New\"}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-20T00:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-listing:v1|dog-3|0",
+   "record_type": "listing",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "listing_id": "v1|dog-3|0",
+   "origin_queries": [
+    "barrière voiture chien"
+   ],
+   "observable_fields": [
+    "itemId",
+    "title",
+    "itemCreationDate",
+    "price",
+    "seller",
+    "condition"
+   ]
+  },
+  "observable_metric": {
+   "name": "observed_price",
+   "value": 23,
+   "currency": "EUR",
+   "unit": "EUR",
+   "period": {
+    "start": "2026-08-20",
+    "end": "2026-08-20"
+   },
+   "method": "visible eBay listing price",
+   "directness": "DIRECT"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://api.ebay.com/buy/browse/v1/item_summary/search",
+  "content": "{\"itemSummaries\": [{\"itemId\": \"v1|dog-4|0\", \"title\": \"Ceinture chien voiture avec harnais\"}]}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-09-12T12:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-snapshot:4",
+   "record_type": "search_snapshot",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "origin_query": "ceinture chien voiture",
+   "api_total_returned_verbatim": 999999
+  },
+  "observable_metric": {
+   "name": "listings_observed",
+   "value": 1,
+   "unit": "returned_listings",
+   "period": {
+    "start": "2026-09-12",
+    "end": "2026-09-12"
+   },
+   "method": "one returned eBay Browse search snapshot",
+   "directness": "SUPPLY_PROXY"
+  },
+  "data_classification": "LIVE"
+ },
+ {
+  "locator": "https://www.ebay.fr/itm/dog-4",
+  "content": "{\"itemId\": \"v1|dog-4|0\", \"itemWebUrl\": \"https://www.ebay.fr/itm/dog-4\", \"title\": \"Ceinture chien voiture avec harnais\", \"categories\": [{\"categoryName\": \"Accessoires chien voiture\"}], \"itemCreationDate\": \"2026-08-20T00:00:00+00:00\", \"price\": {\"value\": \"24\", \"currency\": \"EUR\"}, \"seller\": {\"username\": \"seller-4\"}, \"condition\": \"New\"}",
+  "captured_at": "2026-09-12T12:00:00+00:00",
+  "published_at": "2026-08-20T00:00:00+00:00",
+  "publisher": "eBay Browse API",
+  "origin": "ebay:EBAY_FR",
+  "platform": "ebay",
+  "primary_authenticated": false,
+  "provenance": {
+   "market_id": "FR_DOG_CAR_TRAVEL_ACCESSORIES",
+   "territory": "France",
+   "geo": "FR",
+   "source": "contract export",
+   "acquisition_method": "contract test import",
+   "source_record_id": "ebay-listing:v1|dog-4|0",
+   "record_type": "listing",
+   "marketplace_id": "EBAY_FR",
+   "target_geo": "FR",
+   "listing_id": "v1|dog-4|0",
+   "origin_queries": [
+    "ceinture chien voiture"
+   ],
+   "observable_fields": [
+    "itemId",
+    "title",
+    "itemCreationDate",
+    "price",
+    "seller",
+    "condition"
+   ]
+  },
+  "observable_metric": {
+   "name": "observed_price",
+   "value": 24,
+   "currency": "EUR",
+   "unit": "EUR",
+   "period": {
+    "start": "2026-08-20",
+    "end": "2026-08-20"
+   },
+   "method": "visible eBay listing price",
+   "directness": "DIRECT"
+  },
+  "data_classification": "LIVE"
+ }
+]

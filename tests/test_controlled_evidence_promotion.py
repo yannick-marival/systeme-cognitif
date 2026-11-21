@@ -19,6 +19,18 @@ from opportunity_engine.evidence_recollection import (
 ROOT = Path(__file__).resolve().parents[1]
 
 
+# Synthetic stand-ins for data inputs. The real second-market imports were lost
+# on 2026-11-21 (docs/incident-2026-11-21.md); the base kernel is replaced by an
+# empty synthetic journal so these tests depend on no real data at all.
+_FIXTURES = ROOT / "tests" / "fixtures" / "second_market_imports"
+SYNTHETIC_INPUTS = {
+    "opportunity_data/kernel-journal.json": _FIXTURES / "empty_base_kernel_journal.json",
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/search.json": _FIXTURES / "search.json",
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/marketplace.json": _FIXTURES / "marketplace.json",
+    "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/community.json": _FIXTURES / "community.json",
+}
+
+
 class FakeYouTubeClient:
     def __init__(self):
         self.video_to_comment = {}
@@ -61,7 +73,7 @@ def _copy_project_inputs(tmp_path: Path) -> Path:
         "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/marketplace.json",
         "second_market_pilot/FR_DOG_CAR_TRAVEL_ACCESSORIES/opportunity_imports/community.json",
     ):
-        source = ROOT / rel
+        source = SYNTHETIC_INPUTS.get(rel, ROOT / rel)
         target = project / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(source.read_bytes())

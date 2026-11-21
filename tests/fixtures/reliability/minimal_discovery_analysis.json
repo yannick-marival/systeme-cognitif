@@ -1,0 +1,84 @@
+{
+  "_fixture_note": "Synthetic minimal discovery analysis, built from reliability/contracts.py (validate_discovery_contract, validate_compositional_contract). No real data. Replaces first_real_discovery_runs/20260911T172216Z/analysis.json as raw material for failure-injection tests (lost 2026-11-21, see docs/incident-2026-11-21.md).",
+  "boundaries": {
+    "network_access": "NONE",
+    "credential_io": "NOT_PERFORMED",
+    "base_kernel_journal": "UNCHANGED",
+    "evidence_created": 0,
+    "kernel_decisions_created": 0,
+    "opportunities_created": 0,
+    "business_evaluations_created": 0,
+    "experiment_plans_created": 0
+  },
+  "temporal_guards": {
+    "marketplace_temporal_mode": "CROSS_SECTIONAL_ONLY",
+    "marketplace_item_creation_date_used_as_time_series": false,
+    "api_total_returned_verbatim_used_as_supply_volume": false,
+    "forbidden_operations": [
+      "SUPPLY_VELOCITY", "OFFER_GROWTH", "RECONSTRUCTED_SUPPLY_HISTORY", "TIMING_GAP",
+      "ITEM_CREATION_DATE_TIME_SERIES", "API_TOTAL_AS_MARKET_VOLUME", "MARKET_SHARE"
+    ]
+  },
+  "demand": {
+    "signals": [
+      {"source_record_id": "synthetic-comment:0001", "text": "synthetic demand text alpha"},
+      {"source_record_id": "synthetic-comment:0002", "text": "synthetic demand text beta"}
+    ]
+  },
+  "counts": {
+    "positioning_gap_candidates": 2,
+    "quality_gap_candidates": 0
+  },
+  "gap_candidates": {
+    "positioning": [
+      {"gap_id": "gap_synthetic_0001", "gap_type": "POSITIONING_GAP", "configuration_id": "cfg_synthetic_two_components"},
+      {"gap_id": "gap_synthetic_0002", "gap_type": "POSITIONING_GAP", "configuration_id": "cfg_synthetic_single_component"}
+    ],
+    "quality": []
+  },
+  "compositional_representation": {
+    "demand_configurations": [
+      {
+        "configuration_id": "cfg_synthetic_two_components",
+        "required_components": [
+          {"canonical": "component_alpha", "role": "required"},
+          {"canonical": "component_beta", "role": "required"}
+        ],
+        "constraint_terms": [{"canonical": "constraint_gamma", "role": "constraint"}],
+        "context_terms": [{"canonical": "context_delta", "role": "context"}],
+        "use_case_terms": [{"canonical": "use_case_epsilon", "role": "use_case"}]
+      },
+      {
+        "configuration_id": "cfg_synthetic_single_component",
+        "required_components": [
+          {"canonical": "component_alpha", "role": "required"}
+        ],
+        "constraint_terms": [],
+        "context_terms": [],
+        "use_case_terms": []
+      }
+    ],
+    "comparisons": [
+      {
+        "demand_configuration_id": "cfg_synthetic_two_components",
+        "same_listing_rule": true,
+        "comparison_status": "PARTIAL_CONFIGURATION_VISIBLE",
+        "matched_required_components": [
+          {"demand_component": {"canonical": "component_alpha", "role": "required"}, "listing_component_evidence": []}
+        ],
+        "unmatched_required_components": [
+          {"canonical": "component_beta", "role": "required"}
+        ]
+      },
+      {
+        "demand_configuration_id": "cfg_synthetic_single_component",
+        "same_listing_rule": true,
+        "comparison_status": "FULL_CONFIGURATION_VISIBLE",
+        "matched_required_components": [
+          {"demand_component": {"canonical": "component_alpha", "role": "required"}, "listing_component_evidence": []}
+        ],
+        "unmatched_required_components": []
+      }
+    ]
+  }
+}
