@@ -1,13 +1,14 @@
 import json
 
-from run_pipeline import MEMORY, run
+import run_pipeline
+from run_pipeline import run
 
 
 def test_pipeline_runs_end_to_end_on_the_20_articles():
     opportunities = run()
     assert isinstance(opportunities, list)
 
-    articles = json.loads((MEMORY / "articles.json").read_text(encoding="utf-8"))
+    articles = json.loads((run_pipeline.MEMORY / "articles.json").read_text(encoding="utf-8"))
     assert len(articles) == 20
 
     # Every produced opportunity must be traceable and explainable.
@@ -19,7 +20,7 @@ def test_pipeline_runs_end_to_end_on_the_20_articles():
         assert opp["sources"], "an opportunity must always point back to its sources"
 
     for path in ("evidence.json", "evidence_quality.json", "opportunities.json"):
-        assert (MEMORY / path).exists()
+        assert (run_pipeline.MEMORY / path).exists()
 
 
 def test_zero_retained_opportunities_is_a_valid_outcome():

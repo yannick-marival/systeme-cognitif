@@ -38,7 +38,7 @@ def test_non_retained_opportunities_are_consolidated_too():
 
 
 def test_no_opportunity_is_silently_left_without_a_state():
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
     assert stored
     assert all("epistemic" in o for o in stored)
 
@@ -92,7 +92,7 @@ def test_persisted_values_match_what_qualify_produces():
 
 def test_business_axes_are_readable_from_disk_without_running_the_pipeline():
     run_pipeline.run()
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
 
     assert all("business" in o for o in stored)
     assert any(o["business"]["business_value"] != "UNKNOWN" for o in stored)

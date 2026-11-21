@@ -138,7 +138,7 @@ def test_0d_an_opportunity_produced_before_the_ranking_sorts_last(tmp_path, monk
 def test_1_api_order_matches_the_ranking_order(client):
     """Reference independante : l'ordre attendu vient du moteur de Ranking
     lui-meme, PAS de la fonction de tri de l'API (ce serait tautologique)."""
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
     expected = [item.opportunity_id for item in rank_opportunities(stored)]
 
     api_order = [o["id"] for o in client.get("/opportunities").json()]
@@ -171,7 +171,7 @@ def test_2_the_api_ordering_never_falls_back_to_the_legacy_score():
 
 
 def test_2b_changing_the_legacy_score_does_not_change_the_api_order():
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
 
     low = json.loads(json.dumps(stored))
     high = json.loads(json.dumps(stored))

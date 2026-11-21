@@ -60,7 +60,7 @@ def test_1b_the_attached_state_equals_what_consolidation_computes():
 
 def test_2_the_state_is_persisted_and_readable_without_running_the_pipeline():
     run_pipeline.run()
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
     retained = [o for o in stored if o.get("epistemic")]
 
     assert retained, "l'etat doit etre lisible depuis memory/opportunities.json"
@@ -97,7 +97,7 @@ def test_3b_the_pipeline_does_not_reimplement_the_aggregation_rules():
 # --- 4. knowledge_state.json reste au niveau question ----------------------
 
 def test_4_knowledge_state_file_stays_at_question_granularity():
-    path = ROOT / "memory" / "knowledge_state.json"
+    path = run_pipeline.MEMORY / "knowledge_state.json"
     if not path.exists():
         return  # produit uniquement par les chapitres 8-9, non cables
     states = json.loads(path.read_text(encoding="utf-8"))

@@ -76,7 +76,7 @@ def test_2b_the_persisted_order_is_no_longer_the_legacy_order_by_construction():
 
 def test_3_ranking_fields_are_persisted():
     run_pipeline.run()
-    stored = json.loads((ROOT / "memory" / "opportunities.json").read_text(encoding="utf-8"))
+    stored = json.loads((run_pipeline.MEMORY / "opportunities.json").read_text(encoding="utf-8"))
 
     assert stored
     for opportunity in stored:
