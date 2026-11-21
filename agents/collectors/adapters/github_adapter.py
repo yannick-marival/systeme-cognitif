@@ -132,10 +132,36 @@ def _determine_author_role(author_data: dict) -> str:
     return "unknown"
 
 
+class MissingAuthorSaltError(RuntimeError):
+    """AUTHOR_HASH_SALT is absent: refuse to hash rather than use a public salt.
+
+    Deliberately NOT a CollectorError, so a caller that tolerates collection
+    errors cannot silently swallow it.
+    """
+
+
+# Salts that are public (in the code or the docs): hashing with them is
+# reversible for sequential numeric GitHub user ids (nLPD Brief section 1.5).
+_PUBLIC_SALTS = {"default-salt"}
+
+
+def _require_salt() -> str:
+    salt = os.getenv("AUTHOR_HASH_SALT", "").strip()
+    if not salt or salt in _PUBLIC_SALTS:
+        raise MissingAuthorSaltError(
+            "AUTHOR_HASH_SALT is missing or public; set a secret salt in .env "
+            "before collecting (author hashes would otherwise be reversible)."
+        )
+    return salt
+
+
 def _hash_author(author_id: str, salt: Optional[str] = None) -> str:
-    """Hash salé de l'auteur (nLPD Brief section 1.5)."""
+    """Hash salé de l'auteur (nLPD Brief section 1.5).
+
+    Without an explicit salt, AUTHOR_HASH_SALT is required: no fallback.
+    """
     if salt is None:
-        salt = os.getenv("AUTHOR_HASH_SALT", "default-salt")
+        salt = _require_salt()
 
     return hashlib.sha256(f"{salt}:{author_id}".encode()).hexdigest()[:16]
 
@@ -208,6 +234,9 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
     Returns:
         Liste d'objets Item (schemas/item.py)
     """
+    # Fail before any network call if author hashes cannot be made safely.
+    salt = _require_salt()
+
     # Collecte via le collecteur gelé (ne pas modifier github_collector.py)
     legacy_articles = github_collector.collect(query, limit, provenance)
 
@@ -241,7 +270,7 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
         # NOT given a fabricated distinct hash.
         user = enriched.get("user") or {}
         author_id = user.get("id")
-        author_hash = _hash_author(str(author_id)) if author_id is not None else UNKNOWN_AUTHOR_HASH
+        author_hash = _hash_author(str(author_id), salt) if author_id is not None else UNKNOWN_AUTHOR_HASH
         author_role = _determine_author_role(enriched) if enriched else "unknown"
 
         # Engagement

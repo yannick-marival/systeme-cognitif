@@ -70,3 +70,14 @@ def isolated_memory(tmp_path_factory):
             + ", ".join(changed),
             pytrace=False,
         )
+
+
+@pytest.fixture(autouse=True)
+def test_author_salt(monkeypatch):
+    """Tests never use the real AUTHOR_HASH_SALT loaded from .env.
+
+    The GitHub adapter loads .env at import and refuses to hash without a salt.
+    A fixed, non-secret test salt keeps tests deterministic and keeps the real
+    secret out of test behaviour. Tests that need it absent delete it themselves.
+    """
+    monkeypatch.setenv("AUTHOR_HASH_SALT", "test-salt-not-secret")

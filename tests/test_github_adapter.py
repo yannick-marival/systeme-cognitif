@@ -179,12 +179,37 @@ def test_hash_author():
     assert result != github_adapter._hash_author("user123", salt="other-salt")
 
 
-def test_hash_author_default_salt():
-    """Test que hash_author utilise un sel par défaut."""
+def test_hash_author_uses_env_salt():
+    """Sans sel explicite, hash_author utilise AUTHOR_HASH_SALT (fixé par conftest)."""
     result = github_adapter._hash_author("user123")
 
     assert len(result) == 16
-    assert isinstance(result, str)
+    assert result == github_adapter._hash_author("user123", salt="test-salt-not-secret")
+
+
+@pytest.mark.parametrize("value", [None, "", "   ", "default-salt"])
+def test_hash_author_refuses_missing_or_public_salt(monkeypatch, value):
+    """Sans sel secret, aucun hash : pas de repli sur un sel public."""
+    if value is None:
+        monkeypatch.delenv("AUTHOR_HASH_SALT", raising=False)
+    else:
+        monkeypatch.setenv("AUTHOR_HASH_SALT", value)
+
+    with pytest.raises(github_adapter.MissingAuthorSaltError):
+        github_adapter._hash_author("user123")
+
+
+@patch("agents.collectors.adapters.github_adapter.github_collector")
+def test_collect_refuses_without_salt_before_any_network_call(mock_collector, monkeypatch,
+                                                              no_github_network):
+    """collect() échoue avant tout appel réseau si le sel manque."""
+    monkeypatch.delenv("AUTHOR_HASH_SALT", raising=False)
+
+    with pytest.raises(github_adapter.MissingAuthorSaltError):
+        github_adapter.collect("test")
+
+    mock_collector.collect.assert_not_called()
+    no_github_network.assert_not_called()
 
 
 @patch("agents.collectors.adapters.github_adapter.github_collector")
