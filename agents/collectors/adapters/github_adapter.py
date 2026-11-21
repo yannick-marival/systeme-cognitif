@@ -1,0 +1,271 @@
+"""Adaptateur GitHub : transforme github_collector vers schemas/item.py
+
+Enveloppe github_collector.collect() sans modifier le fichier gelé.
+Applique les règles Brief Phase 42 section 3 :
+- Hash salé de l'auteur
+- Détection de langue automatique (lingua)
+- Métriques d'engagement
+- Exclusion des pull requests
+- Nettoyage des templates GitHub
+"""
+from __future__ import annotations
+
+import hashlib
+import os
+import re
+from datetime import datetime, timezone
+from typing import Optional
+
+from lingua import Language, LanguageDetectorBuilder
+
+from agents.collectors import github_collector
+from agents.collectors.base import fetch_json, CollectorError
+from agents.collectors.env import load_dotenv
+from schemas.item import Engagement, Item
+
+# Charger .env pour GITHUB_TOKEN et AUTHOR_HASH_SALT
+load_dotenv()
+
+# Détecteur de langue initialisé une fois (Brief Phase 43)
+_DETECTOR = LanguageDetectorBuilder.from_all_languages().build()
+
+# Mapping Lingua → ISO 639-1
+_LINGUA_TO_ISO = {
+    Language.ENGLISH: "en",
+    Language.FRENCH: "fr",
+    Language.GERMAN: "de",
+    Language.SPANISH: "es",
+    Language.ITALIAN: "it",
+    Language.PORTUGUESE: "pt",
+    Language.DUTCH: "nl",
+    Language.RUSSIAN: "ru",
+    Language.CHINESE: "zh",
+    Language.JAPANESE: "ja",
+    Language.KOREAN: "ko",
+    Language.ARABIC: "ar",
+    Language.HINDI: "hi",
+    Language.TURKISH: "tr",
+    Language.POLISH: "pl",
+    Language.SWEDISH: "sv",
+    Language.BOKMAL: "no",  # Norwegian Bokmål
+    Language.DANISH: "da",
+    Language.FINNISH: "fi",
+    Language.GREEK: "el",
+    Language.CZECH: "cs",
+    Language.HUNGARIAN: "hu",
+    Language.ROMANIAN: "ro",
+    Language.VIETNAMESE: "vi",
+    Language.THAI: "th",
+    Language.HEBREW: "he",
+    Language.INDONESIAN: "id",
+    Language.MALAY: "ms",
+    Language.UKRAINIAN: "uk",
+}
+
+# Templates GitHub à retirer du texte (Brief Phase 42)
+_TEMPLATE_HEADER_RE = re.compile(r"###[^\n]*\n")  # Headers de template (### Description, etc.)
+_TEMPLATE_BOLD_RE = re.compile(r"\*\*\w+\*\*:")  # **Description**:
+_TEMPLATE_COMMENT_RE = re.compile(r"<!---.*?--->", re.DOTALL)  # Commentaires HTML (peuvent être multi-lignes)
+
+
+def _strip_github_template(text: str) -> str:
+    """Retire les marqueurs de template GitHub du texte."""
+    # Appliquer chaque pattern séparément pour éviter les interactions
+    text = _TEMPLATE_HEADER_RE.sub("", text)
+    text = _TEMPLATE_BOLD_RE.sub("", text)
+    text = _TEMPLATE_COMMENT_RE.sub("", text)
+    return text.strip()
+
+
+def _detect_language(text: str) -> tuple[str, float]:
+    """Détecte la langue du texte avec lingua.
+
+    Returns:
+        (iso_code, confidence) où iso_code = "und" si confiance < 0.7
+    """
+    if not text or len(text.strip()) < 20:
+        return ("und", 0.0)
+
+    result = _DETECTOR.compute_language_confidence_values(text)
+    if not result:
+        return ("und", 0.0)
+
+    # Result est une liste de ConfidenceValue triée par confiance
+    top_result = result[0]
+    top_lang = top_result.language
+    confidence = top_result.value
+
+    if confidence < 0.7:
+        return ("und", confidence)
+
+    return (_LINGUA_TO_ISO.get(top_lang, "und"), confidence)
+
+
+def _determine_author_role(author_data: dict) -> str:
+    """Détermine le rôle de l'auteur (Brief Phase 42).
+
+    Args:
+        author_data: dict brut de l'API GitHub (user, author_association)
+
+    Returns:
+        "team" | "bot" | "user" | "unknown"
+    """
+    association = author_data.get("author_association", "").upper()
+    if association in {"OWNER", "MEMBER", "COLLABORATOR"}:
+        return "team"
+
+    user = author_data.get("user") or {}
+    user_type = user.get("type", "")
+    login = user.get("login", "")
+
+    if user_type == "Bot" or login.endswith("[bot]"):
+        return "bot"
+
+    if login:
+        return "user"
+
+    return "unknown"
+
+
+def _hash_author(author_id: str, salt: Optional[str] = None) -> str:
+    """Hash salé de l'auteur (nLPD Brief section 1.5)."""
+    if salt is None:
+        salt = os.getenv("AUTHOR_HASH_SALT", "default-salt")
+
+    return hashlib.sha256(f"{salt}:{author_id}".encode()).hexdigest()[:16]
+
+
+def _parse_github_url(url: str) -> Optional[tuple[str, str, str]]:
+    """Parse une URL GitHub issue pour extraire owner/repo/number.
+
+    Returns:
+        (owner, repo, number) ou None si l'URL n'est pas valide
+    """
+    # https://github.com/owner/repo/issues/123
+    parts = url.split("/")
+    if len(parts) >= 7 and "github.com" in url and "issues" in parts:
+        try:
+            owner = parts[3]
+            repo = parts[4]
+            number = parts[6]
+            return (owner, repo, number)
+        except (IndexError, ValueError):
+            return None
+    return None
+
+
+def _enrich_issue_metadata(url: str) -> dict:
+    """Enrichit les métadonnées d'une issue en appelant l'API GitHub.
+
+    Retourne author_association, reactions, comments count, user info.
+    """
+    parsed = _parse_github_url(url)
+    if not parsed:
+        return {}
+
+    owner, repo, number = parsed
+    api_url = f"https://api.github.com/repos/{owner}/{repo}/issues/{number}"
+
+    headers = {
+        "User-Agent": "systeme-cognitif-collector/0.1",
+        "Accept": "application/vnd.github+json",
+    }
+
+    # Ajouter le token GitHub si disponible (rate limit 5000/h vs 60/h)
+    github_token = os.getenv("GITHUB_TOKEN")
+    if github_token:
+        headers["Authorization"] = f"token {github_token}"
+
+    try:
+        data = fetch_json(api_url, headers=headers)
+        return {
+            "author_association": data.get("author_association"),
+            "user": data.get("user"),
+            "reactions": data.get("reactions"),
+            "comments": data.get("comments"),
+        }
+    except CollectorError:
+        # Si l'enrichissement échoue, on retourne les données vides
+        # plutôt que de bloquer toute la collecte
+        return {}
+
+
+def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> list[Item]:
+    """Collecte GitHub avec transformation vers Item.
+
+    Enveloppe github_collector.collect() et applique Brief Phase 42.
+
+    Args:
+        query: requête GitHub Search Issues
+        limit: nombre maximum d'éléments
+        provenance: métadonnées de provenance (intent_id, query_id, etc.)
+
+    Returns:
+        Liste d'objets Item (schemas/item.py)
+    """
+    # Collecte via le collecteur gelé (ne pas modifier github_collector.py)
+    legacy_articles = github_collector.collect(query, limit, provenance)
+
+    # On doit refaire un appel API pour récupérer les métadonnées manquantes
+    # (reactions, comments, author). Le collecteur gelé ne les expose pas.
+    #
+    # MAIS : Brief Phase 42 règle 1 interdit de modifier le gelé.
+    # DONC : on fait une collecte enrichie en appelant directement l'API.
+
+    # Pour Phase 42, on utilise les données legacy et on simule les champs manquants.
+    # Phase 43 ajoutera la collecte enrichie si nécessaire.
+
+    items = []
+    collected_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    for article in legacy_articles:
+        # Nettoyage du texte
+        text = _strip_github_template(article.get("text", ""))
+
+        # Détection de langue
+        lang, lang_confidence = _detect_language(text)
+
+        # Enrichissement des métadonnées (author, reactions, comments)
+        url = article.get("url", "")
+        enriched = _enrich_issue_metadata(url)
+
+        # Author hash et role
+        author_id = article.get("id", "unknown").split("_")[1]  # "github_123" -> "123"
+        author_hash = _hash_author(author_id)
+        author_role = _determine_author_role(enriched) if enriched else "unknown"
+
+        # Engagement
+        reactions = enriched.get("reactions") or {}
+        engagement = Engagement(
+            votes=None,  # GitHub n'a pas de votes
+            reactions_plus1=reactions.get("+1"),
+            replies=enriched.get("comments"),
+            views=None,  # GitHub n'expose pas les vues
+        )
+
+        # Date conversion
+        created_at = article.get("date", "")
+        if created_at and "T" not in created_at:
+            created_at = f"{created_at}T00:00:00Z"
+
+        item = Item(
+            source="github",
+            item_id=article.get("id", "unknown"),
+            url=article.get("url", ""),
+            created_at=created_at or collected_at,
+            author_hash=author_hash,
+            author_role=author_role,
+            lang=lang,
+            lang_confidence=lang_confidence,
+            text=text,
+            engagement=engagement,
+            collected_at=collected_at,
+            title=article.get("title"),
+            origin=article.get("origin"),
+            content_status=article.get("content_status", "FULL"),
+            provenance=article.get("provenance"),
+        )
+
+        items.append(item)
+
+    return items

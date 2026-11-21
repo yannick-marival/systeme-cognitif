@@ -17,6 +17,10 @@ from pathlib import Path
 # Add parent to path to import from opportunity_engine
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
+# Load .env using project's env loader
+from agents.collectors.env import load_dotenv
+load_dotenv()
+
 from opportunity_engine.demand_boundary import (
     build_boundary_request,
     canonicalize_unique_verbatim,
@@ -33,6 +37,15 @@ from capability_labeler import label_requested_capability, CapabilityLabelingErr
 from github_issues_adapter import fetch_issues, should_exclude_author, GitHubAPIError
 from grouping import group_by_capability, count_distinct_authors, sort_groups
 from paragraph_splitter import split_into_paragraphs, collect_length_stats
+
+import hashlib
+import json
+from collections import Counter
+
+
+def sha256_text(text: str) -> str:
+    """Compute SHA-256 hash of text."""
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def generate_report(
@@ -125,6 +138,7 @@ def generate_report(
     # STEP 1: Classification (validated boundary detector)
     print("Classifying paragraphs (validated demand boundary detector)...")
     proposals = []
+    all_records = []  # ALL classification results (for records.jsonl)
     canonicalization_count = 0
 
     for i, para in enumerate(all_paragraphs, start=1):
@@ -147,6 +161,17 @@ def generate_report(
         except BudgetExceededError as exc:
             print(f"\nBudget limit reached: {exc}")
             break
+
+        # Record ALL classification results (for records.jsonl)
+        all_records.append({
+            "issue_number": para["issue_number"],
+            "author": para["author"],
+            "text_length": len(para["text"]),
+            "text_sha256": sha256_text(para["text"]),
+            "decision": execution.status,
+            "abstention_reason": execution.abstention_reason if execution.status == "NO_PROPOSAL" else None,
+            "abstention_rationale": execution.abstention_rationale if execution.status == "NO_PROPOSAL" else None,
+        })
 
         # Collect PROPOSAL results
         if execution.status == "PROPOSAL" and execution.boundary_result:
@@ -188,6 +213,48 @@ def generate_report(
     print(f"\nClassification complete: {len(proposals)} PROPOSAL paragraphs")
     print(f"Canonicalizations applied: {canonicalization_count} (offset corrections for unique spans)")
     print(tracker.summary())
+    print()
+
+    # ALWAYS persist records and manifest, even when 0 PROPOSAL detected
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    # Write records.jsonl (one line per classified paragraph)
+    records_path = output_dir / f"{repo.replace('/', '_')}_{date_str}_records.jsonl"
+    with open(records_path, "w", encoding="utf-8") as f:
+        for record in all_records:
+            f.write(json.dumps(record, ensure_ascii=False, sort_keys=True) + "\n")
+    print(f"Records saved: {records_path} ({len(all_records)} paragraphs)")
+
+    # Compute distributions
+    decision_dist = Counter(r["decision"] for r in all_records)
+    abstention_dist = Counter(
+        r["abstention_reason"] for r in all_records
+        if r["abstention_reason"] is not None
+    )
+
+    # Compute corpus hash (sorted SHA-256 of all paragraph hashes)
+    corpus_texts = sorted(r["text_sha256"] for r in all_records)
+    corpus_hash = sha256_text("".join(corpus_texts))
+
+    # Write run manifest
+    manifest = {
+        "repo": repo,
+        "timestamp": timestamp,
+        "issues_fetched": len(issues),
+        "issues_processed": len(filtered_issues),
+        "paragraphs_classified": len(all_records),
+        "decision_distribution": dict(decision_dist),
+        "abstention_distribution": dict(abstention_dist),
+        "proposals_detected": len(proposals),
+        "canonicalizations": canonicalization_count,
+        "total_cost_usd": round(tracker.total_cost, 4),
+        "api_calls": tracker.call_count,
+        "corpus_hash": corpus_hash,
+    }
+    manifest_path = output_dir / f"{repo.replace('/', '_')}_{date_str}_manifest.json"
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        f.write(json.dumps(manifest, indent=2, ensure_ascii=False))
+    print(f"Manifest saved: {manifest_path}")
     print()
 
     if not proposals:
@@ -312,7 +379,6 @@ def generate_report(
     report_lines.append(f"**Excluded**: {excluded_count} issues (bots, repository owner)")
 
     # Write report
-    output_dir.mkdir(parents=True, exist_ok=True)
     report_path = output_dir / f"{repo.replace('/', '_')}_{date_str}.md"
 
     with open(report_path, "w", encoding="utf-8") as f:
