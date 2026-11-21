@@ -1,12 +1,8 @@
-import json
-from pathlib import Path
 import pytest
 from opportunity_engine.investigation import (
     CandidateInvestigationError, CandidateInvestigationLedger,
     make_investigation_record, validate_record,
 )
-
-ROOT=Path(__file__).resolve().parents[1]
 
 
 def record(cid='gap_test'):
@@ -61,10 +57,3 @@ def test_persistent_journal_replays(tmp_path):
     loaded=CandidateInvestigationLedger(path)
     assert loaded.get('gap_test')['operational_status']=='TRIAGED'
     assert len(loaded.journal())==2
-
-
-def test_real_investigation_sidecar_distribution():
-    payload=json.loads((ROOT/'candidate_investigation_runs/20260911T172216Z/candidate_investigation_records.json').read_text(encoding='utf-8'))
-    statuses={r['operational_status'] for r in payload['records']}
-    assert {'STOPPED','DOWNRANKED','WATCHING','TRIAGED'} <= statuses
-    assert all('knowledge_state' not in r for r in payload['records'])

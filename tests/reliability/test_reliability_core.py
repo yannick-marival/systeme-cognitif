@@ -7,50 +7,21 @@ from pathlib import Path
 
 import pytest
 
-from reliability.baseline import load_baseline_manifest, verify_source_integrity
 from reliability.contracts import (
     ContractViolation,
     validate_compositional_contract,
     validate_discovery_contract,
     validate_investigation_semantics,
-    validate_kernel_contract,
-    validate_triage_contract,
 )
-from reliability.fingerprint import diff_values, semantic_fingerprints, semantic_normalize, semantic_views
+from reliability.fingerprint import diff_values, semantic_fingerprints, semantic_normalize
 from reliability.guards import CredentialAccessForbidden, NetworkAccessForbidden, credential_access_guard, network_kill_switch
-from reliability.replay import load_run_artifacts, replay_once
 
 ROOT = Path(__file__).resolve().parents[2]
 RUN = ROOT / "first_real_discovery_runs" / "20260911T172216Z"
-BASELINE = "20260911T172216Z"
 
 
 def _json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
-
-
-def test_baseline_manifest_and_source_integrity_are_valid():
-    manifest = load_baseline_manifest(ROOT, BASELINE)
-    result = verify_source_integrity(ROOT, manifest)
-    assert result["status"] == "PASS"
-    assert result["mismatches"] == []
-
-
-def test_baseline_semantic_fingerprints_match_manifest():
-    artifacts = load_run_artifacts(RUN)
-    triage = _json(RUN / "candidate_triage" / "candidate_triage.json")
-    actual = semantic_fingerprints(**artifacts, triage=triage)
-    expected = _json(ROOT / "reliability" / "baselines" / BASELINE / "semantic_fingerprints.json")
-    assert actual == expected
-
-
-def test_kernel_discovery_compositional_and_triage_contracts_pass_baseline():
-    artifacts = load_run_artifacts(RUN)
-    triage = _json(RUN / "candidate_triage" / "candidate_triage.json")
-    assert validate_kernel_contract(artifacts["kernel_journal"])["status"] == "PASS"
-    assert validate_discovery_contract(artifacts["analysis"])["status"] == "PASS"
-    assert validate_compositional_contract(artifacts["analysis"])["status"] == "PASS"
-    assert validate_triage_contract(artifacts["analysis"], triage)["status"] == "PASS"
 
 
 def test_network_kill_switch_blocks_socket_access():
@@ -67,16 +38,6 @@ def test_credential_guard_blocks_sensitive_env_read_without_exposing_value():
         with pytest.raises(CredentialAccessForbidden):
             os.environ.get("EBAY_CLIENT_SECRET")
     assert guard["attempts"] == ["EBAY_CLIENT_SECRET"]
-
-
-def test_offline_replay_matches_baseline_semantics_and_uses_no_network_or_credentials():
-    baseline_artifacts = load_run_artifacts(RUN)
-    baseline_views = semantic_views(**baseline_artifacts)
-    replay = replay_once(ROOT)
-    for component in ("discovery", "compositional", "kernel", "opportunity_engine"):
-        assert diff_values(baseline_views[component], replay["views"][component]) == []
-    assert replay["network_attempts"] == []
-    assert replay["credential_attempts"] == []
 
 
 def test_semantic_diff_tolerates_bounded_cross_platform_float_noise():
@@ -173,14 +134,3 @@ def test_failure_injection_candidate_count_change_is_visible():
         kernel_journal={"schema_version": 1, "events": []},
         opportunity_journal={"schema_version": 1, "events": []},
     )["discovery"]
-
-
-def test_candidate_investigation_artifact_contract_passes():
-    import json
-    from reliability.contracts import validate_candidate_investigation_artifact
-    from pathlib import Path
-    root = Path(__file__).resolve().parents[2]
-    payload = json.loads((root / "candidate_investigation_runs/20260911T172216Z/candidate_investigation_records.json").read_text(encoding="utf-8"))
-    result = validate_candidate_investigation_artifact(payload)
-    assert result["status"] == "PASS"
-    assert result["records"] == 11

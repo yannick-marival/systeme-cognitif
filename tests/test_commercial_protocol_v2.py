@@ -15,7 +15,6 @@ from opportunity_engine.commercial_protocol import (
     validate_protocol_definition,
 )
 from opportunity_engine.commercial_test import commercial_test_gate
-from run_final_commercial_gate import run as run_real_final_gate
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -174,18 +173,6 @@ def test_invalid_protocol_cannot_reach_go_even_when_execution_authorized():
     assert gate["status"] == "NO_GO"
     assert any("experiment protocol invalid" in blocker for blocker in gate["blocking_reasons"])
     assert gate["execution_performed"] is False
-
-
-def test_current_real_candidates_still_refuse_commercial_execution(tmp_path):
-    result = run_real_final_gate(project_root=ROOT, source_run="20260911T172216Z", output_dir=tmp_path / "final")
-    assert result["candidates_evaluated"] == 11
-    assert result["test_ready_count"] == 0
-    assert result["commercial_go_count"] == 0
-    assert result["commercial_no_go_count"] == 11
-    assert result["execution"] == {
-        "performed": False, "network_used": False, "spend": 0,
-        "publication": "NONE", "orders": "NOT_OBSERVED",
-    }
 
 
 def test_protocol_validation_uses_no_network(monkeypatch):

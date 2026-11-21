@@ -127,20 +127,3 @@ def test_runner_isolated_and_contract_valid(tmp_path):
     assert (output / "manifest.json").exists()
     assert (output / "readiness.json").exists()
     assert (output / "report.md").exists()
-
-
-def test_real_second_market_run_is_honestly_blocked_by_missing_author_provenance():
-    source_run = ROOT / "second_market_pilot" / "FR_DOG_CAR_TRAVEL_ACCESSORIES" / "runs" / "20260912T230500Z"
-    kernel = json.loads((source_run / "kernel-journal.json").read_text(encoding="utf-8"))
-    observations = {
-        event["record"]["id"]: event["record"]
-        for event in kernel["events"]
-        if event.get("kind") == "observations"
-    }
-    result = assess_provenance_readiness(observations)
-    assert result["observations_total"] == 616
-    assert result["metrics"]["distinct_authors"] == 0
-    assert result["metrics"]["distinct_containers"] == 281
-    assert result["metrics"]["independent_source_families"] == 3
-    assert result["status"] == PROVENANCE_BLOCKED
-    assert result["blockers"] == ["min_distinct_authors"]

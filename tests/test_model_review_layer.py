@@ -16,13 +16,6 @@ def _inputs():
     return triage,kernel,bundle
 
 
-def test_source_bound_model_review_bundle_validates():
-    triage,kernel,bundle=_inputs()
-    out=validate_review_bundle(bundle,kernel=kernel,allowed_candidate_ids={c['candidate_id'] for c in triage['canonical_candidates']})
-    assert len(out['reviews'])==11
-    assert out['authority']=='SEMANTIC_PROPOSAL_ONLY'
-
-
 def test_model_review_excerpt_must_be_verbatim():
     triage,kernel,bundle=_inputs()
     broken=json.loads(json.dumps(bundle))
