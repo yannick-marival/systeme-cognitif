@@ -233,3 +233,47 @@ def test_parse_github_url():
     # URL GitHub mais pas une issue
     result = github_adapter._parse_github_url("https://github.com/owner/repo")
     assert result is None
+
+
+@patch("agents.collectors.adapters.github_adapter.github_collector")
+@patch("agents.collectors.adapters.github_adapter.fetch_json")
+def test_author_hash_identifies_the_author_not_the_issue(mock_fetch, mock_collector, mock_lingua_detector):
+    """Deux issues du même auteur ont le même author_hash ; deux auteurs, deux hash."""
+    mock_collector.collect.return_value = [
+        {"id": "github_1", "url": "https://github.com/o/r/issues/1", "date": "2026-11-21", "text": "first issue text here"},
+        {"id": "github_2", "url": "https://github.com/o/r/issues/2", "date": "2026-11-21", "text": "second issue text here"},
+        {"id": "github_3", "url": "https://github.com/o/r/issues/3", "date": "2026-11-21", "text": "third issue text here"},
+    ]
+    users = {"1": {"id": 42, "login": "alice", "type": "User"},
+             "2": {"id": 42, "login": "alice", "type": "User"},
+             "3": {"id": 7, "login": "bob", "type": "User"}}
+    mock_fetch.side_effect = lambda url, headers=None: {
+        "author_association": "NONE", "user": users[url.rsplit("/", 1)[1]], "reactions": {}, "comments": 0}
+
+    items = github_adapter.collect("q", limit=10)
+
+    assert items[0].author_hash == items[1].author_hash
+    assert items[0].author_hash != items[2].author_hash
+    assert items[0].author_hash == github_adapter._hash_author("42")
+
+
+@patch("agents.collectors.adapters.github_adapter.github_collector")
+@patch("agents.collectors.adapters.github_adapter.fetch_json")
+def test_unknown_author_gets_no_fabricated_hash(mock_fetch, mock_collector, mock_lingua_detector):
+    from agents.collectors.base import CollectorError
+    mock_collector.collect.return_value = [
+        {"id": "github_1", "url": "https://github.com/o/r/issues/1", "date": "2026-11-21", "text": "first issue text here"},
+        {"id": "github_2", "url": "https://github.com/o/r/issues/2", "date": "2026-11-21", "text": "second issue text here"},
+    ]
+    mock_fetch.side_effect = CollectorError("enrichment unavailable")
+
+    items = github_adapter.collect("q", limit=10)
+
+    assert [i.author_role for i in items] == ["unknown", "unknown"]
+    assert [i.author_hash for i in items] == [github_adapter.UNKNOWN_AUTHOR_HASH] * 2
+
+
+def test_null_author_association_does_not_crash():
+    role = github_adapter._determine_author_role(
+        {"author_association": None, "user": {"login": "alice", "type": "User"}})
+    assert role == "user"

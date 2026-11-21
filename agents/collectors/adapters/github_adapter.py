@@ -62,6 +62,10 @@ _LINGUA_TO_ISO = {
     Language.UKRAINIAN: "uk",
 }
 
+# author_hash when the author is not known: a fixed marker, never a fake
+# distinct hash (which would inflate distinct-author counts).
+UNKNOWN_AUTHOR_HASH = "unknown"
+
 # Templates GitHub à retirer du texte (Brief Phase 42)
 _TEMPLATE_HEADER_RE = re.compile(r"###[^\n]*\n")  # Headers de template (### Description, etc.)
 _TEMPLATE_BOLD_RE = re.compile(r"\*\*\w+\*\*:")  # **Description**:
@@ -110,7 +114,8 @@ def _determine_author_role(author_data: dict) -> str:
     Returns:
         "team" | "bot" | "user" | "unknown"
     """
-    association = author_data.get("author_association", "").upper()
+    # The API can return author_association: null; never crash on it.
+    association = (author_data.get("author_association") or "").upper()
     if association in {"OWNER", "MEMBER", "COLLABORATOR"}:
         return "team"
 
@@ -229,9 +234,14 @@ def collect(query: str, limit: int = 15, provenance: Optional[dict] = None) -> l
         url = article.get("url", "")
         enriched = _enrich_issue_metadata(url)
 
-        # Author hash et role
-        author_id = article.get("id", "unknown").split("_")[1]  # "github_123" -> "123"
-        author_hash = _hash_author(author_id)
+        # Author hash et role. The author is the issue's user, not the issue:
+        # article["id"] ("github_<issue id>") identifies the ISSUE, so hashing it
+        # gave every issue a distinct "author". Use the stable numeric GitHub
+        # user id from the enrichment; without it the author is unknown and is
+        # NOT given a fabricated distinct hash.
+        user = enriched.get("user") or {}
+        author_id = user.get("id")
+        author_hash = _hash_author(str(author_id)) if author_id is not None else UNKNOWN_AUTHOR_HASH
         author_role = _determine_author_role(enriched) if enriched else "unknown"
 
         # Engagement

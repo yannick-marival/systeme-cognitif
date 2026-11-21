@@ -12,6 +12,23 @@ from agents.collectors.adapters import github_adapter
 from schemas.item import Item
 
 
+@pytest.fixture(autouse=True)
+def no_github_network():
+    """No test in this file may reach api.github.com.
+
+    collect() enriches each issue with fetch_json(); unmocked, these tests made
+    real HTTP calls on every suite run (and consumed the API rate limit).
+    Enrichment is simulated as unavailable unless a test patches it itself.
+    """
+    from agents.collectors.base import CollectorError
+
+    def _blocked(url, headers=None):
+        raise CollectorError(f"network blocked in tests: {url}")
+
+    with patch.object(github_adapter, "fetch_json", side_effect=_blocked) as mock:
+        yield mock
+
+
 @pytest.fixture
 def mock_lingua_detector():
     """Mock le détecteur de langue pour des tests déterministes."""
@@ -212,8 +229,10 @@ def test_collect(mock_collector, mock_lingua_detector):
     assert item.text == "This is a test issue."
     assert item.lang == "en"
     assert item.lang_confidence == 0.95
-    assert item.author_hash  # Hash généré
-    assert len(item.author_hash) == 16
+    # Enrichment unavailable -> the author is unknown: no hash is fabricated
+    # from the issue id (which identifies the issue, not its author).
+    assert item.author_hash == github_adapter.UNKNOWN_AUTHOR_HASH
+    assert item.author_role == "unknown"
     assert item.created_at == "2026-11-21T00:00:00Z"
     assert item.engagement.votes is None  # Simulé pour Phase 42
 
